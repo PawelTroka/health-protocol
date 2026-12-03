@@ -15,6 +15,7 @@
   - [Specialist Screenings](#specialist-screenings)
   - [Gastrointestinal Health](#gastrointestinal-health)
 - [3. Exercise](#3-exercise)
+  - [Gym access](#gym-access)
   - [Monday: Push](#monday-push-upper-chest-width-triceps-neck)
   - [Tuesday: Pull](#tuesday-pull-lats-upper-back-rear-delts-biceps-forearms)
   - [Wednesday: Legs](#wednesday-legs-glutehamstring-dominant)
@@ -267,6 +268,12 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 
 
 ## 3. Exercise
+
+### Gym access
+
+- **Subscription:** [Medicover Sport FIT&more Bez limitu](https://medicoversport.pl/pakiety/login). Check the club and service in the app before visiting; register entry on arrival. [Package details](#medicover-sport-details).
+- **Best in northern Poland (personal pick):** [Well Fitness Gdańsk Oliwa](https://wellfitness.pl/silownia/gdansk/oliwa), al. Grunwaldzka 309, Gdańsk. Open 24/7, including Medicover Sport QR entry.
+- **Best in Poland (personal pick):** [Sport Life Blue City](https://sportlife.pl/), Al. Jerozolimskie 179, Warszawa, level 3. Mon–Fri 06:00–23:00; weekends 08:00–20:00. [Medicover Sport entry rules](https://sportlife.pl/karty-benefitowe).
 
 ### Ultimate Optimized Daily Activity & Training Routine: Aesthetics, Longevity & Sexual Health
 
@@ -1397,6 +1404,11 @@ Tags apply to the written portion/preparation, not a certified product. **Unmark
 - **IW.0.2/IW.0.3 hydration:** prepare the 2.5L electrolyte drink, put HBCD in the first portion that will be finished, then drink the remainder to thirst. Use pre/post dry body weight; fluid intake should not cause weight gain. Sauna adds the same IW.0.2 serving, **no second HBCD serving**. The combined dose exceeds the manufacturer's 4.1g serving, so review sweat losses, Blood Pressure and GI tolerance. [ALLHydrate label](https://aliness.pl/allhydrate-elektrolity-neutral-205-g-50-porcji/) [Fluid-replacement guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/)
 - **L.2-3 Omega-3:** skip capsules on the listed Salmon, Sardine or Mackerel days; Pollock does not qualify. Salmon 150g provides an estimated 1.8g EPA+DHA and Sardines 170g ~3.25g. The selected 180-softgel formula is 690mg EPA/310mg DHA per softgel. Two/day exceeds its usual one/day label direction and remains a review point. Do not increase; higher-dose trials show an Atrial-Fibrillation signal. Match the purchased lot to IFOS and review weekly intake/RBC Omega-3 Index. [Selected label](https://pl.iherb.com/pr/sports-research-omega-3-fish-oil-180-softgels/113871) [Sardine label](https://leclerc.com.pl/delicius-filety-z-sardynek-w-oliwie-z-oliwek) [Dose/AF evidence](https://pubmed.ncbi.nlm.nih.gov/34612056/)
 - **M.13 NAC:** keep the 1g Morning dose away from training; a human trial found altered exercise signaling. A Longevity dose is unestablished. [Human trial](https://pubmed.ncbi.nlm.nih.gov/23719546/)
+
+### Medicover Sport details
+
+- **Package record:** the 24 October 2025 order confirms FIT&more Bez limitu from 1 November 2025 at 151zł/month. This is the original price; current price and active status need checking in the [account](https://medicoversport.pl/pakiety/login).
+- **Entry:** use the [Medicover Sport app or SMS](https://medicoversport.pl/jak-korzystac-z-pakietu). Club coverage, visit intervals, repeat entries and any surcharges depend on the package; check its current rules in the app or via the [package-status instructions](https://medicoversport.pl/pytania-i-odpowiedzi). At Sport Life, register the QR entry at reception no earlier than 15min before training.
 
 ### Supplement details
 
