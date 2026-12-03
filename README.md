@@ -22,6 +22,7 @@
   - [Friday: Pull 2](#friday-pull-2-lats-back-thickness-biceps-forearms)
   - [Saturday: Active recovery & cardio](#saturday-weekend-active-recovery--outdoor-cardio)
   - [Sunday: Sprints & social sports](#sunday-weekend-sprints--social-sports)
+  - [Gym equipment](#gym-equipment)
 - [4. Diet](#4-diet)
   - [Morning](#-morning-10am-liquid-only--protein-whole-grains--seeds)
   - [Lunch](#%EF%B8%8F-lunch-1pm--lean-protein-training-fuel--colorful-plants)
@@ -388,6 +389,23 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 **Cardio:**
 - 🥇 **Joker**: A random sport used for conditioning and socializing *(Climbing Gym, Squash, Padel, Obstacle Racing, Badminton, Tennis, Golf, Rugby, Volleyball, Basketball, Swimming, Football/Soccer, BJJ, Skiing/Snowboarding, Kayaking, Hiking, or Dancing)* 🥊 🤝 💚 ⏰
 
+
+### Gym equipment
+
+Allegro purchases from June, July and November 2026, checked against delivered orders on 3 December 2026. Quantities are purchased amounts.
+
+- **Cable rope attachments:** [Gymtek](https://allegro.pl/oferta/18060329282), 2x.
+- **Cable ankle cuffs:** [2-piece set](https://allegro.pl/oferta/18090269196), 2sets; [pink 2-piece set](https://allegro.pl/oferta/18019685040), 1set.
+- **Lifting straps:** [Deadlift straps](https://allegro.pl/oferta/15366279614), 1set.
+- **Neck harness:** [Chain head harness](https://allegro.pl/oferta/18538140976), 1x.
+- **Dip belt:** [Belt with chain](https://allegro.pl/oferta/15418911353), 1x.
+- **Barbell pads:** [Foam hip-thrust pad](https://allegro.pl/oferta/15092921866), 2x.
+- **Ankle/wrist weights:** [2x1kg](https://allegro.pl/oferta/14405075771), 1pair; [2x1.5kg](https://allegro.pl/oferta/14351564603), 1pair; [2x2kg](https://allegro.pl/oferta/18097457695), 2pairs.
+- **Wrist wraps:** [2-piece set](https://allegro.pl/oferta/17012786785), 1set.
+- **Training gloves:** [Black, size M](https://allegro.pl/oferta/18401663272), 1set; [pink/black, size S](https://allegro.pl/oferta/18402346417), 1set.
+- **Hand gripper:** [Adjustable grip trainer](https://allegro.pl/oferta/15987543011), 1x.
+- **Exercise mats:** TPE, 183x61cm, 6mm; [turquoise/blue](https://allegro.pl/oferta/16549556157), 1x; [pastel pink/grey](https://allegro.pl/oferta/14449599187), 1x.
+- **Massage roller:** [Textured Gymtek roller](https://allegro.pl/oferta/18060333947), 1x.
 
 ## 4. Diet
 
