@@ -22,7 +22,6 @@
   - [Friday: Pull 2](#friday-pull-2-lats-back-thickness-biceps-forearms)
   - [Saturday: Active recovery & cardio](#saturday-weekend-active-recovery--outdoor-cardio)
   - [Sunday: Sprints & social sports](#sunday-weekend-sprints--social-sports)
-  - [Gym equipment](#gym-equipment)
 - [4. Diet](#4-diet)
   - [Morning](#-morning-10am-liquid-only--protein-whole-grains--seeds)
   - [Lunch](#%EF%B8%8F-lunch-1pm--lean-protein-training-fuel--colorful-plants)
@@ -398,21 +397,20 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 
 ### Gym equipment
 
-Allegro purchases from June, July, October and November 2026, checked against delivered orders on 4 December 2026. Quantities are purchased amounts.
-
-- **Cable rope attachments:** [Gymtek G-66391](https://allegro.pl/oferta/18060329282), 2x.
-- **Cable wrist cuffs:** [J Bryant padded neoprene cuffs](https://allegro.pl/oferta/19047160687), 1pair.
-- **Cable ankle cuffs:** [Fitli FTL47 black 2-piece set](https://allegro.pl/oferta/18090269196), 2sets; [unbranded pink 2-piece set](https://allegro.pl/oferta/18019685040), 1set.
-- **Lifting straps:** [Fitli FTL53 deadlift straps](https://allegro.pl/oferta/15366279614), 1set.
-- **Neck harness:** [Fitli chain head harness](https://allegro.pl/oferta/18538140976), 1x.
-- **Dip belt:** [Fitli FTL58 belt with chain](https://allegro.pl/oferta/15418911353), 1x.
-- **Barbell pads:** [Fitli foam hip-thrust pad](https://allegro.pl/oferta/15092921866), 2x.
-- **Ankle/wrist weights:** Fitli [2x1kg](https://allegro.pl/oferta/14405075771), 1pair; [2x1.5kg](https://allegro.pl/oferta/14351564603), 1pair; [2x2kg](https://allegro.pl/oferta/18097457695), 2pairs.
-- **Wrist wraps:** [Fitli FTL16-BLACK 2-piece set](https://allegro.pl/oferta/17012786785), 1set.
-- **Training gloves:** unbranded [black, size M](https://allegro.pl/oferta/18401663272), 1set; [pink/black, size S](https://allegro.pl/oferta/18402346417), 1set.
-- **Hand gripper:** [Fitli FTL65 adjustable grip trainer](https://allegro.pl/oferta/15987543011), 1x.
-- **Exercise mats:** Fitli TPE, 183x61cm, 6mm; [turquoise/blue](https://allegro.pl/oferta/16549556157), 1x; [pastel pink/grey](https://allegro.pl/oferta/14449599187), 1x.
-- **Massage roller:** [Gymtek FR0019 textured roller](https://allegro.pl/oferta/18060333947), 1x.
+- **Cable rope attachments:** 2x [Gymtek G-66391](https://allegro.pl/oferta/18060329282)
+- **Cable wrist cuffs:** [J Bryant padded neoprene cuffs](https://allegro.pl/oferta/19047160687)
+- **Cable ankle cuffs:** [Fitli FTL47 black 2-piece set](https://allegro.pl/oferta/18090269196); [unbranded pink 2-piece set](https://allegro.pl/oferta/18019685040)
+- **Lifting straps:** [Fitli FTL53 deadlift straps](https://allegro.pl/oferta/15366279614)
+- **Neck harness:** [Fitli chain head harness](https://allegro.pl/oferta/18538140976)
+- **Dip belt:** [Fitli FTL58 belt with chain](https://allegro.pl/oferta/15418911353)
+- **Barbell pads:** [Fitli foam hip-thrust pad](https://allegro.pl/oferta/15092921866)
+- **Ankle/wrist weights:** Fitli [2x1kg](https://allegro.pl/oferta/14405075771); [2x1.5kg](https://allegro.pl/oferta/14351564603); 2x [2x2kg](https://allegro.pl/oferta/18097457695)
+- **Wrist wraps:** [Fitli FTL16-BLACK 2-piece set](https://allegro.pl/oferta/17012786785)
+- **Training gloves:** unbranded [black, size M](https://allegro.pl/oferta/18401663272); [pink/black, size S](https://allegro.pl/oferta/18402346417)
+- **Hand gripper:** [Fitli FTL65 adjustable grip trainer](https://allegro.pl/oferta/15987543011)
+- **Exercise mats:** Fitli TPE, 183x61cm, 6mm; [turquoise/blue](https://allegro.pl/oferta/16549556157); [pastel pink/grey](https://allegro.pl/oferta/14449599187)
+- **Men's Massage roller:** [Gymtek FR0019 textured roller](https://allegro.pl/oferta/18060333947)
+- **Women's Massage roller:** [Gymtek EVA Queenfit textured roller](https://allegro.pl/oferta/walek-roller-do-masazu-eva-gymtek-14897857787)
 
 ## 4. Diet
 
