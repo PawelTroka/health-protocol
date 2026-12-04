@@ -282,7 +282,7 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
   - **Clavicles:** **medium** length, maybe *slightly short relative to muscularity*, but not genuinely "short clavicles." Shoulders don't look narrow. The issue is more that arm/chest mass dominates the frame, which can visually compress shoulder width. Getting leaner makes the structure actually looks broader.
   - **Waist:** **narrow-to-medium**, not blocky. V-taper is strong when leaner. Obliques are not excessively wide and pelvis doesn't protrude visually.
   - **Hips/pelvis:** **not** wide hips in the problematic sense. Pelvis is probably average male width. However decent leg/glute mass, relatively tight waist, and some posture issues tilt the pelvis forward slightly, which can create an illusion of more hip width from the front.
-  - **Injuries, past injuries, health problems:** 8mm x 8mm Hernia linea albea in the abdomen (fixed), 4cm wide width of the diastasis recti (linea alba separation), old injury (supposedly fixed) in the area of ​​the lower right part of the right shoulder blade (possibly trapezoid or deltoid or rhomboid muscle), occasional pain and problems with the right shoulder when lifting heavier weights (mostly mitigated), old injury (seems fixed) to the metatarsal of the right foot
+  - **Injuries, past injuries, health problems:** 8mm x 8mm Hernia linea albea in the abdomen (fixed), 4cm wide width of the diastasis recti (linea alba separation), old injury in the area of ​​the lower right part of the right shoulder blade (possibly trapezoid or deltoid or rhomboid muscle), past pain and problems with the right shoulder when lifting heavier weights (symptoms now [resolved](#resolved)), old injury (seems fixed) to the metatarsal of the right foot
   - Strengths:
     - solid chest thickness
     - relatively strong delts/arms
@@ -1155,10 +1155,10 @@ Current supplies from [medeocare](https://allegro.pl/uzytkownik/medeocare); 100p
 
 | Condition | Details |
 | --- | --- |
-| **Irritable bowel syndrome (IBS-U)** | Unclassified subtype; bloating, gas, abdominal pressure and pain. [GI watchlist](#watchlist). |
+| **Irritable bowel syndrome (IBS-U)** | Unclassified subtype; bloating, gas, abdominal pressure and pain. Symptoms currently very well managed with the current supplement stack and diet. [GI watchlist](#watchlist). |
 | **Lactose intolerance** | Lactose-free dairy; portions adjusted to tolerance. [GI options](#-gi-options--personalize-portions). |
 | **Androgenetic alopecia** | Norwood 4 before the first hair transplant. [Hair](#hair) · [Transplants](#surgeries). |
-| **Diastasis / linea-alba widening** | Post-repair widening up to ~4cm; no hernia on 19 May 2026. [Childhood hernia / family history](#resolved) · [Ultrasound](results.md#2026-05-19--abdominal-wall-ultrasound--after-repair). |
+| **Diastasis recti (linea-alba widening)** | Post-repair widening up to ~4cm; no hernia on 19 May 2026. [Childhood hernia / family history](#resolved) · [Ultrasound](results.md#2026-05-19--abdominal-wall-ultrasound--after-repair). |
 
 #### Watchlist
 
@@ -1169,7 +1169,6 @@ Current supplies from [medeocare](https://allegro.pl/uzytkownik/medeocare); 100p
 | **Inflammatory bowel disease (IBD)** | Previously suspected. Calprotectin 291.7µg/g in July → <5µg/g in September 2026; Lactoferrin <0.10µg/ml. [Stool results](results.md#stool-analysis). | Seek review **if** [persistent/worsening diarrhoea, rectal bleeding or unexplained weight loss develops](https://www.nhs.uk/conditions/inflammatory-bowel-disease/). |
 | **Recurrent external hemorrhoids** | At least 3 episodes; first at age 18 (high school), with a severe recurrence at age 35. Episodes resolved over time; currently resolved. | Monitor for recurrence. |
 | **Possible hiatal hernia / past reflux** | Past reflux during obesity and heavy lifting with a belt; now symptom-free after weight loss and training changes. Also a past episode of severe oesophageal pain/burning after an antibiotic lodged when swallowed without water. | Discuss this history when considering [gastroscopy](#gastrointestinal-health). Seek review **if** [reflux recurs or swallowing becomes painful/difficult](https://www.nhs.uk/conditions/hiatus-hernia/). [Colpermin deferred](#symptoms--follow-up). |
-| **Right shoulder / scapular symptoms** | Intermittent pain with heavier lifting; old scapular-area injury. [Training history](#3-exercise). | Seek review **if** pain worsens or function declines. |
 | **Equivocal Centromere B** | September immunoblot equivocal (+), ANA IIFT negative. [Antibodies](results.md#anaena-immunoblot). | Seek review **if new** [cold-triggered finger colour changes or persistent puffy/tight fingers develop](https://rheumatology.uw.edu/patient-care/patient-information-portal/scleroderma). |
 | **Sleep-breathing signal** | Withings November AHI mean 5events/h; device estimate. [Sleep results](results.md#sleep-and-breathing). | Seek review **if** [breathing pauses/gasping, loud snoring or unexplained daytime sleepiness are noticed](https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms). |
 | **Enteropathogenic E. coli (EPEC)** | Detected in September stool PCR; its role in symptoms is unclear. [PCR](results.md#stool-pathogen-pcr). | Assess alongside current symptoms at [GI review](#gastrointestinal-health). |
@@ -1193,6 +1192,7 @@ Current supplies from [medeocare](https://allegro.pl/uzytkownik/medeocare); 100p
 | ✅ **Sinus inflammation** | Preoperative sinus inflammation ([October 2025 CBCT](results.md#2025-10-27--dental-cbct)). August 2026 CT: mild mucosal thickening and bilateral ostiomeatal swelling/segmental obstruction. [CT report](results/FacialCT-2026-08-14/README.md#official-radiology-report--2026-08-20). |
 | ✅ **Epigastric hernia** | Present since childhood; possible familial tendency—maternal grandfather also had an abdominal hernia. 8×8mm defect repaired 13 January 2026; no hernia on May ultrasound. [Surgery](#surgeries) · [Family history](#family-history). |
 | ✅ **Palatal lesion** | Excised 12 December 2025. [Surgery](#surgeries). |
+| ✅ **Right shoulder / scapular symptoms** | Past intermittent pain with heavier lifting; old scapular-area injury. Resolved, with improvement attributed to Tirzepatide + BPC-157 + TB-500. [Training history](#3-exercise). |
 | ✅ **Right metatarsal injury** | Past injury, resolved. [Training history](#3-exercise). |
 
 ### Goals
