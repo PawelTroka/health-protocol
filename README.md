@@ -1,7 +1,7 @@
 # Health Protocol
 ## *optimized for Health, Longevity, Looksmaxxing & Sexual Health*
 
-**Quick overview:** [Personal health profile](#at-a-glance) · [Health results](results.md).
+**overview:** [Personal health profile](#basics) · [Health results](results.md).
 
 ## Table of Importance
 
@@ -71,7 +71,7 @@
 - [10. Peptides](#10-peptides)
   - [Injection supplies](#injection-supplies)
 - [11. Profile](#11-profile)
-  - [At a glance](#at-a-glance)
+  - [Basics](#basics)
   - [Conditions](#conditions)
 - [Legend](#legend)
 - [Notes](#notes)
@@ -1150,16 +1150,16 @@ Current supplies from [medeocare](https://allegro.pl/uzytkownik/medeocare); 100p
 
 ## 11. Profile
 
-### At a glance
+### Basics
 
-*Snapshot: 2 December 2026. Personal context, current written protocol and selected dated results for a quick review.*
+*Personal context, current written protocol and selected dated results for a quick review.*
 
 | Basics | Summary |
 | --- | --- |
-| **Personal** | Paweł Troka; male; born 14 February 1991 (35 at this snapshot); 180cm; Gdańsk, Poland. |
-| **Latest recorded body measurements** | 79.1kg and 13.7% body fat, partial-November 2026 Withings averages. Waist 80.5cm at the narrowest point, reported 7 November 2026. [Body composition](results.md#body-composition) · [Measurements](results.md#body-measurements). |
+| **Personal** | Paweł Troka; polish male; born 14 February 1991 (35yo); 180cm; Gdańsk, Poland. |
+| **Body measurements** | 79.1kg and 13.7% body fat. Waist 80.5cm at the narrowest point. [Body composition](results.md#body-composition) · [Measurements](results.md#body-measurements). |
 | **Current health context** | IBS-U symptoms very well managed with the current supplement stack and diet; lactose intolerance; androgenetic alopecia; diastasis recti after hernia repair. [Known conditions](#known) · [Watchlist](#watchlist) · [Resolved history](#resolved) · [Surgeries](#surgeries). |
-| **Priorities** | Health, Longevity, Looksmaxxing and Sexual Health; leaner physique while preserving muscle, strength, recovery and libido. [Goals](#goals). |
+| **Priorities** | Health, Longevity, Looksmaxxing and Sexual Health; leaner physique while improving muscle, strength, recovery and libido. [Goals](#goals). |
 
 #### Protocol summary
 
@@ -1167,16 +1167,16 @@ Current supplies from [medeocare](https://allegro.pl/uzytkownik/medeocare); 100p
 | --- | --- |
 | **Diet** | Protein-sparing Mediterranean caloric restriction. Default day: 2,524kcal · Protein196g (including Collagen) · Carbohydrate177g · Fat89g · Fiber51g; lactose-free dairy. [Diet](#4-diet) · [Totals](#totals). |
 | **Activity & sleep** | Five weekday strength sessions, four 20min easy Zone 2 finishes and weekend outdoor/social activity. Sleep target: ~8h asleep from ~9h in bed. [Exercise](#3-exercise) · [Sleep](#1-sleep). |
-| **Daily oral medicines** | Ezetimibe 10mg and Tadalafil 5mg at Lunch; Minoxidil 5mg in the Evening. [Lunch](#lunch) · [Evening](#evening). |
-| **Intermittent oral medicines** | Dutasteride 0.5mg every second day; Isotretinoin 10mg weekly, in the Evening. [Schedule](#evening). |
-| **Injections** | Tirzepatide 1.5mg weekly; BPC-157 250mcg daily; TB-500 2mg weekly; CJC-1295 with DAC 0.5–1mg weekly. Optional GHK-Cu: 1mg daily for ~1 month. [Peptide schedules and alternatives](#10-peptides). |
+| **Daily medicines** | Ezetimibe 10mg and Tadalafil 5mg at Lunch; Minoxidil 5mg in the Evening. [Lunch](#lunch) · [Evening](#evening). |
+| **Intermittent medicines** | Dutasteride 0.5mg every second day; Isotretinoin 10mg weekly, in the Evening. [Schedule](#evening). |
+| **Injections** | Tirzepatide 1.5mg weekly; BPC-157 250mcg daily; TB-500 2mg weekly; CJC-1295 with DAC 0.5–1mg weekly. [Peptide schedules and alternatives](#10-peptides). |
 | **GI supplements** | Psyllium Husk 10g/day across products; PHGG 7g powder/day; B. longum 35624®, Kijimea IBS PRO, Gastrus® and Sodium Butyrate. [Combined intake](#combined-supplement-intake) · [GI regimen](#gut--metabolic-support). |
 | **Other selected supplements** | Creatine monohydrate 10g/day across products; Iron 18mg/day; Berberine HCl 490mg twice daily; Vitamin D3 3,000IU/day; Omega-3 on non-Fatty-Fish days; multiple Evening sleep/calming supplements. [Full stack](#5-supplements-and-drugs) · [Vitamin/mineral totals](#vitamins-and-minerals). |
 | **Topicals** | Minoxidil for scalp, eyebrows and beard; RU58841 for scalp; Bimatoprost for eyebrows; topical retinoids in the skincare routine. [Haircare](#haircare) · [Eyebrows](#eyebrows) · [Beard](#beard) · [Skincare](#skincare). |
 
 #### Key results
 
-November device figures are partial-month averages from the 21 November import. Laboratory dates are shown separately and may precede changes to the protocol. [Full results and source notes](results.md).
+Laboratory dates are shown separately and may precede changes to the protocol. [Full results and source notes](results.md).
 
 | Area | Period | Selected results |
 | --- | --- | --- |
@@ -1197,10 +1197,10 @@ November device figures are partial-month averages from the 21 November import. 
 
 | Condition | Details |
 | --- | --- |
-| **Irritable bowel syndrome (IBS-U)** | Unclassified subtype; bloating, gas, abdominal pressure and pain. Symptoms currently very well managed with the current supplement stack and diet. [GI watchlist](#watchlist). |
+| **Irritable bowel syndrome (IBS-U)** | Unclassified subtype; bloating, gas, abdominal pressure and pain. Symptoms very well managed with current supplements stack and diet. [GI watchlist](#watchlist). |
 | **Lactose intolerance** | Lactose-free dairy; portions adjusted to tolerance. [GI options](#-gi-options--personalize-portions). |
 | **Androgenetic alopecia** | Norwood 4 before the first hair transplant. [Hair](#hair) · [Transplants](#surgeries). |
-| **Diastasis recti (linea-alba widening)** | Post-repair widening up to ~4cm; no hernia on 19 May 2026. [Childhood hernia / family history](#resolved) · [Ultrasound](results.md#2026-05-19--abdominal-wall-ultrasound--after-repair). |
+| **Diastasis recti (linea-alba widening)** | 4cm widening since childhood; no hernia after repair. [Childhood hernia](#resolved) · [Ultrasound](results.md#2026-05-19--abdominal-wall-ultrasound--after-repair). |
 
 #### Watchlist
 
@@ -1216,15 +1216,6 @@ November device figures are partial-month averages from the 21 November import. 
 | **Enteropathogenic E. coli (EPEC)** | Detected in September stool PCR; its role in symptoms is unclear. [PCR](results.md#stool-pathogen-pcr). | Assess alongside current symptoms at [GI review](#gastrointestinal-health). |
 | **Urine Streptococcus agalactiae** | 2×10⁴CFU/ml in July; possible contamination/colonization. [Culture](results.md#urine-culture). | Seek review **if** urinary symptoms develop. |
 | **HSV IgG reactivity** | July index 1.19; this result does not identify the type or site. [Serology](results.md#infectious-diseases). | Clarify assay/type if clinically needed. |
-
-##### Monitoring
-
-- **Blood pressure:** preferred resting level **~110/70mmHg**, when comfortable. Check seated/standing readings after changes to the BP-lowering stack, especially during the first 1–2 weeks after a Garlic change. Seek review **if** dizziness, near-fainting or unusual weakness develops. [Stack context](#sleep--sexual-health) · [Normal BP](https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings).
-- **Iron:** recheck CBC, Ferritin and TSAT after 8–12 weeks and periodically; review the need for ongoing 18mg/day. July Ferritin 42ng/ml/estimated TSAT ~30% and September Hemoglobin 15.3g/dl did not show deficiency. [Intake](#vitamins-and-minerals) · [Iron assessment](https://www.ausport.gov.au/ais/nutrition/supplements/group_a/medical-supplements2/iron/how-and-when-do-i-use-it).
-- **Metabolic markers:** on Berberine, reassess Glucose/HbA1c, ApoB/lipids, Liver tests, BP and GI tolerance after 8–12 weeks. TMG: Homocysteine and lipids. [Berberine details](#gut--metabolic-support) · [TMG review](https://pubmed.ncbi.nlm.nih.gov/33764214/).
-- **Liver / bleeding:** recheck ALT/AST/ALP/GGT and Total/Direct Bilirubin 6–8 weeks after the Curcumin change; Milk Thistle review at 8–12 weeks. Stop Curcumin and seek review **if** jaundice, dark urine, marked fatigue, persistent nausea or abdominal pain develops. Seek review **if** unusual bruising/bleeding develops. [Liver warning](https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/medicines-containing-turmeric-or-curcumin-risk-liver-injury) · [Interactions](#training-skin--joints).
-- **Minerals:** recheck 25-OH Vitamin D and Calcium 8–12 weeks after the CaAKG change. Do not add Zinc; review Copper status with ongoing exposure. Keep Magnesium E.12 only for a repeatable benefit without GI effects; do not restore the second capsule. [Intake / limits](#vitamins-and-minerals) · [Zinc guidance](https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/).
-- **Astaxanthin:** compare consistent Skin photos after 12–16 weeks and comparable post-workout soreness. Stop **if** new persistent adverse effects develop. [Dose / trial rules](#training-skin--joints).
 
 #### Resolved
 
