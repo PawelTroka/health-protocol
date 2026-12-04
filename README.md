@@ -1,7 +1,7 @@
 # Health Protocol
 ## *optimized for Health, Longevity, Looksmaxxing & Sexual Health*
 
-**overview:** [Personal health profile](#basics) · [Health results](results.md).
+**overview:** [Personal health profile](#basics) · [Family](#family-history) · [Genetics](#genetic-findings) · [Health results](results.md).
 
 ## Table of Importance
 
@@ -73,6 +73,9 @@
 - [11. Profile](#11-profile)
   - [Basics](#basics)
   - [Conditions](#conditions)
+  - [Family](#family-history)
+  - [Genetics](#genetic-findings)
+  - [Surgeries](#surgeries)
 - [Legend](#legend)
 - [Notes](#notes)
   - [Totals](#totals)
@@ -285,7 +288,7 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
   - **Clavicles:** **medium** length, maybe *slightly short relative to muscularity*, but not genuinely "short clavicles." Shoulders don't look narrow. The issue is more that arm/chest mass dominates the frame, which can visually compress shoulder width. Getting leaner makes the structure actually looks broader.
   - **Waist:** **narrow-to-medium**, not blocky. V-taper is strong when leaner. Obliques are not excessively wide and pelvis doesn't protrude visually.
   - **Hips/pelvis:** **not** wide hips in the problematic sense. Pelvis is probably average male width. However decent leg/glute mass, relatively tight waist, and some posture issues tilt the pelvis forward slightly, which can create an illusion of more hip width from the front.
-  - **Injuries, past injuries, health problems:** 8mm x 8mm Hernia linea albea in the abdomen (fixed), 4cm wide width of the diastasis recti (linea alba separation), old injury in the area of ​​the lower right part of the right shoulder blade (possibly trapezoid or deltoid or rhomboid muscle), past pain and problems with the right shoulder when lifting heavier weights (symptoms now [resolved](#resolved)), old injury (seems fixed) to the metatarsal of the right foot
+  - **Injuries, past injuries, health problems:** 8mm x 8mm Hernia linea albea in the abdomen (fixed), 4cm wide width of the diastasis recti (linea alba separation), old injury around the lower-right part of the right shoulder blade (possibly trapezius, deltoid or rhomboid muscle; symptoms now [resolved](#resolved)), past pain and problems with the right shoulder when lifting heavier weights (symptoms now [resolved](#resolved)), old injury (seems fixed) to the metatarsal of the right foot
   - Strengths:
     - solid chest thickness
     - relatively strong delts/arms
@@ -1159,7 +1162,7 @@ Current supplies from [medeocare](https://allegro.pl/uzytkownik/medeocare); 100p
 | **Personal** | Paweł Troka; polish male; born 14 February 1991 (35yo); 180cm; Gdańsk, Poland. |
 | **Body measurements** | 79.1kg and 13.7% body fat. Waist 80.5cm at the narrowest point. [Body composition](results.md#body-composition) · [Measurements](results.md#body-measurements). |
 | **Current health context** | IBS-U symptoms very well managed with the current supplement stack and diet; lactose intolerance; androgenetic alopecia; diastasis recti after hernia repair. [Known conditions](#known) · [Watchlist](#watchlist) · [Resolved history](#resolved) · [Surgeries](#surgeries). |
-| **Priorities** | Health, Longevity, Looksmaxxing and Sexual Health; leaner physique while improving muscle, strength, recovery and libido. [Goals](#Core-Philosophy). |
+| **Priorities** | Health, Longevity, Looksmaxxing and Sexual Health; leaner physique while improving muscle, strength, recovery and libido. [Goals](#core-philosophy). |
 
 #### Protocol summary
 
@@ -1225,7 +1228,8 @@ Laboratory dates are shown separately and may precede changes to the protocol. [
 | ✅ **Sinus inflammation** | Preoperative sinus inflammation ([October 2025 CBCT](results.md#2025-10-27--dental-cbct)). August 2026 CT: mild mucosal thickening and bilateral ostiomeatal swelling/segmental obstruction. [CT report](results/FacialCT-2026-08-14/README.md#official-radiology-report--2026-08-20). |
 | ✅ **Epigastric hernia** | Present since childhood; possible familial tendency—maternal grandfather also had an abdominal hernia. 8×8mm defect repaired 13 January 2026; no hernia on May ultrasound. [Surgery](#surgeries) · [Family history](#family-history). |
 | ✅ **Palatal lesion** | Excised 12 December 2025. [Surgery](#surgeries). |
-| ✅ **Right shoulder / scapular symptoms** | Past intermittent pain with heavier lifting; old scapular-area injury. Resolved, with improvement attributed to Tirzepatide + BPC-157 + TB-500. [Training history](#3-exercise). |
+| ✅ **Right thigh lipoma** | Removed around 2017 at POLMED Gdańsk Manhattan. [Surgery](#surgeries). |
+| ✅ **Right shoulder / scapular symptoms** | Past pain with heavier lifting and an old injury around the lower-right part of the right shoulder blade; the affected muscle was uncertain. Both now resolved, with improvement attributed to BPC-157 + TB-500 + Tirzepatide. [Training history](#3-exercise). |
 | ✅ **Right metatarsal injury** | Past injury, resolved. [Training history](#3-exercise). |
 
 ### Family history
@@ -1238,6 +1242,10 @@ Laboratory dates are shown separately and may precede changes to the protocol. [
 
 ### Surgeries
 
+- **Right thigh lipoma excision**
+  - **Date**: Around 2017
+  - **Facility**: POLMED Gdańsk Manhattan, Gdańsk, Poland
+  - **Details**: Removal of a relatively large lipoma from the upper back of the right thigh, just below the buttock
 - **Sapphire FUE Hair Transplant**
   - **Date**: November 19, 2021
   - **Facility**: [EsteWorld](https://www.esteworld.com.tr/en) Istanbul, Turkey
@@ -1415,8 +1423,8 @@ Food adds unquantified Creatine, Taurine and other compounds. The Lycopene and M
 
 #### Vitamins and minerals
 
-- **Magnesium:** conservative supplemental accounting exceeds EFSA 250mg/day in all scenarios; Sauna also exceeds US 350mg/day. These limits mainly concern GI effects and exclude food Magnesium. Kidney impairment needs particular review. [EFSA limits](https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf) · [NIH guidance](https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/) · [Monitoring](#monitoring).
-- **Iron / M.5:** 18mg daily with Breakfast. Fiber and minerals may reduce absorption. [NOW label](https://www.nowfoods.com/products/supplements/iron-18-mg-veg-capsules) · [NIH guidance](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/) · [Monitoring](#monitoring).
+- **Magnesium:** conservative supplemental accounting exceeds EFSA 250mg/day in all scenarios; Sauna also exceeds US 350mg/day. These limits mainly concern GI effects and exclude food Magnesium. Kidney impairment needs particular review. [EFSA limits](https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf) · [NIH guidance](https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/).
+- **Iron / M.5:** 18mg daily with Breakfast. Fiber and minerals may reduce absorption. [NOW label](https://www.nowfoods.com/products/supplements/iron-18-mg-veg-capsules) · [NIH guidance](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/).
 - **Potassium:** do not add Potassium Salt by default; review with Kidney impairment or ACE-inhibitor/ARB/Potassium-sparing-diuretic use.
 
 | Nutrient | Quantified daily intake | Sources / remaining uncertainty |
@@ -1554,11 +1562,11 @@ Keep gram targets when changing scoops; for Collagen, calibrate to four original
 
 #### Training, Skin & joints
 
-- **Astaxanthin / M.9:** Double Wood AstaReal® supplies 12mg active Astaxanthin in 1 oil softgel with Breakfast. **Choose this 12mg routine OR the separate 24mg four-week trial; never combine them.** Public 2026 testing includes Double Wood and reports that selected products met their labeled amounts; match the purchased lot rather than assuming every lot was independently tested. Small human trials support possible Skin/recovery benefits; a direct dose comparison did not establish extra functional benefit at 24mg. [Response monitoring](#monitoring). The EU authorized supplement level is 8mg/day; 12mg exceeds it. The separate all-source ADI is 15.8mg/day at 79.1kg, with food and product overfill still extra; neither figure is an acute-toxicity threshold. [Dose comparison](https://doi.org/10.1016/j.scispo.2025.06.003) · [Testing](https://www.consumerlab.com/reviews/astaxanthin-supplements-review/astaxanthin/) · [EFSA](https://doi.org/10.2903/j.efsa.2020.5993) · [EU use conditions](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02017R2470-20260810)
+- **Astaxanthin / M.9:** Double Wood AstaReal® supplies 12mg active Astaxanthin in 1 oil softgel with Breakfast. **Choose this 12mg routine OR the separate 24mg four-week trial; never combine them.** Public 2026 testing includes Double Wood and reports that selected products met their labeled amounts; match the purchased lot rather than assuming every lot was independently tested. Small human trials support possible Skin/recovery benefits; a direct dose comparison did not establish extra functional benefit at 24mg. The EU authorized supplement level is 8mg/day; 12mg exceeds it. The separate all-source ADI is 15.8mg/day at 79.1kg, with food and product overfill still extra; neither figure is an acute-toxicity threshold. [Dose comparison](https://doi.org/10.1016/j.scispo.2025.06.003) · [Testing](https://www.consumerlab.com/reviews/astaxanthin-supplements-review/astaxanthin/) · [EFSA](https://doi.org/10.2903/j.efsa.2020.5993) · [EU use conditions](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02017R2470-20260810)
 - **Creatine / B.0.1:** 10g is the chosen high-maintenance dose; extra benefit over lower maintenance doses depends on the setting. Split it if needed for GI tolerance; no further increase is established. [Training trial](https://pubmed.ncbi.nlm.nih.gov/27523919/) [10g/20g cognition trial](https://pubmed.ncbi.nlm.nih.gov/37759877/)
 - **Collagen / B.0.3:** the standalone 4scoop serving (13.33g) is intentionally retained for connective-tissue loading. The frequently cited pre-exercise study used 15g Gelatin with Vitamin C, not this exact product or the full 25.83g daily combination. [Study](https://pubmed.ncbi.nlm.nih.gov/27852613/)
 - **Lycopene / L.9:** 30mg supplemental is the chosen Skin-focused dose; superiority over 20mg for visible results is unproven. Take with the existing fat-containing meals. [Dose-response trial](https://pubmed.ncbi.nlm.nih.gov/18689558/) [Skin trial](https://pubmed.ncbi.nlm.nih.gov/20854436/)
-- **Curcumin / L.10:** use Advanced Curcumin Elite™, not plain Curcumin Elite™ 02407. One softgel supplies Curcuminoids 200mg, Gingerols 60mg and Turmerones 75mg. It replaces the separate Curcumin/Ginger products; do not add either back or add Piperine. Better outcomes than Longvida® have not been established. [Advanced label](https://www.lifeextension.com/vitamins-supplements/item02324/advanced-curcumin-elite-ginger-turmerones-turmeric-extract) Disclose Garlic/Curcumin/Ginger/Omega-3 before surgery or with anticoagulants, Aspirin or NSAIDs. [Garlic safety](https://www.nccih.nih.gov/health/garlic) · [Monitoring](#monitoring).
+- **Curcumin / L.10:** use Advanced Curcumin Elite™, not plain Curcumin Elite™ 02407. One softgel supplies Curcuminoids 200mg, Gingerols 60mg and Turmerones 75mg. It replaces the separate Curcumin/Ginger products; do not add either back or add Piperine. Better outcomes than Longvida® have not been established. [Advanced label](https://www.lifeextension.com/vitamins-supplements/item02324/advanced-curcumin-elite-ginger-turmerones-turmeric-extract) Disclose Garlic/Curcumin/Ginger/Omega-3 before surgery or with anticoagulants, Aspirin or NSAIDs. [Garlic safety](https://www.nccih.nih.gov/health/garlic).
 - **Ceratiq® / L.11:** 350mg means Wheat Oil Extract, not isolated Ceramides. Assess dryness, texture and consistent photos after 12 weeks. It is Gluten-Free but contains Wheat; avoid with Wheat Allergy. [Label](https://www.lifeextension.com/vitamins-supplements/item02096/skin-restoring-ceramides) [Trial](https://pubmed.ncbi.nlm.nih.gov/31033133/)
 - **Glucosamine / A.8-9:** 1.5g Glucosamine Sulfate comes from 2.095g Glucosamine Potassium Sulfate Complex. Potassium/Chloride are unquantified; do not reuse an older formula's 245mg Potassium. It is Shellfish-derived. Retain for a measurable joint-symptom benefit; preventive benefit is uncertain. [Label](https://www.nowfoods.com/products/supplements/glucosamine-sulfate-750-mg-capsules) [Review](https://pubmed.ncbi.nlm.nih.gov/33488785/)
 - **Boswellia / A.7:** [Life Extension AprèsFlex®](https://www.lifeextension.com/vitamins-supplements/item01639/5-lox-inhibitor-with-apresflex) 1capsule/day (100mg extract; 20% AKBA = 20mg), **in addition to** Glucosamine A.8-9. This matches the label and studied dose. Take with or without food; prefer a meal if needed for GI tolerance. Aflapin®/AprèsFlex® has human trials for symptomatic knee osteoarthritis; preventive joint/tendon and longevity benefits remain unproven. Assess pain/function after 8–12 weeks; stop for intolerance. Review anticoagulants/antiplatelets or unusual bruising/bleeding with the existing Curcumin/Ginger/Garlic stack. Added benefit from combining Boswellia with Glucosamine is unproven. [30-day RCT](https://pubmed.ncbi.nlm.nih.gov/35512759/) [180-day RCT](https://pubmed.ncbi.nlm.nih.gov/39700461/) [NCCIH](https://www.nccih.nih.gov/health/boswellia) [Interactions](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/boswellia)
@@ -1570,7 +1578,7 @@ Keep gram targets when changing scoops; for Collagen, calibrate to four original
 - **Probiotics / M.1/M.4/E.3:** B. longum 35624® is the former B. infantis 35624 name. Gastrus® provides 400mln CFU/day across its two strains combined, not that amount per strain. Keep each for a measurable symptom response; the Gastrus® trial showed improvement around week 6. [Strain identity](https://www.symbiosys.pl/symbiosys-alflorex-46225.html) [Gastrus® trial](https://pubmed.ncbi.nlm.nih.gov/41821785/)
 - **Kijimea IBS PRO / M.2-3:** ongoing daily use alongside 35624® (M.1) and Gastrus® (M.4/E.3). Both capsules supply 1bln heat-inactivated cells/day, not CFU. Take them together in the Morning routine (~10am), swallowed whole with a glass of Water; food is optional and no superior time of day is established. Review symptom control and tolerability during routine follow-up. The pivotal trial lasted eight weeks and excluded other probiotics and IBD; added benefit with this stack, long-term outcomes and treatment of bowel inflammation remain unestablished. [Polish directions](https://kijimea.pl/products/kijimea-ibs-pro) · [Trial](https://pubmed.ncbi.nlm.nih.gov/32277872/)
 - **Butyrate / L.5/E.4:** 1g Sodium Butyrate supplies ~790mg Butyrate Ion (~800mg Butyric Acid equivalent). Debutir MAX's newer release system differs from the Forte used in the UC trial; clinical superiority is unproven. For IBD it remains an adjunct, with response assessed through symptoms and Calprotectin. [MAX label](https://polpharma.pl/produkty/debutir-max-500-mg-x-60-kaps/) [UC trial](https://pubmed.ncbi.nlm.nih.gov/41422374/)
-- **Berberine / L.14/E.11:** 500mg extract at 98% supplies 490mg HCl per capsule, 980mg/day. Published contaminant/microbiology reports do not verify potency. Assess the added value against the existing metabolic results. [Product and reports](https://bmpharma.pl/products/berberine) If GI intolerance develops, use the Lunch-only fallback; split dosing does not remove CYP interaction potential. [Interaction study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4898966/) · [Monitoring](#monitoring).
+- **Berberine / L.14/E.11:** 500mg extract at 98% supplies 490mg HCl per capsule, 980mg/day. Published contaminant/microbiology reports do not verify potency. Assess the added value against the existing metabolic results. [Product and reports](https://bmpharma.pl/products/berberine) If GI intolerance develops, use the Lunch-only fallback; split dosing does not remove CYP interaction potential. [Interaction study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4898966/).
 - **Garlic / L.15:** Garlzac® supplies 2.5mg SAC. Its higher marker content is not a proportional benefit claim; the exact ingredient has limited trial evidence. [Label](https://www.lifeextension.com/vitamins-supplements/item02530/aged-black-garlic) [Aged-Garlic review](https://pubmed.ncbi.nlm.nih.gov/40628369/)
 - **Milk Thistle / L.17/E.13:** the full daily regimen supplies 480mg Silymarin, 48mg Isosilybin A/B and 227.52mg Silybin across both blends (180mg +47.52mg from 160mg SILIPHOS®). Higher absorption does not establish prevention or Longevity benefit. Contains Soy. [Label](https://www.lifeextension.com/vitamins-supplements/item01922/european-milk-thistle) [Human absorption study](https://pubmed.ncbi.nlm.nih.gov/30635055/)
 
@@ -1586,7 +1594,7 @@ Keep gram targets when changing scoops; for Collagen, calibrate to four original
 
 #### Sleep & sexual health
 
-- **Blood pressure:** Citrulline 8g, Tadalafil, oral Minoxidil, Garlic, Berberine, Pycnogenol, Taurine and Sauna can combine their BP-lowering effects; timing separation does not remove systemic interactions. [Tadalafil label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cf9431ef-ea02-457d-b83a-ce13fb963d95) · [Monitoring](#monitoring).
+- **Blood pressure:** Citrulline 8g, Tadalafil, oral Minoxidil, Garlic, Berberine, Pycnogenol, Taurine and Sauna can combine their BP-lowering effects; timing separation does not remove systemic interactions. [Tadalafil label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cf9431ef-ea02-457d-b83a-ce13fb963d95).
 - **Melisen / E.5:** replaces standalone Melatonin. Its 30mg generic Saffron Extract is not the standardized trial product, and the complete blend is untested. Keep it only if sleep or next-day function improves without grogginess. The label advises against combining it with sedatives, hypnotics or antiepileptic medicines. [Label](https://bmpharma.pl/products/melisen) [Saffron trial](https://pubmed.ncbi.nlm.nih.gov/40698027/)
 - **Ashwagandha / E.7:** 500mg KSM-66 supplies 25mg Withanolides. Track a repeatable stress/sleep benefit; review Liver abnormalities or compatible symptoms. [Safety summary](https://www.nccih.nih.gov/health/ashwagandha)
 - **Silexan® / E.14:** Nature's Way CalmAid supplies 80mg Silexan per softgel. Take 1softgel each evening with food and a full glass of water; swallow whole. Evidence supports anxiety relief and associated sleep improvement, with benefit building over weeks. Review the complete regimen with a pharmacist before starting, especially Melisen (E.5) and the other calming supplements; this combination is unstudied. CalmAid advises consultation with medication use; Lasea's Silexan leaflet additionally cautions against combining with sedatives, other anxiety medicines or alcohol. Track anxiety, sleep and next-day function over 2–4 weeks; seek advice if unchanged after a month or sooner if worse. Stop for troublesome GI symptoms, daytime impairment or allergy. Use one Silexan product; Lasea would replace CalmAid. [CalmAid label](https://naturesway.com/products/calmaid) [Silexan leaflet](https://www.lasea.de/lasea/gebrauchsinformation) [Anxiety trial](https://pubmed.ncbi.nlm.nih.gov/24456909/)
