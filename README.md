@@ -1238,7 +1238,7 @@ Laboratory dates are shown separately and may precede changes to the protocol. [
 
 ### Genetic findings
 
-- [Family Finder DNA review](DNA/FAMILY_FINDER_REVIEW.md) (22 November 2026)
+- [FamilyTreeDNA.com](https://www.familytreedna.com) [Family Finder DNA review](DNA/FAMILY_FINDER_REVIEW.md)
   - **Heart.** The [atrial fibrillation scores](DNA/FAMILY_FINDER_REVIEW.md#prostate-cancer-atrial-fibrillation-alzheimers-and-coeliac-disease) disagreed. Bring recurrent irregular-rhythm alerts or palpitations to a clinician for ECG review. The [coronary score](DNA/FAMILY_FINDER_REVIEW.md#coronary-heart-disease) was also too uncertain to assign a risk group. Use measured lipids, blood pressure and family history.
   - **Blood sugar.** The type 2 diabetes score was around the 65th percentile among 313 Finnish, Iberian and Tuscan reference participants (roughly 49th–83rd). HbA1c measured 5.3% in July 2026.
   - **Digestion.** Two linked markers suggest lower lactose digestion in adulthood. Keep dairy that agrees with you. The lactose-free kefir and skyr already fit.
