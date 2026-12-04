@@ -1,6 +1,8 @@
 # Health Protocol
 ## *optimized for Health, Longevity, Looksmaxxing & Sexual Health*
 
+**Quick overview:** [Personal health profile](#at-a-glance) · [Health results](results.md).
+
 ## Table of Importance
 
 - [0. Behaviors](#0-behaviors)
@@ -69,6 +71,7 @@
 - [10. Peptides](#10-peptides)
   - [Injection supplies](#injection-supplies)
 - [11. Profile](#11-profile)
+  - [At a glance](#at-a-glance)
   - [Conditions](#conditions)
 - [Legend](#legend)
 - [Notes](#notes)
@@ -1146,6 +1149,45 @@ Current supplies from [medeocare](https://allegro.pl/uzytkownik/medeocare); 100p
 - **Luer syringes:** [Three-piece syringes](https://allegro.pl/oferta/strzykawki-10ml-iniekcyjne-3-czesciowe-strzykawka-luer-beroject-100szt-kdm-11018411826)
 
 ## 11. Profile
+
+### At a glance
+
+*Snapshot: 2 December 2026. Personal context, current written protocol and selected dated results for a quick review.*
+
+| Basics | Summary |
+| --- | --- |
+| **Personal** | Paweł Troka; male; born 14 February 1991 (35 at this snapshot); 180cm; Gdańsk, Poland. |
+| **Latest recorded body measurements** | 79.1kg and 13.7% body fat, partial-November 2026 Withings averages. Waist 80.5cm at the narrowest point, reported 7 November 2026. [Body composition](results.md#body-composition) · [Measurements](results.md#body-measurements). |
+| **Current health context** | IBS-U symptoms very well managed with the current supplement stack and diet; lactose intolerance; androgenetic alopecia; diastasis recti after hernia repair. [Known conditions](#known) · [Watchlist](#watchlist) · [Resolved history](#resolved) · [Surgeries](#surgeries). |
+| **Priorities** | Health, Longevity, Looksmaxxing and Sexual Health; leaner physique while preserving muscle, strength, recovery and libido. [Goals](#goals). |
+
+#### Protocol summary
+
+| Area | Current written plan |
+| --- | --- |
+| **Diet** | Protein-sparing Mediterranean caloric restriction. Default day: 2,524kcal · Protein196g (including Collagen) · Carbohydrate177g · Fat89g · Fiber51g; lactose-free dairy. [Diet](#4-diet) · [Totals](#totals). |
+| **Activity & sleep** | Five weekday strength sessions, four 20min easy Zone 2 finishes and weekend outdoor/social activity. Sleep target: ~8h asleep from ~9h in bed. [Exercise](#3-exercise) · [Sleep](#1-sleep). |
+| **Daily oral medicines** | Ezetimibe 10mg and Tadalafil 5mg at Lunch; Minoxidil 5mg in the Evening. [Lunch](#lunch) · [Evening](#evening). |
+| **Intermittent oral medicines** | Dutasteride 0.5mg every second day; Isotretinoin 10mg weekly, in the Evening. [Schedule](#evening). |
+| **Injections** | Tirzepatide 1.5mg weekly; BPC-157 250mcg daily; TB-500 2mg weekly; CJC-1295 with DAC 0.5–1mg weekly. Optional GHK-Cu: 1mg daily for ~1 month. [Peptide schedules and alternatives](#10-peptides). |
+| **GI supplements** | Psyllium Husk 10g/day across products; PHGG 7g powder/day; B. longum 35624®, Kijimea IBS PRO, Gastrus® and Sodium Butyrate. [Combined intake](#combined-supplement-intake) · [GI regimen](#gut--metabolic-support). |
+| **Other selected supplements** | Creatine monohydrate 10g/day across products; Iron 18mg/day; Berberine HCl 490mg twice daily; Vitamin D3 3,000IU/day; Omega-3 on non-Fatty-Fish days; multiple Evening sleep/calming supplements. [Full stack](#5-supplements-and-drugs) · [Vitamin/mineral totals](#vitamins-and-minerals). |
+| **Topicals** | Minoxidil for scalp, eyebrows and beard; RU58841 for scalp; Bimatoprost for eyebrows; topical retinoids in the skincare routine. [Haircare](#haircare) · [Eyebrows](#eyebrows) · [Beard](#beard) · [Skincare](#skincare). |
+
+#### Key results
+
+November device figures are partial-month averages from the 21 November import. Laboratory dates are shown separately and may precede changes to the protocol. [Full results and source notes](results.md).
+
+| Area | Period | Selected results |
+| --- | --- | --- |
+| **Blood pressure & sleep** | November 2026, partial month | Withings BP 114/76.3mmHg; Oura sleep 7.18h/night; Withings AHI estimate 5events/h. [Circulation](results.md#heart-and-circulation) · [Sleep](results.md#sleep-and-breathing). |
+| **Lipids** | July 2026 | LDL 68mg/dL; ApoB 0.6g/L; Triglycerides 57mg/dL; HDL 38mg/dL. [Panel](results.md#cardiac-health--coagulation). |
+| **Glucose regulation** | July 2026 | Glucose 86mg/dL; HbA1c 5.3%; Insulin 8.6µU/mL. [Panel](results.md#metabolic-health). |
+| **Kidney & liver markers** | July 2026 | Creatinine 0.96mg/dL; eGFR 101.5ml/min/1.73m²; ALT 18U/L; AST 33U/L; Direct Bilirubin 0.33mg/dL (reference <0.3). [Panel](results.md#metabolic-health). |
+| **Iron stores & Vitamin D** | July 2026 | Ferritin 42ng/ml; Vitamin D 46ng/ml. [Panel](results.md#micronutrients). |
+| **Thyroid** | September 2026 | TSH 4.25mIU/L, slightly above range; FT4 19.7pmol/L, within range. [Panel](results.md#thyroid-function) · [Watchlist](#watchlist). |
+| **Blood count** | September 2026 | Hemoglobin 15.3g/dL; Eosinophils 1.1×10⁹/L (15.5%), elevated. [Panel](results.md#morphology) · [Watchlist](#watchlist). |
+| **GI follow-up** | July → September 2026 | Stool Calprotectin 291.7 → <5µg/g; September Lactoferrin <0.10µg/ml. EPEC detected by September stool PCR; symptom relevance remains unclear. [Stool markers](results.md#stool-analysis) · [PCR](results.md#stool-pathogen-pcr). |
 
 ### Conditions
 
