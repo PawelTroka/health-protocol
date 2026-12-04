@@ -1159,7 +1159,7 @@ Current supplies from [medeocare](https://allegro.pl/uzytkownik/medeocare); 100p
 | **Personal** | Paweł Troka; polish male; born 14 February 1991 (35yo); 180cm; Gdańsk, Poland. |
 | **Body measurements** | 79.1kg and 13.7% body fat. Waist 80.5cm at the narrowest point. [Body composition](results.md#body-composition) · [Measurements](results.md#body-measurements). |
 | **Current health context** | IBS-U symptoms very well managed with the current supplement stack and diet; lactose intolerance; androgenetic alopecia; diastasis recti after hernia repair. [Known conditions](#known) · [Watchlist](#watchlist) · [Resolved history](#resolved) · [Surgeries](#surgeries). |
-| **Priorities** | Health, Longevity, Looksmaxxing and Sexual Health; leaner physique while improving muscle, strength, recovery and libido. [Goals](#goals). |
+| **Priorities** | Health, Longevity, Looksmaxxing and Sexual Health; leaner physique while improving muscle, strength, recovery and libido. [Goals](#Core-Philosophy). |
 
 #### Protocol summary
 
@@ -1227,11 +1227,6 @@ Laboratory dates are shown separately and may precede changes to the protocol. [
 | ✅ **Palatal lesion** | Excised 12 December 2025. [Surgery](#surgeries). |
 | ✅ **Right shoulder / scapular symptoms** | Past intermittent pain with heavier lifting; old scapular-area injury. Resolved, with improvement attributed to Tirzepatide + BPC-157 + TB-500. [Training history](#3-exercise). |
 | ✅ **Right metatarsal injury** | Past injury, resolved. [Training history](#3-exercise). |
-
-### Goals
-
-- **Physique:** leaner without losing muscle; better posture, broader shoulders and upper back (lateral delts, upper lats). [Exercise](#3-exercise) · [Measurements](results.md#body-measurements).
-- **Cut:** preserve strength, recovery and libido.
 
 ### Family history
 
