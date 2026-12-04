@@ -15,7 +15,6 @@
   - [Specialist Screenings](#specialist-screenings)
   - [Gastrointestinal Health](#gastrointestinal-health)
 - [3. Exercise](#3-exercise)
-  - [Gym access](#gym-access)
   - [Monday: Push](#monday-push-upper-chest-width-triceps-neck)
   - [Tuesday: Pull](#tuesday-pull-lats-upper-back-rear-delts-biceps-forearms)
   - [Wednesday: Legs](#wednesday-legs-glutehamstring-dominant)
@@ -269,12 +268,6 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 
 ## 3. Exercise
 
-### Gym access
-
-- **Subscription:** TROKA Software [Medicover Sport FIT&more Bez limitu](https://medicoversport.pl/pakiety/login). [Package details](#medicover-sport-details).
-- **Best gym in northern Poland:** [Well Fitness Gdańsk Oliwa](https://wellfitness.pl/silownia/gdansk/oliwa), al. Grunwaldzka 309, Gdansk. Open 24/7, including Medicover Sport QR entry.
-- **Best gym in central Poland:** [Sport Life Blue City](https://sportlife.pl/), Al. Jerozolimskie 179, Warsaw, Blue City level 3. Mon–Fri 06:00–23:00; weekends 08:00–20:00. [Medicover Sport entry rules](https://sportlife.pl/karty-benefitowe).
-
 ### Ultimate Optimized Daily Activity & Training Routine: Aesthetics, Longevity & Sexual Health
 
 #### Core Philosophy:
@@ -395,6 +388,12 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 **Cardio:**
 - 🥇 **Joker**: A random sport used for conditioning and socializing *(Climbing Gym, Squash, Padel, Obstacle Racing, Badminton, Tennis, Golf, Rugby, Volleyball, Basketball, Swimming, Football/Soccer, BJJ, Skiing/Snowboarding, Kayaking, Hiking, or Dancing)* 🥊 🤝 💚 ⏰
 
+
+### Gym access
+
+- **Subscription:** TROKA Software [Medicover Sport FIT&more Bez limitu](https://medicoversport.pl/pakiety/login). [Package details](#medicover-sport-details).
+- **Best gym in northern Poland:** [Well Fitness Gdańsk Oliwa](https://wellfitness.pl/silownia/gdansk/oliwa), al. Grunwaldzka 309, Gdansk. Open 24/7, including Medicover Sport QR entry.
+- **Best gym in central Poland:** [Sport Life Blue City](https://sportlife.pl/), Al. Jerozolimskie 179, Warsaw, Blue City level 3. Mon–Fri 06:00–23:00; weekends 08:00–20:00. [Medicover Sport entry rules](https://sportlife.pl/karty-benefitowe).
 
 ## 4. Diet
 
