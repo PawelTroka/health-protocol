@@ -395,6 +395,23 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 - **Best gym in northern Poland:** [Well Fitness Gdańsk Oliwa](https://wellfitness.pl/silownia/gdansk/oliwa), al. Grunwaldzka 309, Gdansk. Open 24/7, including Medicover Sport QR entry.
 - **Best gym in central Poland:** [Sport Life Blue City](https://sportlife.pl/), Al. Jerozolimskie 179, Warsaw, Blue City level 3. Mon–Fri 06:00–23:00; weekends 08:00–20:00. [Medicover Sport entry rules](https://sportlife.pl/karty-benefitowe).
 
+### Gym equipment
+
+- **Cable rope attachments:** 2x [Gymtek G-66391](https://allegro.pl/oferta/18060329282)
+- **Cable wrist cuffs:** [J Bryant padded neoprene cuffs](https://allegro.pl/oferta/19047160687)
+- **Cable ankle cuffs:** [Fitli FTL47 black 2-piece set](https://allegro.pl/oferta/18090269196); [unbranded pink 2-piece set](https://allegro.pl/oferta/18019685040)
+- **Lifting straps:** [Fitli FTL53 deadlift straps](https://allegro.pl/oferta/15366279614)
+- **Neck harness:** [Fitli chain head harness](https://allegro.pl/oferta/18538140976)
+- **Dip belt:** [Fitli FTL58 belt with chain](https://allegro.pl/oferta/15418911353)
+- **Barbell pads:** [Fitli foam hip-thrust pad](https://allegro.pl/oferta/15092921866)
+- **Ankle/wrist weights:** Fitli [2x1kg](https://allegro.pl/oferta/14405075771); [2x1.5kg](https://allegro.pl/oferta/14351564603); 2x [2x2kg](https://allegro.pl/oferta/18097457695)
+- **Wrist wraps:** [Fitli FTL16-BLACK 2-piece set](https://allegro.pl/oferta/17012786785)
+- **Training gloves:** unbranded [black, size M](https://allegro.pl/oferta/18401663272); [pink/black, size S](https://allegro.pl/oferta/18402346417)
+- **Hand gripper:** [Fitli FTL65 adjustable grip trainer](https://allegro.pl/oferta/15987543011)
+- **Exercise mats:** Fitli TPE, 183x61cm, 6mm; [turquoise/blue](https://allegro.pl/oferta/16549556157); [pastel pink/grey](https://allegro.pl/oferta/14449599187)
+- **Men's Massage roller:** [Gymtek FR0019 textured roller](https://allegro.pl/oferta/18060333947)
+- **Women's Massage roller:** [Gymtek EVA Queenfit textured roller](https://allegro.pl/oferta/walek-roller-do-masazu-eva-gymtek-14897857787)
+
 ## 4. Diet
 
 ### Protein-sparing Mediterranean Caloric-Restriction diet
