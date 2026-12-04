@@ -1407,7 +1407,7 @@ Tags apply to the written portion/preparation, not a certified product. **Unmark
 
 ### Medicover Sport details
 
-- **Package record:** the 24 October 2025 order confirms FIT&more Bez limitu from 1 November 2025 at 151zł/month. This is the original price; current price and active status need checking in the [account](https://medicoversport.pl/pakiety/login).
+- **Package record:** FIT&more Bez limitu at 151zł/month. This is the original price; current price and active status need checking in the [account](https://medicoversport.pl/pakiety/login).
 - **Entry:** use the [Medicover Sport app or SMS](https://medicoversport.pl/jak-korzystac-z-pakietu). Club coverage, visit intervals, repeat entries and any surcharges depend on the package; check its current rules in the app or via the [package-status instructions](https://medicoversport.pl/pytania-i-odpowiedzi). At Sport Life, register the QR entry at reception no earlier than 15min before training.
 
 ### Supplement details
