@@ -390,22 +390,29 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 - 🥇 **Joker**: A random sport used for conditioning and socializing *(Climbing Gym, Squash, Padel, Obstacle Racing, Badminton, Tennis, Golf, Rugby, Volleyball, Basketball, Swimming, Football/Soccer, BJJ, Skiing/Snowboarding, Kayaking, Hiking, or Dancing)* 🥊 🤝 💚 ⏰
 
 
+### Gym access
+
+- **Subscription:** TROKA Software [Medicover Sport FIT&more Bez limitu](https://medicoversport.pl/pakiety/login). [Package details](#medicover-sport-details).
+- **Best gym in northern Poland:** [Well Fitness Gdańsk Oliwa](https://wellfitness.pl/silownia/gdansk/oliwa), al. Grunwaldzka 309, Gdansk. Open 24/7, including Medicover Sport QR entry.
+- **Best gym in central Poland:** [Sport Life Blue City](https://sportlife.pl/), Al. Jerozolimskie 179, Warsaw, Blue City level 3. Mon–Fri 06:00–23:00; weekends 08:00–20:00. [Medicover Sport entry rules](https://sportlife.pl/karty-benefitowe).
+
 ### Gym equipment
 
-Allegro purchases from June, July and November 2026, checked against delivered orders on 3 December 2026. Quantities are purchased amounts.
+Allegro purchases from June, July, October and November 2026, checked against delivered orders on 4 December 2026. Quantities are purchased amounts.
 
-- **Cable rope attachments:** [Gymtek](https://allegro.pl/oferta/18060329282), 2x.
-- **Cable ankle cuffs:** [2-piece set](https://allegro.pl/oferta/18090269196), 2sets; [pink 2-piece set](https://allegro.pl/oferta/18019685040), 1set.
-- **Lifting straps:** [Deadlift straps](https://allegro.pl/oferta/15366279614), 1set.
-- **Neck harness:** [Chain head harness](https://allegro.pl/oferta/18538140976), 1x.
-- **Dip belt:** [Belt with chain](https://allegro.pl/oferta/15418911353), 1x.
-- **Barbell pads:** [Foam hip-thrust pad](https://allegro.pl/oferta/15092921866), 2x.
-- **Ankle/wrist weights:** [2x1kg](https://allegro.pl/oferta/14405075771), 1pair; [2x1.5kg](https://allegro.pl/oferta/14351564603), 1pair; [2x2kg](https://allegro.pl/oferta/18097457695), 2pairs.
-- **Wrist wraps:** [2-piece set](https://allegro.pl/oferta/17012786785), 1set.
-- **Training gloves:** [Black, size M](https://allegro.pl/oferta/18401663272), 1set; [pink/black, size S](https://allegro.pl/oferta/18402346417), 1set.
-- **Hand gripper:** [Adjustable grip trainer](https://allegro.pl/oferta/15987543011), 1x.
-- **Exercise mats:** TPE, 183x61cm, 6mm; [turquoise/blue](https://allegro.pl/oferta/16549556157), 1x; [pastel pink/grey](https://allegro.pl/oferta/14449599187), 1x.
-- **Massage roller:** [Textured Gymtek roller](https://allegro.pl/oferta/18060333947), 1x.
+- **Cable rope attachments:** [Gymtek G-66391](https://allegro.pl/oferta/18060329282), 2x.
+- **Cable wrist cuffs:** [J Bryant padded neoprene cuffs](https://allegro.pl/oferta/19047160687), 1pair.
+- **Cable ankle cuffs:** [Fitli FTL47 black 2-piece set](https://allegro.pl/oferta/18090269196), 2sets; [unbranded pink 2-piece set](https://allegro.pl/oferta/18019685040), 1set.
+- **Lifting straps:** [Fitli FTL53 deadlift straps](https://allegro.pl/oferta/15366279614), 1set.
+- **Neck harness:** [Fitli chain head harness](https://allegro.pl/oferta/18538140976), 1x.
+- **Dip belt:** [Fitli FTL58 belt with chain](https://allegro.pl/oferta/15418911353), 1x.
+- **Barbell pads:** [Fitli foam hip-thrust pad](https://allegro.pl/oferta/15092921866), 2x.
+- **Ankle/wrist weights:** Fitli [2x1kg](https://allegro.pl/oferta/14405075771), 1pair; [2x1.5kg](https://allegro.pl/oferta/14351564603), 1pair; [2x2kg](https://allegro.pl/oferta/18097457695), 2pairs.
+- **Wrist wraps:** [Fitli FTL16-BLACK 2-piece set](https://allegro.pl/oferta/17012786785), 1set.
+- **Training gloves:** unbranded [black, size M](https://allegro.pl/oferta/18401663272), 1set; [pink/black, size S](https://allegro.pl/oferta/18402346417), 1set.
+- **Hand gripper:** [Fitli FTL65 adjustable grip trainer](https://allegro.pl/oferta/15987543011), 1x.
+- **Exercise mats:** Fitli TPE, 183x61cm, 6mm; [turquoise/blue](https://allegro.pl/oferta/16549556157), 1x; [pastel pink/grey](https://allegro.pl/oferta/14449599187), 1x.
+- **Massage roller:** [Gymtek FR0019 textured roller](https://allegro.pl/oferta/18060333947), 1x.
 
 ## 4. Diet
 
@@ -1415,6 +1422,11 @@ Tags apply to the written portion/preparation, not a certified product. **Unmark
 - **IW.0.2/IW.0.3 hydration:** prepare the 2.5L electrolyte drink, put HBCD in the first portion that will be finished, then drink the remainder to thirst. Use pre/post dry body weight; fluid intake should not cause weight gain. Sauna adds the same IW.0.2 serving, **no second HBCD serving**. The combined dose exceeds the manufacturer's 4.1g serving, so review sweat losses, Blood Pressure and GI tolerance. [ALLHydrate label](https://aliness.pl/allhydrate-elektrolity-neutral-205-g-50-porcji/) [Fluid-replacement guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/)
 - **L.2-3 Omega-3:** skip capsules on the listed Salmon, Sardine or Mackerel days; Pollock does not qualify. Salmon 150g provides an estimated 1.8g EPA+DHA and Sardines 170g ~3.25g. The selected 180-softgel formula is 690mg EPA/310mg DHA per softgel. Two/day exceeds its usual one/day label direction and remains a review point. Do not increase; higher-dose trials show an Atrial-Fibrillation signal. Match the purchased lot to IFOS and review weekly intake/RBC Omega-3 Index. [Selected label](https://pl.iherb.com/pr/sports-research-omega-3-fish-oil-180-softgels/113871) [Sardine label](https://leclerc.com.pl/delicius-filety-z-sardynek-w-oliwie-z-oliwek) [Dose/AF evidence](https://pubmed.ncbi.nlm.nih.gov/34612056/)
 - **M.13 NAC:** keep the 1g Morning dose away from training; a human trial found altered exercise signaling. A Longevity dose is unestablished. [Human trial](https://pubmed.ncbi.nlm.nih.gov/23719546/)
+
+### Medicover Sport details
+
+- **Package record:** FIT&more Bez limitu at 151zł/month. This is the original price; current price and active status need checking in the [account](https://medicoversport.pl/pakiety/login).
+- **Entry:** use the [Medicover Sport app or SMS](https://medicoversport.pl/jak-korzystac-z-pakietu). Club coverage, visit intervals, repeat entries and any surcharges depend on the package; check its current rules in the app or via the [package-status instructions](https://medicoversport.pl/pytania-i-odpowiedzi). At Sport Life, register the QR entry at reception no earlier than 15min before training.
 
 ### Supplement details
 
