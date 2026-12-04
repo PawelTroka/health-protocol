@@ -271,9 +271,9 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 
 ### Gym access
 
-- **Subscription:** [Medicover Sport FIT&more Bez limitu](https://medicoversport.pl/pakiety/login). Check the club and service in the app before visiting; register entry on arrival. [Package details](#medicover-sport-details).
-- **Best in northern Poland (personal pick):** [Well Fitness Gdańsk Oliwa](https://wellfitness.pl/silownia/gdansk/oliwa), al. Grunwaldzka 309, Gdańsk. Open 24/7, including Medicover Sport QR entry.
-- **Best in Poland (personal pick):** [Sport Life Blue City](https://sportlife.pl/), Al. Jerozolimskie 179, Warszawa, level 3. Mon–Fri 06:00–23:00; weekends 08:00–20:00. [Medicover Sport entry rules](https://sportlife.pl/karty-benefitowe).
+- **Subscription:** TROKA Software [Medicover Sport FIT&more Bez limitu](https://medicoversport.pl/pakiety/login). [Package details](#medicover-sport-details).
+- **Best gym in northern Poland:** [Well Fitness Gdańsk Oliwa](https://wellfitness.pl/silownia/gdansk/oliwa), al. Grunwaldzka 309, Gdansk. Open 24/7, including Medicover Sport QR entry.
+- **Best gym in central Poland:** [Sport Life Blue City](https://sportlife.pl/), Al. Jerozolimskie 179, Warsaw, Blue City level 3. Mon–Fri 06:00–23:00; weekends 08:00–20:00. [Medicover Sport entry rules](https://sportlife.pl/karty-benefitowe).
 
 ### Ultimate Optimized Daily Activity & Training Routine: Aesthetics, Longevity & Sexual Health
 
