@@ -1234,7 +1234,7 @@ Laboratory dates are shown separately and may precede changes to the protocol. [
 
 ### Family history
 
-From family reports (updated 22 November 2026) and the MyHeritage tree.
+From family reports and [MyHeritage family tree](https://www.myheritage.pl/family-trees/witryna-rodzinna-bliscy/OYYV6TNT2CXYQCHOC4E5BZCE3DN2SFI).
 
 | Relative | Reported history | Age at death |
 | --- | --- | ---: |
@@ -1257,7 +1257,7 @@ From family reports (updated 22 November 2026) and the MyHeritage tree.
 | Older relatives | Strokes and cardiovascular disease. | |
 | Family overall | No reported cases of Alzheimer's disease or prostate cancer. | |
 
-**Family context:** Older relatives had almost no medical care, took no vitamin or other supplements, ate very poorly and lived in poverty and poor living conditions.
+**Family context:** Older relatives had almost no medical care, took no vitamins or other supplements, ate very poorly and lived in poverty and poor living conditions.
 
 ### Genetic findings
 
