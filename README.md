@@ -263,7 +263,7 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 
 ### Gastrointestinal Health
 - 🥈 Gastroscopy + Colonoscopy with CO2 and polypectomy (Every 5 years) 🚽 🔥 🎗️
-  - **context:** [possible hiatal hernia (past reflux)](#watchlist) and [possible IBD (suspected IBS-U)](#watchlist)
+  - **Context:** [Possible hiatal hernia / past reflux](#watchlist); [IBS-U](#known) with [prior IBD concern](#watchlist).
   - [Medical Center Gunarys](https://gunarys.pl/kolonoskopia-gdansk-gdynia) with [lek. Klaudiusz Rogalski](https://www.znanylekarz.pl/klaudiusz-rogalski/chirurg-gastrolog/gdansk)
     - Pros: selectable endoscopist; planned terminal-ileum attempt with photographic documentation; same-visit Gastroscopy; at least 2 biopsies from the terminal ileum and each colonic segment—including normal-appearing mucosa—and separate site-labelled containers can be agreed with the doctor before the procedure; small-polyp removal up to 1cm and clips are available.
     - Limitations: room-air rather than CO₂ insufflation; Diagnostyka+ histopathology without a guaranteed named IBD Pathologist; outpatient clinic with ambulance transfer to SOR for complications.
@@ -1158,43 +1158,17 @@ Current supplies from [medeocare](https://allegro.pl/uzytkownik/medeocare); 100p
 
 ### Basics
 
-*Personal context, current written protocol and selected dated results for a quick review.*
+*Personal context, current written plan and selected dated results.*
 
 | Basics | Summary |
 | --- | --- |
-| **Personal** | Paweł Troka; polish male; born 14 February 1991 (35yo); 180cm; Gdańsk, Poland. |
-| **Body measurements** | 79.1kg and 13.7% body fat. Waist 80.5cm at the narrowest point. [Body composition](results.md#body-composition) · [Measurements](results.md#body-measurements). |
-| **Current health context** | IBS-U symptoms very well managed with the current supplement stack and diet; lactose intolerance; androgenetic alopecia; diastasis recti after hernia repair. [Known conditions](#known) · [Watchlist](#watchlist) · [Resolved history](#resolved) · [Surgeries](#surgeries). |
-| **Surgery history & plans** | Right thigh lipoma excision; two hair transplants, including beard transplantation; palatal lesion excision; epigastric hernia repair; septorhinoplasty + conchoplasty. [Completed operations](#completed-surgeries). Genioplasty assessment in progress. [Plans & options](#planned-and-considered-surgery). |
-| **Priorities** | Health, Longevity, Looksmaxxing and Sexual Health; leaner physique while improving muscle, strength, recovery and libido. [Goals](#core-philosophy). |
-
-#### Protocol summary
-
-| Area | Current written plan |
-| --- | --- |
-| **Diet** | Protein-sparing Mediterranean caloric restriction. Default day: 2,524kcal · Protein196g (including Collagen) · Carbohydrate177g · Fat89g · Fiber51g; lactose-free dairy. [Diet](#4-diet) · [Totals](#totals). |
-| **Activity & sleep** | Five weekday strength sessions, four 20min easy Zone 2 finishes and weekend outdoor/social activity. Sleep target: ~8h asleep from ~9h in bed. [Exercise](#3-exercise) · [Sleep](#1-sleep). |
-| **Daily medicines** | Ezetimibe 10mg and Tadalafil 5mg at Lunch; Minoxidil 5mg in the Evening. [Lunch](#lunch) · [Evening](#evening). |
-| **Intermittent medicines** | Dutasteride 0.5mg every second day; Isotretinoin 10mg weekly, in the Evening. [Schedule](#evening). |
+| **Personal** | Paweł Troka; Polish male; born 14 February 1991; 180cm; Gdańsk, Poland. |
+| **Physique & priorities** | November 2026 partial averages: 79.1kg, 13.7% body fat; waist 80.5cm at the narrowest point on 7 November. Health, Longevity, Looksmaxxing and Sexual Health; leaner physique while improving muscle, strength, recovery and libido. [Body composition](results.md#body-composition) · [Measurements](results.md#body-measurements) · [Goals](#core-philosophy). |
+| **Current health** | IBS-U symptoms well controlled with supplements and diet; lactose intolerance; androgenetic alopecia; diastasis recti after hernia repair. [Conditions](#conditions) · [Surgeries](#surgeries). |
+| **Routine** | Protein-sparing Mediterranean diet; five weekday strength sessions plus cardio and weekend outdoor/social activity; sleep target ~8h. [Diet](#4-diet) · [Exercise](#3-exercise) · [Sleep](#1-sleep) · [Full stack](#5-supplements-and-drugs). |
+| **Medicines** | Daily: Ezetimibe 10mg, Tadalafil 5mg and oral Minoxidil 5mg. Dutasteride 0.5mg every second day; Isotretinoin 10mg weekly. [Lunch](#lunch) · [Evening](#evening). |
 | **Injections** | Tirzepatide 1.5mg weekly; BPC-157 250mcg daily; TB-500 2mg weekly; CJC-1295 with DAC 0.5–1mg weekly. [Peptide schedules and alternatives](#10-peptides). |
-| **GI supplements** | Psyllium Husk 10g/day across products; PHGG 7g powder/day; B. longum 35624®, Kijimea IBS PRO, Gastrus® and Sodium Butyrate. [Combined intake](#combined-supplement-intake) · [GI regimen](#gut--metabolic-support). |
-| **Other selected supplements** | Creatine monohydrate 10g/day across products; Iron 18mg/day; Berberine HCl 490mg twice daily; Vitamin D3 3,000IU/day; Omega-3 on non-Fatty-Fish days; multiple Evening sleep/calming supplements. [Full stack](#5-supplements-and-drugs) · [Vitamin/mineral totals](#vitamins-and-minerals). |
-| **Topicals** | Minoxidil for scalp, eyebrows and beard; RU58841 for scalp; Bimatoprost for eyebrows; topical retinoids in the skincare routine. [Haircare](#haircare) · [Eyebrows](#eyebrows) · [Beard](#beard) · [Skincare](#skincare). |
-
-#### Key results
-
-Laboratory dates are shown separately and may precede changes to the protocol. [Full results and source notes](results.md).
-
-| Area | Period | Selected results |
-| --- | --- | --- |
-| **Blood pressure & sleep** | November 2026, partial month | Withings BP 114/76.3mmHg; Oura sleep 7.18h/night; Withings AHI estimate 5events/h. [Circulation](results.md#heart-and-circulation) · [Sleep](results.md#sleep-and-breathing). |
-| **Lipids** | July 2026 | LDL 68mg/dL; ApoB 0.6g/L; Triglycerides 57mg/dL; HDL 38mg/dL. [Panel](results.md#cardiac-health--coagulation). |
-| **Glucose regulation** | July 2026 | Glucose 86mg/dL; HbA1c 5.3%; Insulin 8.6µU/mL. [Panel](results.md#metabolic-health). |
-| **Kidney & liver markers** | July 2026 | Creatinine 0.96mg/dL; eGFR 101.5ml/min/1.73m²; ALT 18U/L; AST 33U/L; Direct Bilirubin 0.33mg/dL (reference <0.3). [Panel](results.md#metabolic-health). |
-| **Iron stores & Vitamin D** | July 2026 | Ferritin 42ng/ml; Vitamin D 46ng/ml. [Panel](results.md#micronutrients). |
-| **Thyroid** | September 2026 | TSH 4.25mIU/L, slightly above range; FT4 19.7pmol/L, within range. [Panel](results.md#thyroid-function) · [Watchlist](#watchlist). |
-| **Blood count** | September 2026 | Hemoglobin 15.3g/dL; Eosinophils 1.1×10⁹/L (15.5%), elevated. [Panel](results.md#morphology) · [Watchlist](#watchlist). |
-| **GI follow-up** | July → September 2026 | Stool Calprotectin 291.7 → <5µg/g; September Lactoferrin <0.10µg/ml. EPEC detected by September stool PCR; symptom relevance remains unclear. [Stool markers](results.md#stool-analysis) · [PCR](results.md#stool-pathogen-pcr). |
+| **Selected results** | July 2026: LDL 68mg/dL, ApoB 0.6g/L, HbA1c 5.3%. November 2026 partial mean BP: 114/76.3mmHg. [Full results](results.md) · [Findings to follow](#watchlist). |
 
 ### Conditions
 
@@ -1207,33 +1181,33 @@ Laboratory dates are shown separately and may precede changes to the protocol. [
 | **Irritable bowel syndrome (IBS-U)** | Unclassified subtype; bloating, gas, abdominal pressure and pain. Symptoms very well managed with current supplements stack and diet. [GI watchlist](#watchlist). |
 | **Lactose intolerance** | Lactose-free dairy; portions adjusted to tolerance. [GI options](#-gi-options--personalize-portions). |
 | **Androgenetic alopecia** | Norwood 4 before the first hair transplant. [Hair](#hair) · [Transplants](#surgeries). |
-| **Diastasis recti (linea-alba widening)** | 4cm widening since childhood; no hernia after repair. [Childhood hernia](#resolved) · [Ultrasound](results.md#2026-05-19--abdominal-wall-ultrasound--after-repair). |
+| **Diastasis recti (linea-alba widening)** | Widening since childhood; measured up to ~4cm on 19 May 2026 ultrasound, with no hernia after repair. [Ultrasound](results.md#2026-05-19--abdominal-wall-ultrasound--after-repair). |
 
 #### Watchlist
 
 | Item | Context | Action |
 | --- | --- | --- |
-| **Possible subclinical hypothyroidism** | TSH 4.57 → 4.25mIU/L, July → September 2026; FT4 within range, thyroid antibodies negative. [Thyroid results](results.md#thyroid-function). | Review testing preparation and repeat thyroid tests; verify food Iodine before adding more. [Iodine guidance](https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/). |
+| **Possible subclinical hypothyroidism** | TSH 4.57 → 4.25mIU/L, July → September 2026; September FT4 19.7pmol/L, within range; thyroid antibodies negative. [Thyroid results](results.md#thyroid-function). | Review testing preparation and repeat thyroid tests; verify food Iodine before adding more. [Iodine guidance](https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/). |
 | **Eosinophilia** | 1.1×10⁹/L (15.5%) in September 2026. [Blood count](results.md#morphology). | Track on repeat blood count; review persistent elevation. |
 | **Inflammatory bowel disease (IBD)** | Previously suspected. Calprotectin 291.7µg/g in July → <5µg/g in September 2026; Lactoferrin <0.10µg/ml. [Stool results](results.md#stool-analysis). | Seek review **if** [persistent/worsening diarrhoea, rectal bleeding or unexplained weight loss develops](https://www.nhs.uk/conditions/inflammatory-bowel-disease/). |
 | **Recurrent external hemorrhoids** | At least 3 episodes; first at age 18 (high school), with a severe recurrence at age 35. Episodes resolved over time; currently resolved. | Monitor for recurrence. |
 | **Possible hiatal hernia / past reflux** | Past reflux during obesity and heavy lifting with a belt; now symptom-free after weight loss and training changes. Also a past episode of severe oesophageal pain/burning after an antibiotic lodged when swallowed without water. | Discuss this history when considering [gastroscopy](#gastrointestinal-health). Seek review **if** [reflux recurs or swallowing becomes painful/difficult](https://www.nhs.uk/conditions/hiatus-hernia/). [Colpermin deferred](#symptoms--follow-up). |
-| **Equivocal Centromere B** | September immunoblot equivocal (+), ANA IIFT negative. [Antibodies](results.md#anaena-immunoblot). | Seek review **if new** [cold-triggered finger colour changes or persistent puffy/tight fingers develop](https://rheumatology.uw.edu/patient-care/patient-information-portal/scleroderma). |
-| **Sleep-breathing signal** | Withings November AHI mean 5events/h; device estimate. [Sleep results](results.md#sleep-and-breathing). | Seek review **if** [breathing pauses/gasping, loud snoring or unexplained daytime sleepiness are noticed](https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms). |
-| **Enteropathogenic E. coli (EPEC)** | Detected in September stool PCR; its role in symptoms is unclear. [PCR](results.md#stool-pathogen-pcr). | Assess alongside current symptoms at [GI review](#gastrointestinal-health). |
-| **Urine Streptococcus agalactiae** | 2×10⁴CFU/ml in July; possible contamination/colonization. [Culture](results.md#urine-culture). | Seek review **if** urinary symptoms develop. |
-| **HSV IgG reactivity** | July index 1.19; this result does not identify the type or site. [Serology](results.md#infectious-diseases). | Clarify assay/type if clinically needed. |
+| **Equivocal Centromere B** | September 2026 immunoblot equivocal (+), ANA IIFT negative. [Antibodies](results.md#anaena-immunoblot). | Seek review **if new** [cold-triggered finger colour changes or persistent puffy/tight fingers develop](https://rheumatology.uw.edu/patient-care/patient-information-portal/scleroderma). |
+| **Sleep-breathing signal** | Withings November 2026 partial AHI mean 5events/h; device estimate. [Sleep results](results.md#sleep-and-breathing). | Seek review **if** [breathing pauses/gasping, loud snoring or unexplained daytime sleepiness are noticed](https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms). |
+| **Enteropathogenic E. coli (EPEC)** | Detected in September 2026 stool PCR; its role in symptoms is unclear. [PCR](results.md#stool-pathogen-pcr). | Assess alongside current symptoms at [GI review](#gastrointestinal-health). |
+| **Urine Streptococcus agalactiae** | 2×10⁴CFU/ml in July 2026; possible contamination/colonization. [Culture](results.md#urine-culture). | Seek review **if** urinary symptoms develop. |
+| **HSV IgG reactivity** | July 2026 index 1.19; this result does not identify the type or site. [Serology](results.md#infectious-diseases). | Clarify assay/type if clinically needed. |
+| **Sinus CT findings** | Preoperative inflammation history ([October 2025 CBCT](results.md#2025-10-27--dental-cbct)); 14 August 2026 CT: mild mucosal thickening and bilateral ostiomeatal swelling with segmental obstruction. [CT report](results/FacialCT-2026-08-14/README.md#official-radiology-report--2026-08-20). | Clarify current symptom status. |
 
 #### Resolved
 
 | Condition | History |
 | --- | --- |
-| ✅ **Nasal septal deviation** | Septorhinoplasty 28 February 2026. August CT: slight residual left-convex deviation, nasal passages patent. [CT](results.md#2026-08-14--facial-skeleton-ct) · [Surgery](#surgeries). |
-| ✅ **Sinus inflammation** | Preoperative sinus inflammation ([October 2025 CBCT](results.md#2025-10-27--dental-cbct)). August 2026 CT: mild mucosal thickening and bilateral ostiomeatal swelling/segmental obstruction. [CT report](results/FacialCT-2026-08-14/README.md#official-radiology-report--2026-08-20). |
-| ✅ **Epigastric hernia** | Present since childhood; possible familial tendency—maternal grandfather also had an abdominal hernia. 8×8mm defect repaired 13 January 2026; no hernia on May ultrasound. [Surgery](#surgeries) · [Family history](#family-history). |
-| ✅ **Palatal lesion** | Excised 12 December 2025. [Surgery](#surgeries). |
-| ✅ **Right thigh lipoma** | Removed around 2017 at POLMED Gdańsk Manhattan. [Surgery](#surgeries). |
-| ✅ **Right shoulder / scapular symptoms** | Past pain with heavier lifting and an old injury around the lower-right part of the right shoulder blade; the affected muscle was uncertain. Both now resolved, with improvement attributed to BPC-157 + TB-500 + Tirzepatide. [Training history](#3-exercise). |
+| ✅ **Nasal septal deviation** | Surgically treated; August 2026 CT showed patent nasal passages with slight residual deviation. [Surgery & CT follow-up](#completed-surgeries). |
+| ✅ **Epigastric hernia** | Childhood hernia repaired; no hernia on May 2026 ultrasound. Maternal grandfather had an abdominal hernia. [Surgery](#completed-surgeries) · [Family history](#family-history). |
+| ✅ **Palatal lesion** | Successfully excised. [Surgery](#completed-surgeries). |
+| ✅ **Right thigh lipoma** | Removed. [Surgery](#completed-surgeries). |
+| ✅ **Right shoulder / scapular symptoms** | Lifting-related shoulder pain and an old injury near the lower-right part of the right shoulder blade (muscle uncertain), both resolved; improvement attributed to BPC-157 + TB-500 + Tirzepatide. [Training history](#3-exercise). |
 | ✅ **Right metatarsal injury** | Past injury, resolved. [Training history](#3-exercise). |
 
 ### Family history
@@ -1248,8 +1222,6 @@ Laboratory dates are shown separately and may precede changes to the protocol. [
 
 [Completed surgeries](#completed-surgeries) · [Planned & considered surgery](#planned-and-considered-surgery)
 
-Appearance-related, functional and other operations share one history here. Recurring nonsurgical care stays under [Face](#face), [Eyes](#eyes), [Hair](#hair) and [ABS](#abs).
-
 #### Completed surgeries
 
 | Date | Operation | Details & follow-up |
@@ -1259,15 +1231,15 @@ Appearance-related, functional and other operations share one history here. Recu
 | 10 November 2025 | **Hairline + beard transplant — FUE extraction, DHI implantation** | [EsteWorld](https://www.esteworld.com.tr/en), Istanbul, Turkey; mild IV conscious sedation + local Lidocaine injections. 4,500 grafts for hairline lowering and beard transplantation, addressing a large upper facial third, further alopecia and a slightly patchy beard. |
 | 12 December 2025 | **Palatal lesion excision** | [Markiewicz Clinic](https://markiewiczclinic.com), Gdańsk, Poland; [Aleksandra Karkowska](https://www.znanylekarz.pl/aleksandra-karkowska-plichta/stomatolog/gdansk); local anesthesia injections. Lesion above the upper incisors found on [27 October 2025 dental CBCT](results/DentalCBCT-2025-10-27/DentalCBCT-2025-10-27.zip) during orthodontic treatment; successfully removed. |
 | 13 January 2026 | **Epigastric hernia repair (hernia linea alba)** | [Garden Clinic Hospital](https://gardenclinic.pl/pl/garden-clinic-hospital), Gdańsk, Poland; [Dr. Andrzej Lehmann](https://drlehmann.pl); deep IV sedation. Quick, successful no-mesh repair of the childhood 8×8mm defect confirmed on [4 December 2025 ultrasound](results/AbdominalWallUltrasound-2025-12-04/Report.pdf). [19 May 2026 ultrasound](results/AbdominalWallUltrasound-2026-05-19/Report.pdf): no hernia or pathological fluid; linea alba widening up to ~4cm, distinct from a hernia defect. Cautious progression with core exercises. [Before-and-after reports](results.md#2025-12-04--abdominal-and-abdominal-wall-ultrasound--before-repair). |
-| 28 February 2026 | **Septorhinoplasty + conchoplasty** | [Memorial Bahçelievler](https://www.memorial.com.tr/hastaneler-ve-tip-merkezleri/memorial-bahcelievler-hastanesi), Istanbul, Turkey; [Dr. Ahmet Altintas](https://ahmetaltintas.com/en/homepage/); general anesthesia. Four-hour open operation for breathing and appearance, addressing a 5° crooked nose and septal deviation identified on CBCT; moderate success. Recovery was ongoing with tip swelling as of 28 August 2026. |
+| 28 February 2026 | **Septorhinoplasty + conchoplasty** | [Memorial Bahçelievler](https://www.memorial.com.tr/hastaneler-ve-tip-merkezleri/memorial-bahcelievler-hastanesi), Istanbul, Turkey; [Dr. Ahmet Altintas](https://ahmetaltintas.com/en/homepage/); general anesthesia. Four-hour open operation for breathing and appearance, addressing a 5° crooked nose and septal deviation identified on CBCT; moderate success. [August 2026 CT](results.md#2026-08-14--facial-skeleton-ct): slight residual left-convex deviation, nasal passages patent. Recovery was ongoing with tip swelling as of 28 August 2026. |
 
 #### Planned and considered surgery
 
-**As of 4 December 2026:** genioplasty assessment is the active next step; no operation date is confirmed.
+*Status as of 4 December 2026.*
 
 | Procedure | Status | Context / next step |
 | --- | --- | --- |
-| <a id="surgery-genioplasty"></a>**Genioplasty / chin surgery** | **Planned — assessment pending** | Dr. Rafał Pokrowiecki, OT.CO: review the [14 August 2026 facial CT](results/FacialCT-2026-08-14/README.md), confirm candidacy and propose the technique, scope and next steps. CT resent with opening instructions on 27 November 2026. |
+| <a id="surgery-genioplasty"></a>**Genioplasty / chin surgery** | **Planned — assessment pending** | Dr. Rafał Pokrowiecki, OT.CO: review the [14 August 2026 facial CT](results/FacialCT-2026-08-14/README.md), confirm candidacy and propose the technique, scope and next steps. CT resent with opening instructions on 27 November 2026; no operation date confirmed. |
 | **Chin implant** | Alternative explored | Enquired with K2 on 6 March 2026 about an implant under local anesthesia as an alternative to genioplasty; technique remains undecided. |
 | <a id="surgery-eyelids"></a>**Upper + lower blepharoplasty** | Previously considered | K2 enquiry, 6 March 2026, for eyelid rejuvenation under local anesthesia. Scope and decision remain open. |
 | **Otoplasty** | Previously considered | K2 enquiry, 6 March 2026, for mild ear prominence, greater on the right, under local anesthesia. Decision remains open. |
