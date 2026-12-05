@@ -263,7 +263,7 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 
 ### Gastrointestinal Health
 - 🥈 Gastroscopy + Colonoscopy with CO2 and polypectomy (Every 5 years) 🚽 🔥 🎗️
-  - **Gastroscopy context:** [past reflux / possible hiatal hernia](#watchlist); discuss the indication with the gastroenterologist.
+  - **context:** [possible hiatal hernia (past reflux)](#watchlist) and [possible IBD (suspected IBS-U)](#watchlist)
   - [Medical Center Gunarys](https://gunarys.pl/kolonoskopia-gdansk-gdynia) with [lek. Klaudiusz Rogalski](https://www.znanylekarz.pl/klaudiusz-rogalski/chirurg-gastrolog/gdansk)
     - Pros: selectable endoscopist; planned terminal-ileum attempt with photographic documentation; same-visit Gastroscopy; at least 2 biopsies from the terminal ileum and each colonic segment—including normal-appearing mucosa—and separate site-labelled containers can be agreed with the doctor before the procedure; small-polyp removal up to 1cm and clips are available.
     - Limitations: room-air rather than CO₂ insufflation; Diagnostyka+ histopathology without a guaranteed named IBD Pathologist; outpatient clinic with ambulance transfer to SOR for complications.
