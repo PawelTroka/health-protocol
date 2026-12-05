@@ -75,7 +75,7 @@
   - [Conditions](#conditions)
   - [Family](#family-history)
   - [Genetics](#genetic-findings)
-  - [Surgeries](#surgeries)
+  - [Surgeries — completed & planned](#surgeries)
 - [Legend](#legend)
 - [Notes](#notes)
   - [Totals](#totals)
@@ -896,9 +896,11 @@ Follow the scheduled entries below. [Codes & preparation](#supplement-codes) · 
 ## 6. Looksmaxxing
 There are actual studies that confirm if you look younger and better you are more likely to participate in healthier activities which makes you look even better (positive feedback loop).
 
+**Surgery history & plans:** [Completed operations](#completed-surgeries) · [Planned & considered surgery](#planned-and-considered-surgery).
+
 ### Oral health / teethmaxxing
 - [Incognito](https://orthodonticassoc.com/treatments/incognito/) lingual orthodontic braces if uneven/crooked teeth or bite 🦷
-- Mandibular osteotomy (Bilateral Sagittal Split Osteotomy (BSSO) / jawline advancement) if orthodontics alone are not enough to fix bite/jaw alignment issues 🦷
+- [Mandibular osteotomy (BSSO) — conditional option](#surgery-bsso) 🦷
 - Wear retainers (nightly) if after orthodontic treatment 🦷
 - Mouthwash protocol:
   - After professional dentist cleaning: 0.2% chlorhexidine mouthwash like [Curasept](https://allegro.pl/oferta/plyn-do-plukania-curasept-ads-dna-220-chlorhexidine-0-20-200-ml-16510740761) (for a week) 🦷 🟡
@@ -938,6 +940,7 @@ There are actual studies that confirm if you look younger and better you are mor
 - SPF50+ lip balm [Avène 3g](https://www.eau-thermale-avene.pl/p/pomadka-do-ust-spf-50-3282770204797-808759b4) ☀️ 👨‍🦳
 
 ### Eyes
+- [Eyelid surgery — previously considered](#surgery-eyelids).
 - Under-eye moisturizer [Bioderma Atoderm Intensive Eye 100ml](https://www.doz.pl/p/bioderma-atoderm-intensive-eye-kojacy-krem-3w1-100-ml-146776) or [La Roche-Posay Toleriane Dermallergo Eyes 20ml](https://gemini.pl/la-roche-posay-toleriane-dermallergo-okolice-oczu-regenerujaca-pielegnacja-nawilzajaca-20-ml-0090968) (Twice daily) 💧 👨‍🦳
 - (optional) Under-eye PRF (Twice yearly) at [OW Beauty Studio](https://booksy.com/en-pl/198984_ow-beauty-studio_medycyna-estetyczna_20383_gdansk) 👨‍🦳
 - (optional) Tixel face+eyelids at [MED KOSMETOLOGICZNY INSTYTUT URODY](https://booksy.com/pl-pl/219487_med-kosmetologiczny-instytut-urody_medycyna-estetyczna_20383_gdansk) 👨‍🦳
@@ -978,7 +981,7 @@ There are actual studies that confirm if you look younger and better you are mor
 ### ABS
 - Aqualyx 4vials (monthly for 4 months; then yearly) at [Ambasada Piekna](https://booksy.com/en-pl/103304_ambasada-piekna-karolina-komolka_salon-kosmetyczny_21029_gdynia) 🗿
 - EmSculpt Neo (4-6 sessions, once per week; then yearly) at [Holiskin](https://booksy.com/en-pl/260740_holiskin_medycyna-estetyczna_20383_gdansk) 🗿 💪
-- (Optional) VASER High-Definition Lipo 🗿
+- [VASER High-Definition Lipo — optional candidate](#surgery-vaser) 🗿
 
 ### Body
 - Body Wash [La Roche-Posay Lipikar Syndet AP+](https://gemini.pl/la-roche-posay-lipikar-syndet-ap-krem-myjacy-do-ciala-uzupelniajacy-poziom-lipidow-od-urodzenia-zapas-400-ml-0121873) or [Ceramedx® Extra Gentle Body Cleanser](https://ceramedx.com/products/extra-gentle-body-cleanser) or [CeraVe Hydrating Cleanser](https://allegro.pl/oferta/cerave-emulsja-nawilzajaca-do-mycia-dla-skory-normalnej-i-suchej-1l-15502121864) 👨‍🦳 💧
@@ -1162,6 +1165,7 @@ Current supplies from [medeocare](https://allegro.pl/uzytkownik/medeocare); 100p
 | **Personal** | Paweł Troka; polish male; born 14 February 1991 (35yo); 180cm; Gdańsk, Poland. |
 | **Body measurements** | 79.1kg and 13.7% body fat. Waist 80.5cm at the narrowest point. [Body composition](results.md#body-composition) · [Measurements](results.md#body-measurements). |
 | **Current health context** | IBS-U symptoms very well managed with the current supplement stack and diet; lactose intolerance; androgenetic alopecia; diastasis recti after hernia repair. [Known conditions](#known) · [Watchlist](#watchlist) · [Resolved history](#resolved) · [Surgeries](#surgeries). |
+| **Surgery history & plans** | Right thigh lipoma excision; two hair transplants, including beard transplantation; palatal lesion excision; epigastric hernia repair; septorhinoplasty + conchoplasty. [Completed operations](#completed-surgeries). Genioplasty assessment in progress. [Plans & options](#planned-and-considered-surgery). |
 | **Priorities** | Health, Longevity, Looksmaxxing and Sexual Health; leaner physique while improving muscle, strength, recovery and libido. [Goals](#core-philosophy). |
 
 #### Protocol summary
@@ -1242,47 +1246,33 @@ Laboratory dates are shown separately and may precede changes to the protocol. [
 
 ### Surgeries
 
-- **Right thigh lipoma excision**
-  - **Date**: Around 2017
-  - **Facility**: POLMED Gdańsk Manhattan, Gdańsk, Poland
-  - **Details**: Removal of a relatively large lipoma from the upper back of the right thigh, just below the buttock
-- **Sapphire FUE Hair Transplant**
-  - **Date**: November 19, 2021
-  - **Facility**: [EsteWorld](https://www.esteworld.com.tr/en) Istanbul, Turkey
-  - **Surgeon**: [-](-)
-  - **Anesthesia**: Local anesthesia injections of Lidocaine
-  - **Rationale**: Norwood scale 4 genetic androgenetic alopecia inherited from father and great grandfather from mother's side
-  - **Details**: 4400 grafts collected and implanted via Sapphire FUE for hairline restoration
-- **Follicular Unit Extraction (FUE) + Direct Hair Implantation (DHI)**
-  - **Date**: November 10, 2025
-  - **Facility**: [EsteWorld](https://www.esteworld.com.tr/en) Istanbul, Turkey
-  - **Surgeon**: [-](-)
-  - **Anesthesia**: Mild IV conscious sedation + local anesthesia injections of Lidocaine
-  - **Rationale**: Large upper third of the face, further androgenetic alopecia and slightly patchy beard
-  - **Details**: 4500 grafts collected via FUE and injected via DHI for hairline lowering and beard transplantation
-- **Excision of Palatal Tumor**
-  - **Date**: December 12, 2025
-  - **Facility**: [Markiewicz Clinic](https://markiewiczclinic.com) Gdansk, Poland
-  - **Surgeon**: [Aleksandra Karkowska](https://www.znanylekarz.pl/aleksandra-karkowska-plichta/stomatolog/gdansk)
-  - **Anesthesia**: Local anesthesia injections
-  - **Rationale**: Tumor discovered in the palate above the first upper teeth via [Dental CBCT](results/DentalCBCT-2025-10-27/DentalCBCT-2025-10-27.zip) during orthodontic treatment
-  - **Details**: Removal of a tumor succesful
-- **Repair of Epigastric Hernia (Hernia Linea Alba)**
-  - **Date**: January 13, 2026
-  - **Facility**: [Garden Clinic Hospital](https://gardenclinic.pl/pl/garden-clinic-hospital) Gdansk, Poland
-  - **Surgeon**: [Dr. Andrzej Lehmann](https://drlehmann.pl)
-  - **Anesthesia**: Deep IV sedation
-  - **Rationale**: 8x8mm epigastric hernia defect present since childhood, confirmed by [ultrasound on December 4, 2025](results/AbdominalWallUltrasound-2025-12-04/Report.pdf)
-  - **Details**: Quick and succesful no-mesh repair of hernia linea albea
-  - **Recovery**: Post-operative [ultrasound (May 19, 2026)](results/AbdominalWallUltrasound-2026-05-19/Report.pdf) found no features of hernia or pathological fluid collections; linea alba width at the operated site up to ~4cm, distinct from a hernia defect. See the [before-and-after reports](results.md#2025-12-04--abdominal-and-abdominal-wall-ultrasound--before-repair). Progression with core exercises requires caution
-- **Septorhinoplasty + Conchoplasty**
-  - **Date**: February 28, 2026
-  - **Facility**: [Memorial Bahcelievler Hastanesi](https://www.memorial.com.tr/hastaneler-ve-tip-merkezleri/memorial-bahcelievler-hastanesi) Istanbul, Turkey
-  - **Surgeon**: [Dr. Ahmet Altintas](https://ahmetaltintas.com/en/homepage/)
-  - **Anesthesia**: General anesthesia
-  - **Rationale**: Performed for functional improvement (breathing) and aesthetics due to a 5° crooked nose and deviated septum (identified via CBCT).
-  - **Details**: 4-hour open septorhinoplasty with moderate success
-  - **Recovery**: Still ongoing up until at least 28 August 2026, some swelling still present at the tip of the nose
+[Completed surgeries](#completed-surgeries) · [Planned & considered surgery](#planned-and-considered-surgery)
+
+Appearance-related, functional and other operations share one history here. Recurring nonsurgical care stays under [Face](#face), [Eyes](#eyes), [Hair](#hair) and [ABS](#abs).
+
+#### Completed surgeries
+
+| Date | Operation | Details & follow-up |
+| --- | --- | --- |
+| Around 2017 | **Right thigh lipoma excision** | POLMED Gdańsk Manhattan, Gdańsk, Poland. Removal of a relatively large lipoma from the upper back of the right thigh, just below the buttock. |
+| 19 November 2021 | **Sapphire FUE hair transplant** | [EsteWorld](https://www.esteworld.com.tr/en), Istanbul, Turkey; local Lidocaine injections. 4,400 grafts for hairline restoration. Norwood 4 androgenetic alopecia; father and maternal great-grandfather affected. |
+| 10 November 2025 | **Hairline + beard transplant — FUE extraction, DHI implantation** | [EsteWorld](https://www.esteworld.com.tr/en), Istanbul, Turkey; mild IV conscious sedation + local Lidocaine injections. 4,500 grafts for hairline lowering and beard transplantation, addressing a large upper facial third, further alopecia and a slightly patchy beard. |
+| 12 December 2025 | **Palatal lesion excision** | [Markiewicz Clinic](https://markiewiczclinic.com), Gdańsk, Poland; [Aleksandra Karkowska](https://www.znanylekarz.pl/aleksandra-karkowska-plichta/stomatolog/gdansk); local anesthesia injections. Lesion above the upper incisors found on [27 October 2025 dental CBCT](results/DentalCBCT-2025-10-27/DentalCBCT-2025-10-27.zip) during orthodontic treatment; successfully removed. |
+| 13 January 2026 | **Epigastric hernia repair (hernia linea alba)** | [Garden Clinic Hospital](https://gardenclinic.pl/pl/garden-clinic-hospital), Gdańsk, Poland; [Dr. Andrzej Lehmann](https://drlehmann.pl); deep IV sedation. Quick, successful no-mesh repair of the childhood 8×8mm defect confirmed on [4 December 2025 ultrasound](results/AbdominalWallUltrasound-2025-12-04/Report.pdf). [19 May 2026 ultrasound](results/AbdominalWallUltrasound-2026-05-19/Report.pdf): no hernia or pathological fluid; linea alba widening up to ~4cm, distinct from a hernia defect. Cautious progression with core exercises. [Before-and-after reports](results.md#2025-12-04--abdominal-and-abdominal-wall-ultrasound--before-repair). |
+| 28 February 2026 | **Septorhinoplasty + conchoplasty** | [Memorial Bahçelievler](https://www.memorial.com.tr/hastaneler-ve-tip-merkezleri/memorial-bahcelievler-hastanesi), Istanbul, Turkey; [Dr. Ahmet Altintas](https://ahmetaltintas.com/en/homepage/); general anesthesia. Four-hour open operation for breathing and appearance, addressing a 5° crooked nose and septal deviation identified on CBCT; moderate success. Recovery was ongoing with tip swelling as of 28 August 2026. |
+
+#### Planned and considered surgery
+
+**As of 4 December 2026:** genioplasty assessment is the active next step; no operation date is confirmed.
+
+| Procedure | Status | Context / next step |
+| --- | --- | --- |
+| <a id="surgery-genioplasty"></a>**Genioplasty / chin surgery** | **Planned — assessment pending** | Dr. Rafał Pokrowiecki, OT.CO: review the [14 August 2026 facial CT](results/FacialCT-2026-08-14/README.md), confirm candidacy and propose the technique, scope and next steps. CT resent with opening instructions on 27 November 2026. |
+| **Chin implant** | Alternative explored | Enquired with K2 on 6 March 2026 about an implant under local anesthesia as an alternative to genioplasty; technique remains undecided. |
+| <a id="surgery-eyelids"></a>**Upper + lower blepharoplasty** | Previously considered | K2 enquiry, 6 March 2026, for eyelid rejuvenation under local anesthesia. Scope and decision remain open. |
+| **Otoplasty** | Previously considered | K2 enquiry, 6 March 2026, for mild ear prominence, greater on the right, under local anesthesia. Decision remains open. |
+| <a id="surgery-bsso"></a>**Mandibular osteotomy — Bilateral Sagittal Split Osteotomy (BSSO) / jaw advancement** | Conditional protocol option | If orthodontics alone cannot resolve bite/jaw alignment. Orthodontic compensation was chosen in March 2026; bimax surgery was declined then. |
+| <a id="surgery-vaser"></a>**VASER High-Definition Lipo** | Optional protocol candidate | Abdominal contouring option from [ABS](#abs); decision and timing remain open. |
 
 ## Legend
 
