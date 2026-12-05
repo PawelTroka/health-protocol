@@ -1234,7 +1234,30 @@ Laboratory dates are shown separately and may precede changes to the protocol. [
 
 ### Family history
 
-*Pending: [PR #150](https://github.com/PawelTroka/health-protocol/pull/150).*
+From family reports and [MyHeritage family tree](https://www.myheritage.pl/family-trees/witryna-rodzinna-bliscy/OYYV6TNT2CXYQCHOC4E5BZCE3DN2SFI).
+
+| Relative | Reported history | Age at death |
+| --- | --- | ---: |
+| Father | Hashimoto's thyroiditis since about 2016, migraines, brief past episodes of depression, anxiety disorders and hypertension. | |
+| Mother | Overweight and foot pain. | |
+| Maternal grandmother | Overweight and knee pain. | |
+| Maternal grandfather | Type 2 diabetes and hypertension around age 75. Enlarged prostate in old age, overweight, large appetite and abdominal hernia. | 84 |
+| Paternal grandmother | Elevated blood pressure, varicose veins, smoking history and bereavement stress. | 70 |
+| Paternal grandfather | Reported fatal heart attack. Nervous temperament. | 60 |
+| Maternal uncle | Alcohol-related problems and nervousness. | 60 |
+| Paternal uncle | Worked all day in the sun, then jumped into the water and drowned, cramps suspected. | 18 |
+| Maternal grandmother's sister | Died of leukemia. | 64 |
+| Maternal grandmother's father | Fatal stroke. | 76 |
+| Paternal grandfather's mother | Fatal stroke. | 63 |
+| Paternal grandmother's mother | Died of liver cancer. Onset after her 60th birthday. | 60 |
+| Maternal grandfather's brother | Stroke after age 80. | |
+| 3 other maternal grandfather's siblings | | >90 each |
+| Maternal grandmother's grandmother | | >90 |
+| Maternal grandmother's aunt | Leg fracture that did not heal. | |
+| Older relatives | Strokes and cardiovascular disease. | |
+| Family overall | No reported cases of Alzheimer's disease or prostate cancer. | |
+
+**Family context:** Older relatives had almost no medical care, took no vitamins or other supplements, ate very poorly and lived in poverty and poor living conditions.
 
 ### Genetic findings
 
