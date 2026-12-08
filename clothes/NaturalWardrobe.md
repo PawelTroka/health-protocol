@@ -8,18 +8,18 @@ Bought labels refer to the model family unless a specific purchased variant was 
 
 ## Table of contents
 
-- [AliExpress](#aliexpress) — price n/a · cotton, merino (unverified)
+- [AliExpress](#aliexpress)
 - [Allegro](#allegro) — 7.99–169.86 PLN · cotton, leather
-- [Answear](#answear) — price n/a · cotton, polyester
-- [Answear / Novesta](#answear--novesta) — 159.99 PLN · cotton, rubber (unverified)
+- [Answear](#answear) — cotton, polyester
+- [Answear / Novesta](#answear--novesta) — 159.99 PLN · cotton
 - [Artcoll](#artcoll) — 228.60–278.10 PLN · merino wool
 - [ASKET](#asket) — ~221.91–1,065.17 PLN · cotton, merino, recycled wool
 - [AYA EU](#aya-eu) — ~99.06–118.59 PLN · Pima cotton
-- [Bergfreunde](#bergfreunde) — from ~463.70 PLN · materials n/a
+- [Bergfreunde](#bergfreunde) — from ~463.70 PLN
 - [Betlewski](#betlewski) — 119.99 PLN · leather
 - [Bonprix](#bonprix) — 69.99 PLN · cotton
 - [C&A](#ca) — 119.99 PLN · cotton
-- [Ceneo (comparison lead)](#ceneo-comparison-lead) — price n/a · wool, silk, elastane
+- [Ceneo (comparison lead)](#ceneo-comparison-lead) — wool, silk, elastane
 - [Colorful Standard](#colorful-standard) — ~355.06 PLN · cotton
 - [COS](#cos) — 500–650 PLN · wool, linen, cotton/lyocell
 - [Cottonique](#cottonique) — ~94.10–143.20 PLN · cotton
@@ -30,13 +30,13 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - [Dilling](#dilling) — 299.99 PLN · merino wool
 - [Discover Polska](#discover-polska) — 38.38 PLN · cotton
 - [Doppelgänger](#doppelgänger) — ~177.48–266.25 PLN · linen
-- [Dstreet](#dstreet) — 59.99–79.99 PLN · cotton (claimed)
+- [Dstreet](#dstreet) — 59.99–79.99 PLN · cotton
 - [Duckfeet](#duckfeet) — ~927.58–1,105.11 PLN · leather, wool, rubber
 - [eGARNITUR](#egarnitur) — 450 PLN · cotton, linen, polyester, viscose, elastane
 - [Ethletic](#ethletic) — ~332.42 PLN · cotton, rubber
-- [Ethletic outlet](#ethletic-outlet) — price n/a · materials n/a
+- [Ethletic outlet](#ethletic-outlet)
 - [Foster Natur](#foster-natur) — ~975.96 PLN · merino wool
-- [Fruty.pl](#frutypl) — 23.90 PLN · materials n/a
+- [Fruty.pl](#frutypl) — 23.90 PLN
 - [Grafihaft](#grafihaft) — 182.90–199.90 PLN · merino wool
 - [H&M online](#hm-online) — 127.99–350 PLN · cotton, linen, polyester
 - [Harris Wharf London](#harris-wharf-london) — ~3,062.36 PLN · wool
@@ -46,15 +46,15 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - [Key](#key) — 69.90 PLN · cotton
 - [KlasyczneButy.pl](#klasycznebutypl) — 949 PLN · leather
 - [KoloryBawełny.pl](#kolorybawełnypl) — 10.99–48.99 PLN · cotton
-- [Koszulki.pl](#koszulkipl) — price n/a · cotton, Lycra
+- [Koszulki.pl](#koszulkipl) — cotton, Lycra
 - [Kubenz](#kubenz) — 29.99–79.99 PLN · cotton
 - [Lasota](#lasota) — 319 PLN · merino, acrylic
 - [Levi’s](#levis) — 509.90 PLN · cotton
 - [M-Production](#m-production) — 22.19–24.29 PLN · cotton
 - [Mango Outlet](#mango-outlet) — 39.99–193.99 PLN · cotton
-- [Marks & Spencer](#marks--spencer) — price n/a · cotton, elastane
+- [Marks & Spencer](#marks--spencer) — cotton, elastane
 - [Martexsklep.pl](#martexskleppl) — 33.99–39.99 PLN · cotton
-- [Massimo Dutti](#massimo-dutti) — price n/a · wool
+- [Massimo Dutti](#massimo-dutti) — wool
 - [Mastivo](#mastivo) — 36.99 PLN · cotton
 - [Meerino.pl](#meerinopl) — 160.65 PLN · merino wool
 - [Meermin](#meermin) — ~887.64 PLN · leather
@@ -64,19 +64,19 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - [Natural World Eco](#natural-world-eco) — ~97.64–199.72 PLN · cotton, rubber
 - [Ochnik](#ochnik) — 39.90 PLN · cotton
 - [Ombre](#ombre) — 49.99–189.99 PLN · cotton
-- [OwocowaKoszulka.pl](#owocowakoszulkapl) — price n/a · cotton, Lycra
+- [OwocowaKoszulka.pl](#owocowakoszulkapl) — cotton, Lycra
 - [Primark](#primark) — 39–80 PLN · cotton
 - [Primas](#primas) — 12.99 PLN · cotton
 - [Propom.pl](#propompl) — 20.20 PLN · cotton
 - [Protexor](#protexor) — 17.54 PLN · cotton
 - [Rawganique](#rawganique) — ~77.53–486.86 PLN · cotton, linen, merino, rubber
 - [Reserved](#reserved) — 59.99–89.99 PLN · cotton
-- [Rexlander](#rexlander) — price n/a · cotton, elastane
+- [Rexlander](#rexlander) — cotton, elastane
 - [RockPoint](#rockpoint) — 299.95 PLN · merino wool
 - [Sinsay](#sinsay) — 55.99–69.99 PLN · cotton
 - [Suitsupply](#suitsupply) — 2,468 PLN · wool
 - [Sunspel](#sunspel) — ~998.60–2,094.83 PLN · linen
-- [Temu](#temu) — 36.37–75.83 PLN · cotton (some unverified)
+- [Temu](#temu) — 36.37–75.83 PLN · cotton
 - [Tezenis](#tezenis) — 44.99 PLN · cotton
 - [UbieramyEkipy](#ubieramyekipy) — 19.99 PLN · cotton
 - [UNIQLO](#uniqlo) — ~88.32–398.99 PLN · cotton, linen, merino, cashmere, polyester
