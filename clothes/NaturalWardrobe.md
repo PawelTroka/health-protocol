@@ -2,7 +2,7 @@
 
 Recorded 2–6 December 2026. Historical prices and stock, not a fresh price refresh. Shipping/import fees extra unless stated.
 
-Declarations concern the specified textile fabric and colour. Thread, labels, elastic, hardware, linings and whole-shoe construction were not universally established as natural. Rejected/held records remain for completeness.
+Declarations concern the specified textile fabric and colour. Thread, labels, elastic, hardware, linings and whole-shoe construction were not universally established as natural. Entries with documented artificial materials are excluded.
 
 Bought labels refer to the model family unless a specific purchased variant was stated. Galeria Bałtycka stock is a 6 December snapshot, not a reservation.
 
@@ -10,18 +10,15 @@ Bought labels refer to the model family unless a specific purchased variant was 
 
 - [AliExpress](#aliexpress)
 - [Allegro](#allegro) — 7.99–169.86 PLN · cotton, leather
-- [Answear](#answear) — cotton, polyester
 - [Answear / Novesta](#answear--novesta) — 159.99 PLN · cotton
 - [Artcoll](#artcoll) — 228.60–278.10 PLN · merino wool
 - [ASKET](#asket) — ~221.91–1,065.17 PLN · cotton, merino, recycled wool
-- [AYA EU](#aya-eu) — ~99.06–118.59 PLN · Pima cotton
 - [Bergfreunde](#bergfreunde) — from ~463.70 PLN
 - [Betlewski](#betlewski) — 119.99 PLN · leather
 - [Bonprix](#bonprix) — 69.99 PLN · cotton
 - [C&A](#ca) — 119.99 PLN · cotton
-- [Ceneo (comparison lead)](#ceneo-comparison-lead) — wool, silk, elastane
 - [Colorful Standard](#colorful-standard) — ~355.06 PLN · cotton
-- [COS](#cos) — 500–650 PLN · wool, linen, cotton/lyocell
+- [COS](#cos) — 500–650 PLN · wool, linen
 - [Cottonique](#cottonique) — ~94.10–143.20 PLN · cotton
 - [CottonMania](#cottonmania) — 36.85 PLN · cotton
 - [Cropp](#cropp) — 29.99–99.99 PLN · cotton
@@ -32,27 +29,23 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - [Doppelgänger](#doppelgänger) — ~177.48–266.25 PLN · linen
 - [Dstreet](#dstreet) — 59.99–79.99 PLN · cotton
 - [Duckfeet](#duckfeet) — ~927.58–1,105.11 PLN · leather, wool, rubber
-- [eGARNITUR](#egarnitur) — 450 PLN · cotton, linen, polyester, viscose, elastane
 - [Ethletic](#ethletic) — ~332.42 PLN · cotton, rubber
 - [Ethletic outlet](#ethletic-outlet)
 - [Foster Natur](#foster-natur) — ~975.96 PLN · merino wool
 - [Fruty.pl](#frutypl) — 23.90 PLN
 - [Grafihaft](#grafihaft) — 182.90–199.90 PLN · merino wool
-- [H&M online](#hm-online) — 127.99–350 PLN · cotton, linen, polyester
+- [H&M online](#hm-online) — 139.99–350 PLN · cotton, linen
 - [Harris Wharf London](#harris-wharf-london) — ~3,062.36 PLN · wool
 - [House](#house) — 39.99–119.99 PLN · cotton, linen
-- [Intimissimi Uomo](#intimissimi-uomo) — 149.90 PLN · cotton, elastane
+- [Intimissimi Uomo](#intimissimi-uomo) — 149.90 PLN · cotton
 - [KENT](#kent) — ~139.10 PLN · Supima cotton
 - [Key](#key) — 69.90 PLN · cotton
 - [KlasyczneButy.pl](#klasycznebutypl) — 949 PLN · leather
 - [KoloryBawełny.pl](#kolorybawełnypl) — 10.99–48.99 PLN · cotton
-- [Koszulki.pl](#koszulkipl) — cotton, Lycra
 - [Kubenz](#kubenz) — 29.99–79.99 PLN · cotton
-- [Lasota](#lasota) — 319 PLN · merino, acrylic
 - [Levi’s](#levis) — 509.90 PLN · cotton
 - [M-Production](#m-production) — 22.19–24.29 PLN · cotton
 - [Mango Outlet](#mango-outlet) — 39.99–193.99 PLN · cotton
-- [Marks & Spencer](#marks--spencer) — cotton, elastane
 - [Martexsklep.pl](#martexskleppl) — 33.99–39.99 PLN · cotton
 - [Massimo Dutti](#massimo-dutti) — wool
 - [Mastivo](#mastivo) — 36.99 PLN · cotton
@@ -64,14 +57,12 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - [Natural World Eco](#natural-world-eco) — ~97.64–199.72 PLN · cotton, rubber
 - [Ochnik](#ochnik) — 39.90 PLN · cotton
 - [Ombre](#ombre) — 49.99–189.99 PLN · cotton
-- [OwocowaKoszulka.pl](#owocowakoszulkapl) — cotton, Lycra
 - [Primark](#primark) — 39–80 PLN · cotton
 - [Primas](#primas) — 12.99 PLN · cotton
 - [Propom.pl](#propompl) — 20.20 PLN · cotton
 - [Protexor](#protexor) — 17.54 PLN · cotton
 - [Rawganique](#rawganique) — ~77.53–486.86 PLN · cotton, linen, merino, rubber
 - [Reserved](#reserved) — 59.99–89.99 PLN · cotton
-- [Rexlander](#rexlander) — cotton, elastane
 - [RockPoint](#rockpoint) — 299.95 PLN · merino wool
 - [Sinsay](#sinsay) — 55.99–69.99 PLN · cotton
 - [Suitsupply](#suitsupply) — 2,468 PLN · wool
@@ -79,7 +70,7 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - [Temu](#temu) — 36.37–75.83 PLN · cotton
 - [Tezenis](#tezenis) — 44.99 PLN · cotton
 - [UbieramyEkipy](#ubieramyekipy) — 19.99 PLN · cotton
-- [UNIQLO](#uniqlo) — ~88.32–398.99 PLN · cotton, linen, merino, cashmere, polyester
+- [UNIQLO](#uniqlo) — ~88.32–398.99 PLN · cotton, linen, merino, cashmere
 - [Vistula](#vistula) — 79.99–99.99 PLN · cotton
 - [Wasserman](#wasserman) — 56.86 PLN · cotton
 - [Willsoor](#willsoor) — 99 PLN · linen
@@ -88,9 +79,9 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - [Wólczanka](#wólczanka) — 149.99–199.99 PLN · cotton
 - [Würzburger Sportversand](#würzburger-sportversand) — ~1,419.78 PLN · merino wool
 - [Zalando](#zalando) — 179–188.95 PLN · cotton
-- [Zara](#zara) — 159 PLN · cotton, wool, polyester
+- [Zara](#zara) — 159 PLN · cotton, wool
 
-*Recorded prices include packs/excluded items. ~ = [PLN estimate](https://static.nbp.pl/dane/kursy/xml/a238z261208.xml).*
+*Recorded prices include packs. ~ = [PLN estimate](https://static.nbp.pl/dane/kursy/xml/a238z261208.xml).*
 
 ## AliExpress
 
@@ -499,15 +490,6 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - **Notes:** Allegro — seller not recorded
 - **Last recorded:** 2026-12-04
 
-## Answear
-
-### [Madison DK0A4YER](https://answear.com/p/dickies-kurtka-jeansowa-madison-meska-kolor-niebieski-przejsciowa-dk0a4yer-1492217)
-
-**price not verified · Earlier excluded / unresolved**
-
-- **Notes:** 100% cotton main shell and no body lining, but pocket lining 78% polyester / 22% cotton. Excluded.
-- **Last recorded:** 2026-12-02
-
 ## Answear / Novesta
 
 ### [Novesta Star Master All Black / AnswearN572019](https://www.gonovesta.com/en/star-master-all-black)
@@ -587,41 +569,6 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - **Notes:** Warm overshirt, not certified rain jacket. Current product fabric 280 gsm conflicts older category 400 gsm; use current product description. | Both disclosed shell and lining natural; sewing thread/labels not disclosed | Original catalogue; many upper fits and prices superseded by your tighter and cheaper brief.
 - **Last recorded:** 2026-12-02
 
-## AYA EU
-
-### [Men's Organic Pima Cotton T-Shirt](https://www.ecoaya.eu/products/mens-organic-pima-cotton-t-shirt)
-
-**26.72 EUR · Earlier option**
-
-- **Variant:** Black, grey, white, navy plus plant-dyed/undyed and accent variants listed.
-- **Material:** 100% organic Pima cotton fabric; 100% cotton thread; organic cotton label. The garment anatomy lists silicone finishing and synthetic GOTS label ink.
-- **Fit / size:** Regular. | S–XXL. Model is 185 cm tall, with chest 97 cm and waist 81 cm, and wears M. User’s chest 105 cm may favour an L trial. No garment measurement chart was extracted.
-- **Availability:** PREORDER, ships by 31 March 2027; not immediate wardrobe stock.
-- **Notes:** Long wait; cotton construction does not make silicone/ink/dye natural. Do not repeat unsupported health marketing. | STRONG textile construction declaration, but NOT entirely natural finishes. Generic 'chemical-free' banner conflicts with anatomy; confirm exact variant. | 20% PREORDER offer until 7 December; regular €33.40. Paid in full on order. | Original catalogue; many upper fits and prices superseded by your tighter and cheaper brief.
-- **Last recorded:** 2026-12-02
-
-### [Men's Organic Pima Cotton V-Neck T-Shirt](https://www.ecoaya.eu/collections/all-products/products/mens-organic-pima-cotton-v-neck-t-shirt)
-
-**26.72 EUR · Earlier option**
-
-- **Variant:** Black, grey, navy, white, undyed and accent colours listed.
-- **Material:** Organic cotton fabric with cotton thread and organic cotton label declared in the brand’s garment anatomy. Silicone finish and synthetic label ink require variant scrutiny.
-- **Fit / size:** Regular V-neck. | S–XXL; exact chest chart unverified. M/L comparison appropriate.
-- **Availability:** PREORDER shipping by 31 March 2027; not ready to ship.
-- **Notes:** Generic chemical-free claim should not override component list; delayed delivery dominates current value. | STRONG natural textile construction declaration; finishes not universally natural. | 20% PREORDER offer until 7 December; regular €33.40. Payment in full upfront. | Original catalogue; many upper fits and prices superseded by your tighter and cheaper brief.
-- **Last recorded:** 2026-12-02
-
-### [Organic Pima Cotton Boxer Briefs](https://www.ecoaya.eu/products/organic-pima-cotton-boxer-briefs)
-
-**22.32 EUR · Earlier option**
-
-- **Variant:** Black, grey, navy, white, undyed, blue, green and maroon variants.
-- **Material:** Cotton fabric, thread and labels; maker's anatomy also lists silicone finishing and synthetic label ink. Elastic details should be confirmed for chosen EU version.
-- **Fit / size:** Anatomical boxer briefs; regular silhouette. | S–XXL listed.
-- **Availability:** PREORDER paid now; estimated ship by 31 March 2027. €22.32 promotion through 7 December; regular €27.90.
-- **Notes:** Preorder delay; default coloured versions have synthetic finishes. Specific undyed/chemical-free versions require separate confirmation. Underwear return wording differs between pages. | Natural fibres declared; synthetic finish/ink disclosed. Not literal all-natural material. | Original catalogue; many upper fits and prices superseded by your tighter and cheaper brief.
-- **Last recorded:** 2026-12-02
-
 ## Bergfreunde
 
 ### [Duckfeet Fyn at Bergfreunde](https://www.bergfreunde.eu/duckfeet-fyn-casual-shoes/)
@@ -666,15 +613,6 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - **Notes:** Not listed in current Galeria Bałtycka shop directory.
 - **Last recorded:** 2026-12-04
 
-## Ceneo (comparison lead)
-
-### [Merino/silk sports tee](https://www.ceneo.pl/92150246)
-
-**price not verified · Earlier excluded / unresolved**
-
-- **Notes:** Sports blend: 70% wool / 28% silk / 2% elastane. Distinct from Engel Natur’s 70/30 natural-fibre blend.
-- **Last recorded:** 2026-12-02
-
 ## Colorful Standard
 
 ### [Classic Organic Hood, Deep Black](https://colorfulstandard.com/products/classic-organic-hood-hoodie-deep-black-male)
@@ -689,13 +627,6 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - **Last recorded:** 2026-12-02
 
 ## COS
-
-### [COS cotton straight-leg chinos 1289394002, beige](https://www.cos.com/pl-pl/men/menswear/trousers/regular-fit/straightleg/product/cotton-straight-leg-chinos-beige-1289394002)
-
-**price not verified · Earlier excluded / unresolved**
-
-- **Notes:** FAIL strict natural-fibre requirement | 55% cotton 45% lyocell; lyocell is regenerated cellulose, not a natural fibre under strict taxonomy. Do not conflate with cotton 100% model 1367930001.
-- **Last recorded:** 2026-12-02
 
 ### [Fluid linen wide-leg trousers, black,1262170001](https://www.cos.com/pl-pl/men/menswear/trousers/relaxed-fit/wideleg/product/fluid-linen-wide-leg-trousers-black-1262170001)
 
@@ -1033,19 +964,6 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - **Notes:** Not established waterproof, technical hiking or mountaineering footwear. Thread/adhesive/coating remain unspecified. | Natural principal materials; whole-shoe100%natural NOT established
 - **Last recorded:** 2026-12-02
 
-## eGARNITUR
-
-### [KRETA cotton/linen blazer](https://egarnitur-lodz.pl/produkt/marynarka-kreta-bawelna-len-bawelniana-podszewka/)
-
-**450 PLN · Rejected: fabric**
-
-- **Variant:** Grey
-- **Material:** Shell 50% cotton 30% linen 13% polyester 6% viscose 1% elastane; lining 100% cotton
-- **Fit / size:** Slim | Not researched after material failure
-- **Availability:** Product displayed
-- **Notes:** Title misleadingly focuses cotton/linen; percentages matter. | FAIL — synthetic and regenerated shell fibres | Original catalogue; many upper fits and prices superseded by your tighter and cheaper brief.
-- **Last recorded:** 2026-12-02
-
 ## Ethletic
 
 ### [Fair Trainer Active Lo, Jet Black / Just White](https://ethletic.com/en/products/fair-trainer-active-lo-jet-black-just-white)
@@ -1122,13 +1040,6 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - **Fit / size:** Slim fit with straight legs, pressed creases, fixed waistband, zip and metal hook. | EU48 inseam78.4cm. Check thigh measurement before selecting a close fit with no elastane.
 - **Availability:** Active page; stock by size not exposed.
 - **Notes:** Do not substitute older COS1289394002: that one is55%cotton45%lyocell. Thread and interfacing not declared here. | All separately declared fabrics natural; trims unverified
-- **Last recorded:** 2026-12-02
-
-### [H&M Regular Fit linen shorts 1137721002, black](https://www2.hm.com/pl_pl/productpage.1137721002.html)
-
-**127.99 PLN · Earlier excluded / unresolved**
-
-- **Notes:** FAIL natural-fabric requirement | Linen 100% shell but pocket lining 80% polyester 20% cotton.
 - **Last recorded:** 2026-12-02
 
 ### [Loose Jeans, black denim, 1350147001](https://www2.hm.com/pl_pl/productpage.1350147001.html)
@@ -1213,13 +1124,6 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - **Last recorded:** 2026-12-06
 
 ## Intimissimi Uomo
-
-### [CMU12B Stretchy Pima](https://www.intimissimi.com/pl/product/t-shirt_z_bawe%C5%82ny_elastycznej-CMU12B.html)
-
-**price not verified · Earlier excluded / unresolved**
-
-- **Notes:** 93% cotton / 7% elastane; do not substitute for CMU12HV/CMU12D.
-- **Last recorded:** 2026-12-02
 
 ### [Mercerized Filo Premium cotton V-neck CMU12HV](https://www.intimissimi.com/pl/product/t-shirt_z_dekoltem_w_kszta%C5%82cie_litery_v_z_merceryzowanej_bawe%C5%82ny_filo_premium-CMU12HV.html)
 
@@ -1549,15 +1453,6 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - **Availability:** S: 23; M: 69; L: 113; XL: 59; XXL: 54
 - **Last recorded:** 2026-12-03
 
-## Koszulki.pl
-
-### [Pure Organic V-neck R103M](https://koszulki.pl/russell-eko-koszulka-meska-pure-organic-v-%E2%81%A0neck-t/)
-
-**price not verified · Earlier excluded / unresolved**
-
-- **Notes:** Body 100% organic cotton, but V-neck rib contains LYCRA.
-- **Last recorded:** 2026-12-02
-
 ## Kubenz
 
 ### [DUTTI](https://kubenz.pl/koszulka-meska-polo-dutti-granatowy.html)
@@ -1657,19 +1552,6 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - **Notes:** Starting price; exact size stock unverified.
 - **Last recorded:** 2026-12-04
 
-## Lasota
-
-### [Riccardo golf — cream](https://mlasota.pl/produkt/riccardo-golf-krem/)
-
-**319 PLN · Rejected: fabric**
-
-- **Variant:** Cream
-- **Material:** 50% merino wool /50% acrylic
-- **Fit / size:** Chunky textured turtleneck | M–XXL listed
-- **Availability:** Product/options shown
-- **Notes:** Clear example that merino title does not mean 100% wool. | FAIL — synthetic blend | Original catalogue; many upper fits and prices superseded by your tighter and cheaper brief.
-- **Last recorded:** 2026-12-02
-
 ## Levi’s
 
 ### [501 Original, Marlon,005010162](https://www.levi.com/PL/pl_PL/odziez/mezczyzni/dzinsy/dzinsy-501-levis-original/p/005010162)
@@ -1729,15 +1611,6 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - **Fit / size:** Straight cut, double button and zip closure, belt loops, internal adjustable drawcord, side pockets and rear patch pockets. | Latest open shows only38 not explicitly unavailable;40/42/44/46 unavailable. No verified waist dimensions for38.
 - **Availability:** Very limited outlet size selection. Do not buy 38 solely because cheap.
 - **Notes:** Clearance availability can disappear; full component declaration incomplete. | Main fabric verified natural; entire garment unresolved
-- **Last recorded:** 2026-12-02
-
-## Marks & Spencer
-
-### [Pure Cotton Garment Dyed Hoodie P60770767](https://www.marksandspencer.com/en-pl/pure-cotton-garment-dyed-hoodie/p/P60770767.html)
-
-**price not verified · Earlier excluded / unresolved**
-
-- **Notes:** Main fabric 100% cotton, exclusive of trims; rib 97% cotton / 3% elastane.
 - **Last recorded:** 2026-12-02
 
 ## Martexsklep.pl
@@ -1974,15 +1847,6 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - **Fit / size:** slim fit | Try S intentionally: nominal garment chest104 cm against body105 cm and collar39 cm against neck38.5 cm are close to the user’s stated tight-fit preference. Woven cotton has less structural give than a knit, so check button gaping and arm movement. No waist measurements, so waist taper remains a fit-trial question. M106/collar40 is the fallback if S restricts movement.
 - **Availability:** S, M, L, XL and XXL labels and Add to cart visible; individual size stock was not exposed in the retrieved text
 - **Last recorded:** 2026-12-03/04
-
-## OwocowaKoszulka.pl
-
-### [Valueweight V-neck](https://www.owocowakoszulka.pl/meska-koszulka-fruit-of-the-loom-valueweight-v-neck-kartapdf-271.html)
-
-**price not verified · Earlier excluded / unresolved**
-
-- **Notes:** Cotton body but cotton/Lycra neckline; cheap Allegro V-neck is not suitable for the strict criterion.
-- **Last recorded:** 2026-12-02
 
 ## Primark
 
@@ -2238,15 +2102,6 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - **Availability:** Relevant trial sizes not shown at Galeria Bałtycka on 6 Dec; other stores/online may differ.
 - **Notes:** Cotton lightweight longsleeve, not a warm wool sweater. Price verified through indexed primary page rather than fully rendered current panel. | Natural declared textile; thread/labels not disclosed | Original catalogue; many upper fits and prices superseded by your tighter and cheaper brief.
 - **Last recorded:** 2026-12-06
-
-## Rexlander
-
-### [O63001 sweatshirt / O63101 h oodie](https://www.rexlander.com/en/index.php?controller=extProductDataPDF&id_product=2856)
-
-**price not verified · Earlier excluded / unresolved**
-
-- **Notes:** 100% organic cotton marketing, but Lycra/elastane rib at cuffs/hem.
-- **Last recorded:** 2026-12-02
 
 ## RockPoint
 
@@ -2571,20 +2426,6 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - **Notes:** Newer wide chinos may instead have polyester pocket lining. Exact product number matters. | All separately declared fabrics natural; trims unverified
 - **Last recorded:** 2026-12-02
 
-### [Sweat Full-Zip Hoodie E475380](https://www.uniqlo.com/eu-pl/en/products/E475380-000/00?colorDisplayCode=01)
-
-**price not verified · Earlier excluded / unresolved**
-
-- **Notes:** Body 100% cotton, but rib 82% cotton / 18% polyester and hood 61% cotton / 39% polyester.
-- **Last recorded:** 2026-12-02
-
-### [UNIQLO Wide Tapered JeansE482874 Black 09/Blue 67](https://www.uniqlo.com/eu-pl/en/products/E482874-000/00)
-
-**price not verified · Earlier excluded / unresolved**
-
-- **Notes:** FAIL natural-fabric requirement in these colours | Body 100% cotton but pockets 65% polyester 35% cotton; only Natural 30 h as cotton 100% pockets.
-- **Last recorded:** 2026-12-02
-
 ### [Wide Tapered Jeans E482874, colour30NATURAL only](https://www.uniqlo.com/eu-pl/en/products/E482874-000/00)
 
 **price not verified · Earlier option**
@@ -2769,13 +2610,6 @@ Bought labels refer to the model family unless a specific purchased variant was 
 - **Fit / size:** Regular fit; button closure; classic collar; button cuffs | Product model 187 cm; garment dimensions and stock by size were not exposed. Do not select by model height alone.
 - **Availability:** Current page shows 159 PLN and Add. Individual sizes not readable; no stock guarantee.
 - **Notes:** Check inside label for any pocket lining before treating as fully compliant. Main-page composition is supported by primary indexed page; fresh opened product panel omitted the expanded composition. | Natural declared textile only; unlined construction and pocket fabrics not explicitly confirmed | Original catalogue; many upper fits and prices superseded by your tighter and cheaper brief.
-- **Last recorded:** 2026-12-02
-
-### [Padded denim jacket 6987/344/800](https://www.zara.com/pl/pl/kurtka-jeansowa-watowana-z-haftem-p06987344.html)
-
-**price not verified · Earlier excluded / unresolved**
-
-- **Notes:** 100% cotton shell AND 100% cotton lining, but 100% polyester filling. Excluded.
 - **Last recorded:** 2026-12-02
 
 ### [Wool knit polos 5755/376/560 and 2893/364/515](https://www.zara.com/pl/pl/dzianinowa-koszulka-polo-relaxed-fit-w-100-z-we%C5%82ny-p05755376.html)
