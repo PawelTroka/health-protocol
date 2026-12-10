@@ -62,6 +62,7 @@
   - [Clean air](#clean-air)
   - [Hearing protection](#hearing-protection)
   - [Bedding and textiles](#bedding-and-textiles)
+  - [Natural wardrobe](#natural-wardrobe)
   - [Hygiene](#hygiene)
   - [Laundry](#laundry)
   - [Dishwasher care](#dishwasher-care)
@@ -119,7 +120,7 @@
 - 🥈 Walks (daily) ❤️ 🫁
 - 🥈 Stretching (6 times a week) 🦴 💪
 - 🥉 Organic, certified, lab-tested, vegan, "cat0", ethically-sources consumables
-- 🥉 [Natural materials](#bedding-and-textiles)
+- 🥉 Natural materials in [bedding](#bedding-and-textiles) and [clothing](#natural-wardrobe)
 
 ## 1. Sleep
 Sleep is your number 1 priority. It is more important than diet, more important than exercise, more important than anything else; your whole life should be optimized around sleep. If I were to chose skipping breakfast but getting 1 hour of additional sleep I would gladly do it, same with exercise.
@@ -1060,6 +1061,11 @@ Even if you do everything right you can be exposed to harmful environment, so it
 - **Sauna hat:** wear [ELON wool unisex sauna hat, size L (56–58cm head circumference)](https://sklep.elon.com.pl/produkt/czapka-do-sauny-welniana-unisex-7/) — Polish-made, 100% natural sheep's-wool felt, ~4mm thick.
   - **Hat care:** hand-wash at up to 30°C with a gentle detergent; squeeze gently without wringing or spinning, hang to drain, reshape and dry at room temperature away from radiators and direct sunlight.
 
+### Natural wardrobe
+
+- Choose **100% natural fibres** for everyday clothes and gym kit to reduce microplastic shedding. Check the pockets, lining and cuffs too.
+- [My wardrobe by shop](clothes/NaturalWardrobe.md) — fitted tops, loose trousers, prices in PLN and the sizes I ordered.
+
 ### Hygiene
 - For face drying, use single-use **100% organic cotton** towels to prevent acne and bacterial transfer:
   - [Standard face towels (20x20cm)](https://allegro.pl/oferta/cottico-jednorazowe-reczniki-do-twarzy-100-bawelna-20x20-80szt-18034581599)
@@ -1210,6 +1216,7 @@ Medals combine **strength of benefits for this protocol × strength of evidence 
 - 🔄 Identified retailer Subscribe & Save route; activation, exact-SKU eligibility and current renewal terms require verification
 - 💊 Pills or a link to the supplement schedule; 🥤 drink/powder preparation
 - ✅ Vaccination recorded as received; read the dose/course and next-due text separately
+- ✅ In the [wardrobe](clothes/NaturalWardrobe.md), the specified colour and size were ordered
 - `[x]` / `[ ]` Selected / alternative in Diet; completed / pending in TODOs
 - ⛔️ / 🚫 / ❌️ Avoid; ✋️ limit; ⚠️ caution
 
