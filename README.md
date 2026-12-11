@@ -70,6 +70,7 @@
   - [Next doses](#next-doses)
   - [Vaccination record](#vaccination-record)
   - [Travel and later reviews](#travel-and-later-reviews)
+  - [Tricity vaccination points](#tricity-vaccination-points)
 - [10. Peptides](#10-peptides)
   - [Injection supplies](#injection-supplies)
 - [11. Surgeries](#11-surgeries)
@@ -1102,22 +1103,24 @@ Even if you do everything right you can be exposed to harmful environment, so it
 
 ## 9. Vaccines
 
+[Dr.Max Podwale Grodzkie](https://www.gdziepolek.pl/wizyty/apteka/296) · [Cosmedica Czerwony Dwór](https://www.gdziepolek.pl/wizyty/apteka/6694) · [All locations](#tricity-vaccination-points) · [Flag guide](#legend)
+
 **2026-12-11** (self-reported) · Japanese encephalitis (JZM) dose 1 ✅ · Rabies dose 1 ✅ · Influenza 2026/27 ✅
 
 ### Next doses
 
 | When | Action |
 | --- | --- |
-| **Before travel** | Ask the clinic to verify **MMR** in IKP and the booklet. Only measles is documented. Start catch-up if needed. |
-| **2026-12-18** | **JZM dose 2 + Rabies dose 2 + MenACWY**. Verify the day 7 schedules for JZM and Rabies. |
-| **2027-01-20** | **Tick-borne encephalitis (KZM) dose 1** · FSME-IMMUN 0.5ml |
-| **2027-01-22** | **COVID-19** (2026/27) if due + **MMR** if needed. If MMR started on 2026-12-18, finish it here. |
-| **2027-02-19** | **MMR dose 2** only if dose 1 was on 2027-01-22 |
-| **2027-02-24** | **KZM dose 2** |
-| **2027-08-24** | **KZM dose 3** · first booster 2030-08-24 if on schedule |
-| **Autumn 2027** | **Influenza** for the new season + review **COVID-19** guidance |
+| **Before travel** | Ask the clinic to verify **MMR** 🌍 in IKP and the booklet. Only measles is documented. Start catch-up if needed. |
+| **2026-12-18** | **JZM dose 2** 🇱🇰 🇹🇭 · **Rabies dose 2** 🇱🇰 🇰🇪 · **MenACWY** 🇰🇪 🇧🇫. Confirm day 7 for JZM and Rabies. |
+| **2027-01-20** | **Tick-borne encephalitis (KZM) dose 1** 🇵🇱 🇱🇹 🇨🇿 · FSME-IMMUN 0.5ml |
+| **2027-01-22** | **COVID-19** 🌍 (2026/27) if due + **MMR** 🌍 if needed. If MMR started on 2026-12-18, finish it here. |
+| **2027-02-19** | **MMR dose 2** 🌍 only if dose 1 was on 2027-01-22 |
+| **2027-02-24** | **KZM dose 2** 🇵🇱 🇱🇹 🇨🇿 |
+| **2027-08-24** | **KZM dose 3** 🇵🇱 🇱🇹 🇨🇿 · first booster 2030-08-24 if on schedule |
+| **Autumn 2027** | **Influenza** 🌍 for the new season + review **COVID-19** 🌍 guidance |
 
-**HPV (optional)** · Gardasil 9 on 2027-03-12, 2027-05-12 and 2027-09-13.
+**HPV (optional)** 🌍 · Gardasil 9 on 2027-03-12, 2027-05-12 and 2027-09-13.
 
 *Proposed dates. Record each product, dose number and date. Count [intervals](#vaccination-evidence-and-schedules) from the actual dose.*
 
@@ -1125,23 +1128,35 @@ Even if you do everything right you can be exposed to harmful environment, so it
 
 | Vaccine | Last dose | Follow-up |
 | --- | --- | --- |
-| Hepatitis A (Havrix) | 2025-10-22 ✅ | Complete (2doses) |
-| Hepatitis B (Euvax B) | 2005-07-28 ✅ | Complete (3doses) · [Anti-HBs 181IU/l](results.md#infectious-diseases) |
-| Typhoid (Typhim Vi) | 2025-10-22 ✅ | **2028-10-22** if risk continues |
-| Yellow fever (Stamaril) | 2019-08-21 ✅ | Check the original lifetime certificate. |
-| Tdap-IPV (Boostrix Polio) | 2019-08-21 ✅ | **Tdap 2029-08-21** · adult IPV booster recorded |
-| Measles | 1997-09-17 ✅ | Verify the first dose date and [MMR history](#next-doses). |
-| Tuberculosis (BCG) | 1997-12-05 ✅ | No routine booster |
+| Hepatitis A (Havrix) 🇱🇰 🇰🇪 🇮🇳 | 2025-10-22 ✅ | Complete (2doses) |
+| Hepatitis B (Euvax B) 🌍 | 2005-07-28 ✅ | Complete (3doses) · [Anti-HBs 181IU/l](results.md#infectious-diseases) |
+| Typhoid (Typhim Vi) 🇱🇰 🇰🇪 🇮🇳 | 2025-10-22 ✅ | **2028-10-22** if risk continues |
+| Yellow fever (Stamaril) 🇰🇪 🇬🇭 🇧🇷 | 2019-08-21 ✅ | Check the original lifetime certificate. |
+| Tdap-IPV (Boostrix Polio) 🌍 | 2019-08-21 ✅ | **Tdap 2029-08-21** · adult IPV booster recorded |
+| Measles 🌍 | 1997-09-17 ✅ | Verify the first dose date and [MMR history](#next-doses). |
+| Tuberculosis (BCG) 🇵🇱 | 1997-12-05 ✅ | [Polish childhood schedule](https://szczepienia.pzh.gov.pl/wp-content/uploads/2026/11/3-SKROCONY-KALENDARZ-SZCZEPIEN-OBOWIAZKOWYCH-DLA-DZIECI-I-MLODZIEZY-NA-2027-ROK.pdf#page=1). No routine booster. |
 
-**Reported history** · COVID-19 (3doses, dates unknown), childhood Hib vaccination and prior chickenpox. [Dose history and sources](#vaccination-evidence-and-schedules)
+**Reported history** · COVID-19 🌍 (3doses, dates unknown), childhood Hib vaccination 🌍 and prior chickenpox. [Dose history and sources](#vaccination-evidence-and-schedules)
 
 ### Travel and later reviews
 
 - **JZM** · If the clinic gives rapid IXIARO dose 2 on 2026-12-18, allow until **2026-12-25** before exposure. Review a booster from December 2027 if returning to a risk area.
 - **Rabies** · After possible exposure, wash bites or scratches immediately with soap and running water for ≥15min. Seek urgent care even after vaccination.
-- **Before each trip** · Check MenACWY, yellow fever and polio guidance for the route. Review [cholera, dengue, chikungunya and mpox](#vaccine-indications) against local risks.
+- **Before each trip** · Check [Sri Lanka 🇱🇰](https://wwwnc.cdc.gov/travel/destinations/traveler/none/sri-lanka), [Kenya 🇰🇪](https://wwwnc.cdc.gov/travel/destinations/traveler/none/kenya) or [another destination](https://wwwnc.cdc.gov/travel/destinations/list), including transit. Review [travel vaccines](#vaccine-indications) for the actual route and season.
 - **If risk changes** · Review [MenB and Hib](#vaccine-indications). MenACWY does not cover meningococcal group B.
-- **At 50 (2041)** · Review shingles, pneumococcal and RSV vaccination, or sooner if risk increases.
+- **At 50 (2041)** · Review shingles 🌍, pneumococcal 🌍 and RSV 🌍 vaccination, or sooner if risk increases.
+
+### Tricity vaccination points
+
+| Where | What to ask for |
+| --- | --- |
+| **[Dr.Max](https://www.gdziepolek.pl/wizyty/apteka/296)** · Podwale Grodzkie 1, Gdańsk | **Follow-up doses, KZM, MMR and COVID-19** · +48 506 311 127. Ask if JZM and rabies need ordering. |
+| **[Cosmedica](https://www.gdziepolek.pl/wizyty/apteka/6694)** · Czerwony Dwór 24, Gdańsk | **JZM, rabies, MenACWY and Hepatitis A** · +48 885 707 012. Ask to reserve doses for the visit. |
+| **[Dr Teraz Morena](https://drteraz.pl/placowka/morena)** · Rakoczego 11/U6, Gdańsk | **[Broadest travel vaccine list](https://drteraz.pl/szczepienia/gdansk/cennik)**, including [dengue](https://drteraz.pl/szczepienia/gdansk/denga) and [chikungunya](https://drteraz.pl/szczepienia/gdansk/chikungunya). Confirm a Gdańsk appointment at +48 699 570 167. |
+| **[Św. Ojca Pio](https://przychodniaojcapio.pl/oferta/medycyna-podrozy/)** · Burzyńskiego 1, Gdańsk | Travel consultation, MMR and [international vaccination certificates](https://przychodniaojcapio.pl/certyfikowany-osrodek-medycyny-podrozy-w-przychodni-sw-ojca-pio-2/). [Vaccine availability](https://przychodniaojcapio.pl/poradnia-medycyny-podrozy-czynna-rowniez-w-wybrane-soboty/) · +48 512 418 516. |
+| **[UCMMiT](https://ucmmit.gdynia.pl/kontakt)** · Powstania Styczniowego 9B, Gdynia | [Named products](https://ucmmit.gdynia.pl/dla-pacjentow/cennik-uslug-medycznych/cennik-szczepien) include IXIARO, Verorab, Priorix and Stamaril. Call +48 588 808 808, then 2 → 2. |
+
+*Before going, confirm the exact product, quantity, on-site qualification and administration at that address. Ask about the international certificate if needed.*
 
 ## 10. Peptides
 - 🥉 [BPC-157 10mg](https://pro-body.com/pl/produkt/bpc-157-10mg/) (250mcg daily) 🦴 🫀  
@@ -1242,6 +1257,7 @@ Medals combine **strength of benefits for this protocol × strength of evidence 
 - 🔄 Identified retailer Subscribe & Save route; activation, exact-SKU eligibility and current renewal terms require verification
 - 💊 Pills or a link to the supplement schedule; 🥤 drink/powder preparation
 - ✅ Vaccination recorded as received; read the dose/course and next-due text separately
+- 🌍 Worldwide relevance. Country flags mark selected examples where the vaccine matters. Check the route, season, exposure and personal eligibility before travel. Flags alone never establish entry requirements.
 - ✅ In the [wardrobe](clothes/NaturalWardrobe.md), the specified colour and size were ordered
 - `[x]` / `[ ]` Selected / alternative in Diet; completed / pending in TODOs
 - ⛔️ / 🚫 / ❌️ Avoid; ✋️ limit; ⚠️ caution
@@ -1572,19 +1588,19 @@ Scans reviewed 2026-12-09 · `BRN3C2AF432B09F_000978.pdf` and `BRN3C2AF432B09F_0
 
 **Catch-up and seasonal doses**
 
-- **[MMR](https://www.cdc.gov/mumps/hcp/vaccine-considerations/specific-groups.html)** · Age at the first measles dose (1992) is unclear. Verify it was given at ≥12 months. Mumps and rubella coverage remains unconfirmed. For [international travel](https://www.cdc.gov/measles/resources/before-after-travel-fact-sheet.html) without other evidence of immunity, complete 2doses ≥28 days apart, counting any valid MMR doses.
-- **[Varicella](https://www.cdc.gov/chickenpox/hcp/vaccine-considerations/index.html)** · Confirm the reported chickenpox history with the clinician. If susceptible, complete 2doses. Check live-vaccine eligibility before MMR, Varicella or Qdenga. Give MMR and Varicella together or [≥4 weeks apart](https://www.cdc.gov/vaccines/hcp/imz-best-practices/timing-spacing-immunobiologics.html) if both are needed.
-- **[COVID-19, 2026/27](https://www.gov.pl/web/zdrowie/komunikat-nr-39-ministra-zdrowia-w-sprawie-realizacji-szczepien-przeciw-covid-19-w-sezonie-20262027)** · Check the current season in Internetowe Konto Pacjenta (IKP). If due, [Spikevax XFG](https://www.ema.europa.eu/en/documents/product-information/spikevax-epar-product-information_en.pdf#page=54) 1dose ≥3 months after the last COVID-19 dose.
-- **[HPV](https://www.cdc.gov/hpv/hcp/vaccination-considerations/)** · Benefit depends on future exposure. [Gardasil 9](https://www.ema.europa.eu/pl/documents/product-information/gardasil-9-epar-product-information_pl.pdf) at months 0, 2 and 6 if chosen.
+- **[MMR](https://www.cdc.gov/mumps/hcp/vaccine-considerations/specific-groups.html)** 🌍 · Age at the first measles dose (1992) is unclear. Verify it was given at ≥12 months. Mumps and rubella coverage remains unconfirmed. For [international travel](https://www.cdc.gov/measles/resources/before-after-travel-fact-sheet.html) without other evidence of immunity, complete 2doses ≥28 days apart, counting any valid MMR doses.
+- **[Varicella](https://www.cdc.gov/chickenpox/hcp/vaccine-considerations/index.html)** 🌍 · Confirm the reported chickenpox history with the clinician. If susceptible, complete 2doses. Check live-vaccine eligibility before MMR, Varicella or Qdenga. Give MMR and Varicella together or [≥4 weeks apart](https://www.cdc.gov/vaccines/hcp/imz-best-practices/timing-spacing-immunobiologics.html) if both are needed.
+- **[COVID-19, 2026/27](https://www.gov.pl/web/zdrowie/komunikat-nr-39-ministra-zdrowia-w-sprawie-realizacji-szczepien-przeciw-covid-19-w-sezonie-20262027)** 🌍 · Check the current season in Internetowe Konto Pacjenta (IKP). If due, [Spikevax XFG](https://www.ema.europa.eu/en/documents/product-information/spikevax-epar-product-information_en.pdf#page=54) 1dose ≥3 months after the last COVID-19 dose.
+- **[HPV](https://www.cdc.gov/hpv/hcp/vaccination-considerations/)** 🌍 · Benefit depends on future exposure. [Gardasil 9](https://www.ema.europa.eu/pl/documents/product-information/gardasil-9-epar-product-information_pl.pdf) at months 0, 2 and 6 if chosen.
 
 <details>
 <summary><strong>Primary courses and boosters</strong> · KZM, Japanese encephalitis and Rabies</summary>
 
 | Product | Primary course | Follow-up |
 | --- | --- | --- |
-| KZM (TBE) · [FSME-IMMUN 0.5ml](https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/16072/characteristic) | Dose 2 after 1–3 months (day 14 if accelerated). Dose 3 another 5–12 months later. | First booster 3 years after dose 3. Repeat every 5 years until 60, then every 3 years. |
-| JZM · [IXIARO](https://www.ema.europa.eu/pl/documents/product-information/ixiaro-epar-product-information_pl.pdf#page=3) | Days 0 and 28, or 0 and 7 at ages 18–65. Finish ≥1 week before exposure. | For repeat exposure, boost at 12–24 months (12 months for continuous risk). Review again 10 years after that booster. |
-| Rabies · [Verorab](https://www.sanofi.com/assets/countries/poland/docs/products/szczepionki/VERORAB_ChPL_12.2024_.pdf#page=2) or [Rabipur](https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/34983/characteristic) | Intramuscular pre-exposure course on days 0 and 7 if immunocompetent. | For [travel risk beyond 3 years](https://www.cdc.gov/rabies/hcp/clinical-care/pre-exposure-prophylaxis.html), discuss a titre in years 1–3 or a booster between day 21 and year 3. |
+| [KZM (TBE)](https://www.cdc.gov/tick-borne-encephalitis/data-maps/index.html) 🇵🇱 🇱🇹 🇨🇿 · [FSME-IMMUN 0.5ml](https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/16072/characteristic) | Dose 2 after 1–3 months (day 14 if accelerated). Dose 3 another 5–12 months later. | First booster 3 years after dose 3. Repeat every 5 years until 60, then every 3 years. |
+| [JZM](https://www.cdc.gov/japanese-encephalitis/data-maps/index.html) 🇱🇰 🇮🇳 🇹🇭 · [IXIARO](https://www.ema.europa.eu/pl/documents/product-information/ixiaro-epar-product-information_pl.pdf#page=3) | Days 0 and 28, or 0 and 7 at ages 18–65. Finish ≥1 week before exposure. | For repeat exposure, boost at 12–24 months (12 months for continuous risk). Review again 10 years after that booster. |
+| Rabies 🇱🇰 🇰🇪 🇮🇳 · [Verorab](https://www.sanofi.com/assets/countries/poland/docs/products/szczepionki/VERORAB_ChPL_12.2024_.pdf#page=2) or [Rabipur](https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/34983/characteristic) | Intramuscular pre-exposure course on days 0 and 7 if immunocompetent. | For [travel risk beyond 3 years](https://www.cdc.gov/rabies/hcp/clinical-care/pre-exposure-prophylaxis.html), discuss a titre in years 1–3 or a booster between day 21 and year 3. |
 
 - **Rabies** · [Immediate wound care](https://www.who.int/news-room/fact-sheets/detail/rabies/) and [post-exposure assessment](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/rabies.html) still apply after a complete course.
 - **Alternative KZM** · [Encepur Adults](https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/19267/characteristic) dose 2 after 14 days to 3 months and dose 3 another 9–12 months later, or express days 0, 7 and 21. First booster after 3 years or 12–18 months for express. Individualize the next interval (5–10 years at ages 12–49, then 3 years).
@@ -1593,18 +1609,22 @@ Scans reviewed 2026-12-09 · `BRN3C2AF432B09F_000978.pdf` and `BRN3C2AF432B09F_0
 
 #### Vaccine indications
 
+[Destination guides](https://wwwnc.cdc.gov/travel/destinations/list) · [India](https://wwwnc.cdc.gov/travel/destinations/traveler/none/india) · [Tick-borne encephalitis](https://www.cdc.gov/tick-borne-encephalitis/data-maps/index.html) · [Japanese encephalitis](https://www.cdc.gov/japanese-encephalitis/data-maps/index.html)
+
 | Vaccine | When to consider it |
 | --- | --- |
-| [Yellow fever](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/yellow-fever.html) | Stamaril appears under “Other vaccinations”. The [international certificate](https://www.who.int/docs/default-source/documents/emergencies/travel-advice/extension-to-life-on-yellow-fever-vaccination-en.pdf) is valid for life when correctly completed. No routine 2029 booster. |
-| [Typhoid](https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22441/characteristic) | Repeat Typhim Vi every 3 years while risk continues. |
-| Tdap / [Polio](https://www.cdc.gov/polio/vaccines/international-travelers.html) | Boost tetanus, diphtheria and pertussis every 10 years. Assess tetanus earlier for wounds. Check polio (IPV) separately for travel. |
-| [MenACWY](https://wwwnc.cdc.gov/travel/destinations/traveler/none/kenya) / [MenB](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) | MenACWY for travel to Kenya’s meningitis belt in the dry season. Consider MenB for a relevant outbreak, asplenia or complement deficiency. |
-| [Cholera](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/cholera.html) | Active transmission, especially with limited access to safe water. [Dukoral](https://www.ema.europa.eu/en/medicines/human/EPAR/dukoral) 2 oral doses 1–6 weeks apart, finishing ≥1 week before exposure. |
-| [Dengue](https://www.who.int/news-room/questions-and-answers/item/dengue-vaccines) | Greater expected benefit after confirmed dengue. Discuss [Qdenga](https://www.ema.europa.eu/en/documents/product-information/qdenga-epar-product-information_en.pdf#page=3) (months 0 and 3) before repeat exposure. Yellow fever and JZM vaccines can cause a [false-positive dengue IgG result](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/dengue.html). |
-| [Chikungunya](https://www.cdc.gov/chikungunya/vaccines/index.html) | Outbreak or extended stay with substantial exposure. |
-| [Mpox](https://www.cdc.gov/monkeypox/vaccines/index.html) | Specific close-contact risks or a known exposure. |
-| [Hib](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) | Haemophilus influenzae type b. Reassess for asplenia or stem cell transplant. |
-| [Shingles](https://www.ema.europa.eu/en/medicines/human/EPAR/shingrix) / [Pneumococcal](https://www.ema.europa.eu/en/medicines/human/EPAR/prevenar-20) / RSV | At 50 or earlier with increased risk, review Shingrix (2doses, usually 2–6 months apart), PCV20 or another indicated course, and RSV vaccination. |
+| [Yellow fever](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/yellow-fever.html) 🇰🇪 🇬🇭 🇧🇷 | Check risk by region in [Africa](https://www.cdc.gov/yellow-fever/africa/) and [South America](https://www.cdc.gov/yellow-fever/south-america/). Stamaril appears under “Other vaccinations”. The [international certificate](https://www.who.int/docs/default-source/documents/emergencies/travel-advice/extension-to-life-on-yellow-fever-vaccination-en.pdf) is valid for life when correctly completed. No routine 2029 booster. |
+| [Typhoid](https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22441/characteristic) 🇱🇰 🇰🇪 🇮🇳 | Repeat Typhim Vi every 3 years while risk continues. |
+| Tdap 🌍 | Boost tetanus, diphtheria and pertussis every 10 years. Assess tetanus earlier for wounds. |
+| [Polio](https://www.cdc.gov/polio/vaccines/international-travelers.html) 🌍 | Check travel rules separately for [poliovirus circulation](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/poliomyelitis.html), including 🇦🇫 🇵🇰. The adult IPV booster is recorded. |
+| [MenACWY](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/meningococcal-disease.html) 🇰🇪 🇧🇫 🇸🇦 | Dry-season travel in the African meningitis belt, including [parts of Kenya](https://wwwnc.cdc.gov/travel/destinations/traveler/none/kenya). Check [Saudi pilgrimage requirements](https://wwwnc.cdc.gov/travel/destinations/traveler/none/saudi-Arabia) for Hajj or Umrah. |
+| [MenB](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) 🌍 | Relevant outbreak, asplenia or complement deficiency. |
+| [Cholera](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/cholera.html) 🇰🇪 🇧🇩 | [Active transmission](https://wwwnc.cdc.gov/travel/page/cholera-travel-information), especially with limited access to safe water. [Dukoral](https://www.ema.europa.eu/en/medicines/human/EPAR/dukoral) 2 oral doses 1–6 weeks apart, finishing ≥1 week before exposure. |
+| [Dengue](https://www.who.int/news-room/questions-and-answers/item/dengue-vaccines) 🇱🇰 🇹🇭 🇧🇷 | Greater expected benefit after confirmed dengue. Check [risk areas](https://www.cdc.gov/dengue/areas-with-risk/index.html) and discuss [Qdenga](https://www.ema.europa.eu/en/documents/product-information/qdenga-epar-product-information_en.pdf#page=3) (months 0 and 3) before repeat exposure. Yellow fever and JZM vaccines can cause a [false-positive dengue IgG result](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/dengue.html). |
+| [Chikungunya](https://www.cdc.gov/chikungunya/vaccines/index.html) 🇧🇷 🇮🇳 🇹🇭 | Outbreak or extended stay in an [area of elevated risk](https://www.cdc.gov/chikungunya/data-maps/index.html). |
+| [Mpox](https://www.cdc.gov/monkeypox/vaccines/index.html) 🌍 | Specific close-contact risks or a known exposure. Check [Polish eligibility](https://www.gov.pl/web/zdrowie/komunikat-w-sprawie-mpox--najwazniejsze-informacje). |
+| [Hib](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) 🌍 | Haemophilus influenzae type b. Reassess for asplenia or stem cell transplant. |
+| [Shingles](https://www.ema.europa.eu/en/medicines/human/EPAR/shingrix) 🌍 / [Pneumococcal](https://www.ema.europa.eu/en/medicines/human/EPAR/prevenar-20) 🌍 / RSV 🌍 | At 50 or earlier with increased risk, review Shingrix (2doses, usually 2–6 months apart), PCV20 or another indicated course, and RSV vaccination. |
 
 ### Skin & teeth
 
