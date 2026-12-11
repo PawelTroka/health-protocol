@@ -67,6 +67,9 @@
   - [Laundry](#laundry)
   - [Dishwasher care](#dishwasher-care)
 - [9. Vaccines](#9-vaccines)
+  - [Recorded vaccinations](#recorded-vaccinations)
+  - [Gaps and next actions](#gaps-and-next-actions)
+  - [Travel and future reviews](#travel-and-future-reviews)
 - [10. Peptides](#10-peptides)
   - [Injection supplies](#injection-supplies)
 - [11. Surgeries](#11-surgeries)
@@ -77,6 +80,7 @@
   - [Timing & training](#timing--training)
   - [Supplement details](#supplement-details)
   - [Follow-up](#follow-up)
+  - [Vaccination evidence and schedules](#vaccination-evidence-and-schedules)
   - [Skin & teeth](#skin--teeth)
   - [Shopping](#shopping)
 - [TODOs / Things to consider](#todos--things-to-consider)
@@ -1097,25 +1101,43 @@ Even if you do everything right you can be exposed to harmful environment, so it
 - **Persistent limescale:** correct softener settings first. Use [Sonett 1l](https://www.ecosplendo.pl/sonett/odkamieniacz-1) in an empty machine only if its manual permits; follow the label and never mix cleaners.
 
 ## 9. Vaccines
-- Tuberculosis (BCG)	(given in childhood) ✅
-- Haemophilus influenzae type b (Hib) (given in childhood) ✅
-- Diphtheria‑Pertussis-Tetanus-Polio (dTpa-IPV) (every 10 years, next 2029-08-21) ✅
-- Measles‑Mumps‑Rubella (MMR)	(once)
-- Hepatitis A	(2doses) ✅
-- Hepatitis B	(3doses)
-- HPV (Gardasil 9)	(3doses)
-- Typhoid (Typhim VI) (every 3 years, next 2028-10-22) ✅
-- Influenza (Flu)	(every autumn)
-- COVID‑19	(3doses) ✅
-- Tick‑borne encephalitis (TBE) (3doses, then every 4 years)
-- Japanese Encephalitis	(3doses, then every 10 years)
-- Meningococcal ACWY (every 5 years)
-- Meningococcal B (2doses)
-- Varicella	(2doses if no history of chickenpox) ✅
-- Yellow Fever	(every 10 years, next 2029-08-21) ✅
-- Rabies (3doses)
-- Shingles (Herpes Zoster, Shingrix) (2doses when 50+ years old)
-- Pneumococcal (PCV20 (Prevnar 20)) (1dose when 65+ years old)
+
+**Reviewed 2026-12-09.** [Dose records, source pages and schedule guidance](#vaccination-evidence-and-schedules). Documented courses support expected protection; they do not guarantee immunity. A missing record calls for verification, not an assumption that no vaccine was given.
+
+### Recorded vaccinations
+
+| Vaccine | Administered | Protection / next follow-up |
+| :--- | :--- | :--- |
+| Hepatitis A ✅ | Havrix **2018-07-24**; Havrix 1440, dose II **2025-10-22** | 2dose course complete; no routine booster while immunocompetent. The long interval does not require restarting. |
+| Hepatitis B ✅ | Euvax B **2005-01-28**, **2005-02-28**, **2005-07-28** | 3dose course complete; **anti-HBs 181IU/l on 2026-07-07** supports an immune response. No routine booster or repeat titre while immunocompetent. |
+| Diphtheria, Tetanus, Pertussis ✅ | Childhood course; Td boosters; Boostrix Polio **2019-08-21** | Next routine **Tdap 2029-08-21**. Earlier assessment after a tetanus-prone wound. |
+| Polio ✅ | Childhood course; Boostrix Polio **2019-08-21** | Adult IPV booster recorded. Further doses depend on destination/exposure and current travel requirements. |
+| Typhoid ✅ | Typhim Vi **2018-07-24**, **2025-10-22** | Next **2028-10-22 if exposure risk continues**. Food and water precautions still apply. |
+| Yellow Fever ✅ | Stamaril **2019-08-21** | No routine booster. A correctly completed Yellow Fever certificate is valid for life; verify the original certificate before travel. |
+| Measles ✅ | **1992** (partly legible date); **1997-09-17** | 2 entries; confirm the first dose's exact date/age. Mumps/Rubella coverage is not established; see MMR below. |
+| Tuberculosis (BCG) ✅ | **1991-02-18**, **1997-12-05** | Historical vaccination recorded; no routine booster. This does not establish adult immunity to TB infection. |
+
+### Gaps and next actions
+
+| Vaccine | Evidence to resolve | Next action |
+| :--- | :--- | :--- |
+| Influenza | No 2026/27 administration record | **This season:** record the dose if already received; otherwise arrange 1dose. Repeat each season. |
+| COVID-19 | 3doses reported in the previous protocol; dates/products absent | Retrieve IKP records and review the **2026/27 seasonal dose** under current Polish recommendations. |
+| MMR | No named MMR, Mumps or Rubella vaccine in the supplied records | Look for additional records; if coverage remains unestablished, discuss **2doses MMR ≥4 weeks apart**, especially before international travel. |
+| Varicella | Previously marked received; no dose dates or verified chickenpox history | Confirm 2 documented doses, clinician-verified chickenpox or appropriate VZV-IgG evidence. If susceptible, complete **2doses** at the selected product's interval. |
+| HPV (Gardasil 9) | No documented doses | Discuss benefit at age35; if starting, **3doses at months 0, 2, 6**. |
+| Tick-borne encephalitis (TBE/KZM) | No documented doses | Discuss a **3dose primary course** for outdoor/tick exposure in Poland. Use the [selected product's schedule](#vaccination-evidence-and-schedules) for dose spacing and boosters. |
+
+### Travel and future reviews
+
+- **Japanese Encephalitis:** no documented doses. Assess itinerary, duration and rural/outdoor exposure; IXIARO has a **2dose primary course**, with boosters only for continuing/repeated risk.
+- **Rabies:** no documented doses. Assess animal exposure and access to prompt treatment; a **2dose pre-exposure option** exists for immunocompetent people using Rabipur. Any possible rabies exposure still needs urgent medical assessment after vaccination.
+- **Meningococcal ACWY / B:** no documented doses. Assess travel, outbreak and medical indications; select a product-specific course and risk-based boosters. ACWY and B cover different serogroups.
+- **Haemophilus influenzae type b (Hib):** childhood vaccination was reported in the previous protocol, but is absent from these records. No routine healthy-adult catch-up; reassess with asplenia, stem-cell transplant or other relevant immune disorders.
+- **Shingles (Shingrix):** review at **age50**, or earlier from age18 if increased risk; 2doses, usually 2–6 months apart.
+- **Pneumococcal:** review at **age50** under current Polish guidance, or earlier with risk factors. [PCV20 (Prevenar 20)](https://www.ema.europa.eu/en/medicines/human/EPAR/prevenar-20) is a single-dose option; choose the schedule using prior doses and guidance current at that review.
+
+After each administered dose, record the **date, product and dose number**, then calculate the next date from the actual administration. Review seasonal vaccines each year and travel requirements before each trip.
 
 ## 10. Peptides
 - 🥉 [BPC-157 10mg](https://pro-body.com/pl/produkt/bpc-157-10mg/) (250mcg daily) 🦴 🫀  
@@ -1516,6 +1538,46 @@ Keep gram targets when changing scoops; for Collagen, calibrate to four original
 - **Astaxanthin / M.9:** Double Wood AstaReal® supplies 12mg active Astaxanthin in 1 oil softgel with Breakfast. **Choose this 12mg routine OR the separate 24mg four-week trial; never combine them.** Public 2026 testing includes Double Wood and reports that selected products met their labeled amounts; match the purchased lot rather than assuming every lot was independently tested. Small human trials support possible Skin/recovery benefits; a direct dose comparison did not establish extra functional benefit at 24mg. Assess consistent Skin photos after 12–16 weeks and comparable post-workout soreness; stop for new persistent adverse effects. The EU authorized supplement level is 8mg/day; 12mg exceeds it. The separate all-source ADI is 15.8mg/day at 79.1kg, with food and product overfill still extra; neither figure is an acute-toxicity threshold. [Dose comparison](https://doi.org/10.1016/j.scispo.2025.06.003) · [Testing](https://www.consumerlab.com/reviews/astaxanthin-supplements-review/astaxanthin/) · [EFSA](https://doi.org/10.2903/j.efsa.2020.5993) · [EU use conditions](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02017R2470-20260810)
 - **Iron / M.5:** 18mg daily with Breakfast. Fiber and minerals may reduce absorption. Recheck CBC, Ferritin and TSAT after 8–12 weeks and periodically. Previous results did not establish deficiency, so review long-term use with a clinician to avoid excess Iron. [NOW label](https://www.nowfoods.com/products/supplements/iron-18-mg-veg-capsules) · [NIH Iron guidance](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/)
 - **Other minerals:** recheck 25-OH Vitamin D and Calcium 8–12 weeks after the CaAKG change. Verify food Iodine inputs and the repeat thyroid assessment before adding Iodine. July Ferritin 42ng/ml/estimated TSAT ~30% and September Hemoglobin 15.3g/dl do not establish an Iron-pill indication. Do not add Potassium Salt by default; review with Kidney impairment or ACE-inhibitor/ARB/Potassium-sparing-diuretic use. [Iodine guidance](https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/) [Iron assessment](https://www.ausport.gov.au/ais/nutrition/supplements/group_a/medical-supplements2/iron/how-and-when-do-i-use-it)
+
+### Vaccination evidence and schedules
+
+**Record review (2026-12-09):** source scans supplied by the user; page numbers below refer to PDF pages. Only vaccination details are transcribed here.
+
+| Source | Evidence used |
+| :--- | :--- |
+| `BRN3C2AF432B09F_000978.pdf` | p1: childhood vaccinations below; pp2–5: Td and Euvax B; p6: Havrix 2018; p7: Typhim Vi 2018; p8: Stamaril and Boostrix Polio 2019. |
+| `BRN3C2AF432B09F_000986.pdf` | p1: Havrix 1440 explicitly marked dose II and Typhim Vi, both administered 2025-10-22; typhoid follow-up written as October 2028. |
+| `BRN3C2AF432B09F_000977.pdf` | 1 blank scanned page; no vaccination evidence. |
+
+<details>
+<summary>Earlier dose details and handwriting limits</summary>
+
+| Vaccination | Administration entries | Source |
+| :--- | :--- | :--- |
+| DTP / Polio | 1991-05-16; 1991-06-26; 1991 (day 24, month unclear); 1992-10-15 | 000978, p1 |
+| DiTe + Polio | 1996-10-08 | 000978, p1 |
+| Td | 2004-05-06; 2008-09-01 | 000978, p2; 2008 dose also p5 |
+| Measles | 1992 (full date unclear); 1997-09-17 | 000978, p1 |
+| BCG | 1991-02-18; 1997-12-05 | 000978, p1 |
+
+The Euvax B series is listed on p2; signed completion entries on pp3–4 confirm doses II and III. Their printed form-issue date is not the administration date. The 2018 Havrix entry does not specify strength; the 2025 sticker specifies Havrix 1440. Dates written under **Next booster** are plans, not additional doses. The blank childhood disease-history table and blank “Ospa” row do not establish chickenpox immunity. No Hib, named MMR or Varicella administration is shown. Partly legible childhood dates remain partial rather than inferred from a standard timetable; the first measles entry's year alone does not confirm administration at age≥12 months. Stamaril is recorded on an “Other vaccinations” page; a completed Yellow Fever ICVP page was not supplied, so confirm the original certificate with the vaccination centre if needed for travel.
+
+</details>
+
+- **Hepatitis A:** the 2018 and 2025 entries complete the recorded 2dose course. Interrupted courses do not restart; adult Havrix data include second-dose delays of 4–8 years. Healthy adults completing the course do not need routine boosters. [CDC ACIP](https://www.cdc.gov/mmwr/volumes/69/rr/rr6905a1.htm)
+- **Hepatitis B:** the completed Euvax B course plus anti-HBs **181IU/l** supports vaccine response. The [2026-07-07 laboratory report, p3](results/GDYNPOW-SL-00054812-20260707230614-5.pdf) gives a positive threshold of ≥10IU/l; see also the [results summary](results.md#infectious-diseases). Routine boosters/titres are unnecessary after a complete course in an immunocompetent adult; dialysis, immunosuppression and other defined risk groups need a separate plan. Anti-HBs alone is not an infection screen. [PZH booster guidance](https://szczepienia.pzh.gov.pl/szczepionki/wzw-b/?strona=9) · [PZH antibody testing](https://szczepienia.pzh.gov.pl/faq/czy-po-szczepieniu-przeciw-wzw-b-nalezy-rutynowo-oceniac-stezenie-przeciwcial-anty-hbs-we-krwi/)
+- **Boosters:** 2029-08-21 is the 10-year Tdap follow-up after Boostrix Polio, not an automatic repeat-IPV date. The historical Stamaril note also says 2029, but current guidance gives lifelong certificate validity and no routine Yellow Fever booster; exceptional exposure/immune circumstances can change clinical advice. Typhim Vi's Polish label gives a 3-year repeat interval while risk continues, producing 2028-10-22 from the last dose. [Polish adult schedule](https://dziennikmz.mz.gov.pl/DUM_MZ/2025/85/oryginal/akt.pdf) · [Polio travel guidance](https://www.cdc.gov/polio/vaccines/international-travelers.html) · [WHO certificate validity](https://www.who.int/docs/default-source/documents/emergencies/travel-advice/extension-to-life-on-yellow-fever-vaccination-en.pdf) · [Yellow Fever exceptions](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/yellow-fever.html) · [Typhim Vi label](https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22441/characteristic)
+- **MMR / Varicella:** a measles entry cannot be counted as an MMR dose. Resolve the Mumps/Rubella gap using records and clinician assessment. For Varicella, a verified disease history or appropriate laboratory evidence can establish immunity without vaccination; routine post-vaccination IgG testing is not useful after 2 documented doses because commercial assays can miss vaccine-induced immunity. A clinician should check live-vaccine suitability before MMR/Varicella; if both are needed, give them together or ≥4 weeks apart. [PZH MMR guide, p27](https://szczepienia.pzh.gov.pl/wp-content/uploads/2024/04/szczepienia_doroslych_pacjent_FINAL.pdf#page=27) · [CDC Varicella](https://www.cdc.gov/chickenpox/hcp/vaccine-considerations/index.html) · [Live-vaccine spacing](https://www.cdc.gov/vaccines/hcp/imz-best-practices/timing-spacing-immunobiologics.html)
+- **Seasonal / age / risk review:** use the [Polish adult schedule](https://dziennikmz.mz.gov.pl/DUM_MZ/2025/85/oryginal/akt.pdf) and [2026/27 COVID-19 guidance](https://www.gov.pl/web/zdrowie/komunikat-nr-39-ministra-zdrowia-w-sprawie-realizacji-szczepien-przeciw-covid-19-w-sezonie-20262027), rather than treating historical COVID doses as permanent seasonal coverage. HPV at age35 is an individual benefit discussion; Gardasil 9 uses months 0, 2, 6 from age15. BCG history does not remove TB exposure risk. [Gardasil 9 label](https://www.ema.europa.eu/pl/documents/product-information/gardasil-9-epar-product-information_pl.pdf) · [PZH adult HPV](https://szczepienia.pzh.gov.pl/dla-lekarzy/szczepienia-hpv/kwalifikacja-do-szczepienia-przeciw-hpv/?strona=6) · [WHO BCG](https://www.who.int/publications/i/item/who-wer9308-73-96) · [Shingrix label](https://www.ema.europa.eu/en/documents/product-information/shingrix-epar-product-information_en.pdf)
+
+**Schedules for courses not yet documented:** choose the product/regimen with the vaccination clinic; these are planning intervals, not recorded administrations or booked appointments.
+
+| Vaccine / product | Primary course | Follow-up if risk continues |
+| :--- | :--- | :--- |
+| TBE — [FSME-IMMUN 0.5ml](https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/16072/characteristic) | Dose2 1–3 months after dose1 (or day14); dose3 5–12 months after dose2 | First booster 3 years after dose3; then every 5 years at age16–59, every 3 years from age60. |
+| TBE — [Encepur Adults](https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/19267/characteristic) | Standard: dose2 after 14 days–3 months, dose3 9–12 months after dose2; express: days 0, 7, 21 | First booster after dose3: 3 years (standard) or 12–18 months (express); then an individualized 5–10 years at age12–49, every 3 years above age49. |
+| Japanese Encephalitis — [IXIARO](https://www.ema.europa.eu/pl/documents/product-information/ixiaro-epar-product-information_pl.pdf) | Days 0, 28; days 0, 7 is an option at age18–65. Finish ≥1 week before exposure. | First booster after 12–24 months (12 months for continuous risk); second booster 10 years after the first. |
+| Rabies — [Rabipur](https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/34983/characteristic) | Days 0, 7 is a pre-exposure option while immunocompetent; other regimens depend on product/risk. | Ongoing-risk assessment determines titres/additional doses; possible exposure always needs urgent post-exposure care. |
 
 ### Skin & teeth
 
