@@ -1161,7 +1161,9 @@ Current supplies from [medeocare](https://allegro.pl/uzytkownik/medeocare); 100p
 | --- | --- |
 | **Personal** | Paweł Troka; polish male; born 14 February 1991 (35yo); 180cm; Gdańsk, Poland. |
 | **Body measurements** | 79.1kg and 13.7% body fat. Waist 80.5cm at the narrowest point. [Body composition](results.md#body-composition) · [Measurements](results.md#body-measurements). |
-| **Current health context** | IBS-U symptoms very well managed with the current supplement stack and diet; lactose intolerance; androgenetic alopecia; diastasis recti after hernia repair. [Known conditions](#known) · [Watchlist](#watchlist) · [Resolved history](#resolved) · [Surgeries](#surgeries). |
+| **The Good** | Relatively good habits, good diet and exercise, good blood markers and cardiovascular health, amazing lipids, good overall health including psychological health |
+| **The Bad** | IBS-U symptoms present (but very well managed with the current supplement stack and diet); lactose intolerance; androgenetic alopecia; diastasis recti after hernia repair. [Known conditions](#known) · [Watchlist](#watchlist) · [Resolved history](#resolved) · [Surgeries](#surgeries). |
+| **Areas to improve** | Sleep still not optimal, flexibility/mobility training missing, not enough walking, HIIT training not executed consistently, zero power/dynamic training, poor social connections |
 | **Priorities** | Health, Longevity, Looksmaxxing and Sexual Health; leaner physique while improving muscle, strength, recovery and libido. [Goals](#core-philosophy). |
 
 #### Protocol summary
