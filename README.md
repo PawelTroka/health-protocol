@@ -1102,10 +1102,12 @@ Vaccination is one of the most effective preventive health interventions. It red
 
 [WHO recommendations](https://www.who.int/publications/m/item/table1-summary-of-who-position-papers-recommendations-for-routine-immunization) · [Polish adult schedule](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [Dose history](vaccines/PersonalVaccinationHistory.md)
 
-- 🥇 **Diphtheria–Tetanus–Pertussis–Polio** ([Boostrix Polio (Tdap-IPV)](https://www.gdziepolek.pl/wizyty/apteka/296); [Boostrix (Tdap)](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "2019-08-21 Tdap-IPV recorded; tetanus/diphtheria routine review 2029-08-21; pertussis wanes, IPV risk-based")
+- 🥇 **Diphtheria–Tetanus–Pertussis–Polio** ([Boostrix Polio (Tdap-IPV)](https://www.gdziepolek.pl/wizyty/apteka/296); [Boostrix (Tdap)](https://baltimed.pl/opieka-podstawowa/szczepienia-ochronne/); Imovax Polio (IPV — provider confirmation required)) [✅](vaccines/PersonalVaccinationHistory.md "2019-08-21 documented Tdap-IPV; not proof of current pertussis immunity") (2019-08-21 → 2029-08-21 Tdap review)
   - **Relevance:** Global 🌍; polio: Afghanistan 🇦🇫, Pakistan 🇵🇰 (wild); DR Congo 🇨🇩, Nigeria 🇳🇬, Chad 🇹🇩, South Sudan 🇸🇸 (vaccine-derived outbreaks)
   - **Schedule:**
-    - **I dose:** Childhood primary series (age-specific DTaP/IPV); adult catch-up if incomplete [✅](vaccines/PersonalVaccinationHistory.md "Childhood DTP/polio doses documented; see history")
+    - **I dose:** 2 months of age in Polish childhood schedule; unvaccinated adults start clinician-confirmed tetanus/diphtheria catch-up with Tdap
+    - **II dose:** 4–8 weeks after I dose for adult tetanus/diphtheria catch-up
+    - **III dose:** 6–12 months after II dose for adult tetanus/diphtheria catch-up; childhood and IPV schedules differ
     - **Booster:** Every 10 years (Tdap); IPV only if separately indicated [✅](vaccines/PersonalVaccinationHistory.md "2019-08-21 Boostrix Polio") [⏳](vaccines/PersonalVaccinationHistory.md "2029-08-21 routine Tdap review; wound prophylaxis may differ")
   - **Protection:** Strong protection against tetanus, diphtheria and polio; pertussis protection wanes
   - **Benefits:** Prevents paralysis, respiratory failure and death
@@ -1117,12 +1119,12 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Schedule:**
     - **I dose:** 12–15 months of age or catch-up if susceptible
     - **II dose:** ≥28 days after I for adult catch-up; childhood interval per national schedule
-  - **Protection:** Two doses about 97% effective against measles; mumps protection lower Historical measles-only doses are recorded; combined MMR protection is not established.
+  - **Protection:** Two doses about 97% effective against measles; mumps protection lower Historical measles-only doses [✅](vaccines/PersonalVaccinationHistory.md "1992 (date unclear), 1997-09-17; not combined MMR") are recorded; mumps and rubella protection is not established.
   - **Benefits:** Prevents encephalitis and congenital rubella
   - **Risks:** Live; fever, rare febrile seizures; avoid pregnancy and severe immunosuppression
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
-- 🥇 **Hepatitis B** ([Engerix B](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Series completed 2005-07-28; Anti-HBs response documented 2026-07-07; no routine booster if immunocompetent")
+- 🥇 **Hepatitis B** ([Engerix B](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Series completed 2005-07-28; Anti-HBs response documented 2026-07-07; no routine booster if immunocompetent") (2005-07-28 → no routine booster)
   - **Relevance:** Global 🌍; high endemicity in Africa and Western Pacific
   - **Schedule:**
     - **I dose:** Birth or adult catch-up [✅](vaccines/PersonalVaccinationEvidence.pdf#page=2 "2005-01-28")
@@ -1186,7 +1188,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Non-live; pain, fever, rare allergy
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
-- 🥇 **Rotavirus** (Rotarix)
+- 🥇 **Rotavirus** ([Rotarix](https://gcz.com.pl/cennik/))
   - **Relevance:** Global 🌍
   - **Schedule:**
     - **I dose:** 6 weeks of age or later within product age limit
@@ -1207,7 +1209,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Non-live; pain, rare allergy; after exposure wash wound ≥15min and seek urgent care
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [CDC risk-category schedule](https://www.cdc.gov/rabies/hcp/clinical-care/pre-exposure-prophylaxis.html)
 
-- 🥇 **Yellow fever** ([Stamaril](https://drteraz.pl/szczepienia/gdansk/cennik)) [✅](vaccines/PersonalVaccinationHistory.md "Protection expected from 2019-08-31; usually lifelong, certificate valid for life; exceptions require assessment")
+- 🥇 **Yellow fever** ([Stamaril](https://drteraz.pl/szczepienia/gdansk/cennik)) [✅](vaccines/PersonalVaccinationHistory.md "Protection expected from 2019-08-31; usually lifelong, certificate valid for life; exceptions require assessment") (2019-08-31 → usually lifelong)
   - **Relevance:** Brazil 🇧🇷, Bolivia 🇧🇴, Colombia 🇨🇴, Peru 🇵🇪, Venezuela 🇻🇪, Nigeria 🇳🇬, DR Congo 🇨🇩, Ghana 🇬🇭, Angola 🇦🇴, Uganda 🇺🇬, Kenya 🇰🇪
   - **Schedule:**
     - **I dose:** ≥10 days before exposure [✅](vaccines/PersonalVaccinationEvidence.pdf#page=8 "2019-08-21")
@@ -1216,7 +1218,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Live; rare serious neurologic or viscerotropic disease; assess immune status, age and thymus disorders
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
-- 🥈 **Hepatitis A** ([Havrix](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Series completed 2025-10-22; protection expected for decades; no routine booster if immunocompetent")
+- 🥈 **Hepatitis A** ([Havrix](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Series completed 2025-10-22; protection expected for decades; no routine booster if immunocompetent") (2025-10-22 → decades)
   - **Relevance:** Global 🌍; higher travel risk: India 🇮🇳, Pakistan 🇵🇰, Bangladesh 🇧🇩, Nepal 🇳🇵, Sri Lanka 🇱🇰, Egypt 🇪🇬, Morocco 🇲🇦, Kenya 🇰🇪, Indonesia 🇮🇩
   - **Schedule:**
     - **I dose:** ≥2 weeks before exposure when feasible [✅](vaccines/PersonalVaccinationEvidence.pdf#page=6 "2018-07-24")
@@ -1295,7 +1297,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Schedule:**
     - **I dose:** ≥10 days before exposure when indicated [📅](vaccines/PersonalVaccinationHistory.md "2026-12-18 planned")
     - **II dose:** 8 weeks after I only for indicated high-risk primary series
-    - **Booster:** Every 5 years if ongoing risk in eligible adults
+    - **(optional) Booster:** Every 5 years if ongoing risk in eligible adults
   - **Protection:** Serogroup-specific protection wanes
   - **Benefits:** Prevents sepsis and meningitis
   - **Risks:** Non-live; pain, fever, rare allergy
@@ -1312,7 +1314,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Non-live; fever, pain, rare allergy
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
-- 🥈 **Typhoid** ([Typhim Vi](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "2025-10-22 revaccination; partial protection expected after 2 weeks; risk-based review 2028-10-22")
+- 🥈 **Typhoid** ([Typhim Vi](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "2025-10-22 revaccination; partial protection expected after 2 weeks; risk-based review 2028-10-22") (2025-11-05 → 2028-10-22 review)
   - **Relevance:** India 🇮🇳, Pakistan 🇵🇰, Bangladesh 🇧🇩, Nepal 🇳🇵, Sri Lanka 🇱🇰, Afghanistan 🇦🇫, Indonesia 🇮🇩, Philippines 🇵🇭, Cambodia 🇰🇭, Myanmar 🇲🇲, Nigeria 🇳🇬, Kenya 🇰🇪, Uganda 🇺🇬, Tanzania 🇹🇿
   - **Schedule:**
     - **I dose:** ≥2 weeks before exposure [✅](vaccines/PersonalVaccinationHistory.md "2018-07-24")
@@ -1338,23 +1340,24 @@ Vaccination is one of the most effective preventive health interventions. It red
 - 🥈 **Cholera** ([Dukoral](https://www.gdziepolek.pl/wizyty/apteka/296))
   - **Relevance:** Nigeria 🇳🇬, DR Congo 🇨🇩, South Sudan 🇸🇸, Sudan 🇸🇩, Yemen 🇾🇪, Afghanistan 🇦🇫, Angola 🇦🇴, Bangladesh 🇧🇩, Cameroon 🇨🇲, Haiti 🇭🇹
   - **Schedule:**
-    - **I dose:** ≥2 weeks before exposure (oral)
-    - **II dose:** 1–6 weeks after I, at least 1 week before exposure
-    - **(optional) Booster:** Within 2 years if ongoing risk
+    - **I dose:** ≥2 weeks before exposure at age ≥6; ≥3 weeks before exposure at ages 2–5 (oral)
+    - **II dose:** 1–6 weeks after I dose
+    - **III dose:** 1–6 weeks after II dose only at ages 2–5; finish primary course ≥1 week before exposure
+    - **(optional) Booster:** Within 2 years at ≥6 or 6 months at ages 2–5 if risk continues; repeat primary course after longer lapse
   - **Protection:** Moderate time-limited protection
   - **Benefits:** Prevents severe watery diarrhea and dehydration
   - **Risks:** Non-live oral; gastrointestinal symptoms
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [ECDC outbreak surveillance](https://www.ecdc.europa.eu/en/public-health-events/2006-eip-00031/2026-10-27)
 
 - 🥈 **Dengue** ([Qdenga](https://drteraz.pl/szczepienia/gdansk/cennik))
-  - **Relevance:** 🌎 Tropical and subtropical Americas, Asia and Africa
+  - **Relevance:** Brazil 🇧🇷, Colombia 🇨🇴, Peru 🇵🇪, Mexico 🇲🇽, Cuba 🇨🇺, India 🇮🇳, Bangladesh 🇧🇩, Sri Lanka 🇱🇰, Thailand 🇹🇭, Vietnam 🇻🇳, Indonesia 🇮🇩, Philippines 🇵🇭, Maldives 🇲🇻, Kenya 🇰🇪
   - **Schedule:**
     - **I dose:** When eligible after exposure assessment
     - **II dose:** 3 months after I
   - **Protection:** Varies by serotype and prior infection
   - **Benefits:** Reduces symptomatic dengue and hospitalization
   - **Risks:** Live; avoid pregnancy and immunosuppression; eligibility essential
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
+  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [CDC dengue risk](https://www.cdc.gov/dengue/areas-with-risk/)
 
 - 🥈 **Mpox / smallpox** (Imvanex)
   - **Relevance:** 🌍 Defined contact and occupational risk; smallpox eradicated
@@ -1368,10 +1371,9 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
 - 🥈 **Ebola (Zaire ebolavirus)** (Ervebo)
-  - **Relevance:** 🌍 African outbreak settings
+  - **Relevance:** DR Congo 🇨🇩, Uganda 🇺🇬, Guinea 🇬🇳, Liberia 🇱🇷, Sierra Leone 🇸🇱; outbreak or occupational indications
   - **Schedule:**
     - **I dose:** When eligible under outbreak or occupational programme
-    - **Booster:** Per programme
   - **Protection:** Strong outbreak trial protection against Zaire ebolavirus
   - **Benefits:** Prevents frequently fatal Ebola disease
   - **Risks:** Live vector; fever, joint pain
@@ -1389,15 +1391,19 @@ Vaccination is one of the most effective preventive health interventions. It red
 - 🥉 **Anthrax** (BioThrax)
   - **Relevance:** 🌍 Rare occupational or designated exposure
   - **Schedule:**
-    - **I dose:** Specialist-defined primary series per licensed product
-    - **Booster:** Per occupational risk and label
+    - **I dose:** 18–65 years of age if designated pre-exposure risk under US BioThrax label
+    - **II dose:** 1 month after I dose
+    - **III dose:** 6 months after I dose
+    - **Booster I:** Once, 6 months after III dose
+    - **Booster II:** Once, 12 months after III dose
+    - **Booster:** Every year if continuing high risk; post-exposure schedule differs
   - **Protection:** Human effectiveness estimates limited
   - **Benefits:** Prevents potentially fatal anthrax
   - **Risks:** Non-live; local reactions
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
 - 🥉 **Adenovirus types 4 and 7** (Live oral military vaccine)
-  - **Relevance:** 🌎 Selected US military populations
+  - **Relevance:** United States 🇺🇸 (eligible military personnel)
   - **Schedule:**
     - **I dose:** At entry to eligible military programme (both oral tablets)
   - **Protection:** High protection in military recruits
@@ -1406,7 +1412,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
 - 🥉 **Hepatitis E** (Hecolin)
-  - **Relevance:** 🌏 Endemic and outbreak settings
+  - **Relevance:** China 🇨🇳, Pakistan 🇵🇰, India 🇮🇳; outbreak risk also elsewhere
   - **Schedule:**
     - **I dose:** When eligible under local authorization
     - **II dose:** 1 month after I
@@ -1416,18 +1422,19 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Non-live; local reactions
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
-- 🥉 **Enterovirus 71** (EV71 inactivated vaccine)
-  - **Relevance:** 🌏 East and Southeast Asia; young children
+- 🥉 **Enterovirus 71** (EnVAX-A71 — locally authorized pediatric product; provider unverified)
+  - **Relevance:** China 🇨🇳, Taiwan 🇹🇼; disease risk extends across East and Southeast Asia
   - **Schedule:**
-    - **I dose:** When eligible under local pediatric product label
-    - **II dose:** Generally 28 days after I
+    - **I dose:** 2 months to under 6 years of age in Taiwan; select exact locally authorized product
+    - **II dose:** Product-specific interval; 28 days for some products, not a universal schedule
+    - **Booster:** Product- and age-specific; consult approved local label
   - **Protection:** High efficacy against EV71, not all hand-foot-mouth viruses
   - **Benefits:** Prevents severe neurological complications
   - **Risks:** Non-live; fever and local reactions
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
 - 🥉 **Q fever** (Q-Vax)
-  - **Relevance:** 🌏 Occupational livestock exposure; Australia
+  - **Relevance:** Australia 🇦🇺; occupational livestock exposure
   - **Schedule:**
     - **I dose:** After required negative skin and serology screening
   - **Protection:** High protection in occupational studies
@@ -1445,27 +1452,29 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Published registration instructions](https://vakcina.ru/files/tmpfiles/pdf-instrukcii/2021-09-21-vac/chumnaya/instruc.pdf)
 
 - 🥉 **Tularemia** (Microgen live tularemia vaccine — Russian product; no verified provider)
-  - **Relevance:** 🌍 Focal northern hemisphere risk
+  - **Relevance:** Russia 🇷🇺; focal occupational risk in the northern hemisphere
   - **Schedule:**
-    - **I dose:** Specialist-defined local product schedule
-    - **Booster:** Per local label
+    - **I dose:** From 7 years of age (14 in specified foci) for eligible risk groups under published Russian product instructions; prior-infection screening required
+    - **(optional) Booster:** Every 5 years after I dose if continuing eligible risk under published instructions
   - **Protection:** Limited modern clinical evidence
   - **Benefits:** Intended to prevent tularemia
   - **Risks:** Live; immune-status assessment
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Published product monograph](https://www.lsgeotar.ru/drugs/live-tularemia-vaccine-AEBz)
 
 - 🥉 **Hantavirus hemorrhagic fever** (Hantavax — South Korea; no verified provider)
-  - **Relevance:** 🌏 East Asia
+  - **Relevance:** China 🇨🇳, South Korea 🇰🇷
   - **Schedule:**
-    - **I dose:** Specialist-defined local product schedule
-    - **Booster:** Per local label
+    - **I dose:** From 19 years of age in specified high-risk adults under the South Korean Hantavax label
+    - **II dose:** 1 month after I dose
+    - **III dose:** 1 month after II dose under the current product monograph
+    - **Booster:** 11 months after III dose under the product monograph; national guidance also describes a 0, 1, 13-month regimen, so confirm locally
   - **Protection:** Evidence varies by product
   - **Benefits:** Intended to reduce HFRS risk
   - **Risks:** Non-live; local reactions
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Product monograph](https://www.health.kr/drug/A11AKP08G3541)
 
 - 🥉 **Leptospirosis** ([Spirolept — Institut Pasteur, Paris](https://www.pasteur.fr/fr/votre-sante/un-centre-medical-votre-service/vaccins-disponibles-au-centre-medical); confirm eligibility and supply)
-  - **Relevance:** 🌍 Focal occupational and flood exposure
+  - **Relevance:** France 🇫🇷, Cuba 🇨🇺, China 🇨🇳; vaccine access and occupational indications vary
   - **Schedule:**
     - **I dose:** Adult with substantial occupational risk after clinical assessment
     - **II dose:** 15 days after I dose
@@ -1478,7 +1487,7 @@ Vaccination is one of the most effective preventive health interventions. It red
 
 ### Vaccination providers
 
-Prefer [Dr.Max Podwale Grodzkie 1](https://www.gdziepolek.pl/wizyty/apteka/296) when exact product and administration are confirmed. Alternatives: [Cosmedica](https://www.gdziepolek.pl/wizyty/apteka/6694), [Dr Teraz](https://drteraz.pl/szczepienia/gdansk/cennik), [UCMMiT](https://ucmmit.gdynia.pl/dla-pacjentow/cennik-uslug-medycznych/cennik-szczepien). Regional products require specialist access and authorization review.
+Prefer [Dr.Max Podwale Grodzkie 1](https://www.gdziepolek.pl/wizyty/apteka/296) when exact product and administration are confirmed. Alternatives: [Cosmedica](https://www.gdziepolek.pl/wizyty/apteka/6694), [Dr Teraz](https://drteraz.pl/szczepienia/gdansk/cennik), [UCMMiT](https://ucmmit.gdynia.pl/dla-pacjentow/cennik-uslug-medycznych/cennik-szczepien). Country lists indicate risk, not automatic vaccination or entry requirements; risk varies by itinerary and date. Verify exact product, eligibility and stock. Regional products require specialist access and authorization review.
 
 ## 10. Peptides
 - 🥉 [BPC-157 10mg](https://pro-body.com/pl/produkt/bpc-157-10mg/) (250mcg daily) 🦴 🫀  
