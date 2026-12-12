@@ -1,5 +1,7 @@
 # Diet subscription audit
 
+> [Bioshi §5](https://bioshi.pl/pl/terms) · Confirm and pay each order manually. [November prices](FOOD_SUBSCRIPTIONS_2026-11.md)
+
 ## 2November — complete re-audit replaces stale exclusions
 
 The [current single map](DIET_AUTOMATION_GAPS.md) links the fresh49-choice, pantry35-entry and8-protein inventories and [61 live Bioshi pages](DIET_LIVE_BIOSHI_AUDIT_02NOV.json).50 products were available and11 unavailable for new orders. Klimeko104387, Matcha48071/93457, King Oyster95735, Arugula44667 and matching Sunflower44958 are available, so old categorical rejections below must not be carried forward. Catalogue stock still does not establish usable portions, a destination quote or unattended fulfillment.
@@ -118,7 +120,7 @@ The user selected **six200g Tempeh dinners and twelve200g shell-free Egg dinners
 | Recurring free home delivery and budget |F1–F6 and revised P2 showed0zł GLS at delivery selection; final EkoPaczka fees and recurring shipping remain unresolved. No numeric recurring food-budget ceiling is established by the1,320.79zł cost reference. Lockers do not qualify. |
 | Freshness objective |Minimize portion-weighted arrival-to-consumption time divided by usable lifetime on arrival only after feasibility is established. Missing use-by/opened-life data prevent a credible score or optimality claim. More parcels or fewer packs per shipment are decisions, not objectives. |
 
-The [optimization specification](DIET_OPTIMIZATION.md#current-six-fresh--six-pantry-audit) owns acceptance conditions. The dated preparation below remains useful evidence, while first-purchase holds and stock estimates belong to the [stock transition](DIET_STOCK_TRANSITION.md). No unknown stock weight or estimated expiry is silently credited as a guaranteed saving or a fixed start date.
+The [optimization specification](DIET_OPTIMIZATION.md#inputs-and-acceptance) owns acceptance conditions. The dated preparation below remains useful evidence, while first-purchase holds and stock estimates belong to the [stock transition](DIET_STOCK_TRANSITION.md). No unknown stock weight or estimated expiry is silently credited as a guaranteed saving or a fixed start date.
 
 ## Quantity and delivery rules
 

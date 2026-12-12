@@ -747,7 +747,7 @@ The four-food standalone pantry test quoted70.26zł goods +9.49zł GLS =79.75zł
 
 The [repair follow-up](DIET_BIOSHI_REPAIR_FOLLOWUP.md) was **sent15September at16:22:32 Europe/Warsaw**, with explicit user approval, from pawel.troka@outlook.com to bok@bioshi.pl. Outlook confirmed sending and the sent message was independently retrieved. It asks the merchant to confirm the consolidation, safe first-payment route, corrected subscriptions, supported intervals and recurring courier/packing costs. Await the response; this message authorizes no payment, shipment or activation.
 
-The mathematical repair can balance Oats, Nuts and nominal Egg counts with the available intervals, but the current Seed packs cannot exactly sustain7g/day using those same fixed intervals. These are separate issues: successful account edits alone would not establish complete feasibility. See the [quantity candidates](DIET_OPTIMIZATION.md#balanced-quantity-candidates-to-verify).
+The mathematical repair can balance Oats, Nuts and nominal Egg counts with the available intervals, but the current Seed packs cannot exactly sustain7g/day using those same fixed intervals. These are separate issues: successful account edits alone would not establish complete feasibility. See the [quantity candidates](DIET_OPTIMIZATION.md#candidate-rate-comparisons--current-acceptance-rules-above-apply).
 
 ## 15September morning review
 
