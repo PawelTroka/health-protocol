@@ -1,5 +1,13 @@
 # Personal vaccination history
 
+## Next visit
+
+- **14 Dec 2026** · Check the booklet and IKP for [MMR before travel](https://www.cdc.gov/measles/travel/) and this season’s COVID-19 dose.
+- **18 Dec** · Bring the 11 Dec record. Confirm the products, routes and eligibility for [rabies dose II](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/rabies.html) and [accelerated IXIARO](https://www.ema.europa.eu/pl/documents/product-information/ixiaro-epar-product-information_pl.pdf#page=3). Ask whether the itinerary warrants MenACWY.
+- **Before travel** · If IXIARO doses fall on 11 and 18 Dec, the one-week interval before exposure ends **25 Dec**. Discuss earlier exposure with the travel clinic.
+
+[Proposed calendar](#planned-vaccinations) · [Tricity providers](../README.md#vaccination-providers) · [Vaccine guide](../README.md#9-vaccines)
+
 <details>
 <summary><strong>Dose history</strong> · Childhood booklet, travel records and laboratory evidence</summary>
 
@@ -22,8 +30,8 @@ Scans reviewed 2026-12-09 · `BRN3C2AF432B09F_000978.pdf` and `BRN3C2AF432B09F_0
 - **Hepatitis A** · The delayed second [Havrix dose](https://www.cdc.gov/mmwr/volumes/69/rr/rr6905a1.htm) completes the course. No routine booster while immunocompetent.
 - **Hepatitis B** · [2026-07-07 lab report, p3](../results/GDYNPOW-SL-00054812-20260707230614-5.pdf) shows Anti-HBs 181IU/l (positive ≥10IU/l), supporting a vaccine response. No routine [repeat titre](https://szczepienia.pzh.gov.pl/faq/czy-po-szczepieniu-przeciw-wzw-b-nalezy-rutynowo-oceniac-stezenie-przeciwcial-anty-hbs-we-krwi/) or [booster](https://szczepienia.pzh.gov.pl/szczepionki/wzw-b/?strona=9) while immunocompetent. Anti-HBs alone cannot screen for infection.
 - **2026-12-11** · Self-reported JZM dose 1, pre-exposure Rabies dose 1 and seasonal Influenza. Verify products and routes with the clinic.
-
-- **Measles / MMR** · Historical measles-only doses retained in the table; combined MMR is not documented. MMR catch-up planned, date not yet set.
+- **MMR** · Only measles doses appear in the booklet. [Proposed catch-up](#planned-vaccinations).
+- **COVID-19** · No entry in the scans. Check IKP.
 
 </details>
 
