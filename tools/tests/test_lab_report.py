@@ -56,6 +56,14 @@ class SeptemberLabReportTests(unittest.TestCase):
     def test_loading_definitions_does_not_generate_reports(self):
         self.assertEqual(self.loaded_files, {"monthly.json"})
 
+    def test_hormone_notes_keep_observations_separate_from_assumed_causes(self):
+        for output_format, output in self.outputs.items():
+            with self.subTest(output_format=output_format):
+                self.assertIn("Prolactin was high in January 2025 and January 2026", output)
+                self.assertIn("Check the dutasteride schedule at each draw", output)
+                self.assertNotIn("daily 0.5 mg dutasteride", output)
+                self.assertNotIn("likely due to high sexual activity", output)
+
     def test_historical_thyroid_eosinophils_and_hs_crp_remain_unchanged(self):
         expected = {
             ("Hormonal Panel", "TSH"): ("4.57", "3.17", "1.68", "3.54"),

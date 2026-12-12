@@ -58,8 +58,8 @@ Screenshots labeled "Yesterday" are assigned September 5 using the explicit Sept
 
 ## Supplied screenshot groups
 
-Each group contains `1-Photo-1.jpg` through `5-Photo-5.jpg` in the existing attachment directory.
+Each group had five separate screenshots (`1-Photo-1.jpg` to `5-Photo-5.jpg`).
 
-- [Group A: Oura sleep and spot HR](../../.codex-remote-attachments/01a07151-90e3-7681-a1ae-3a1b8d24f5a3/f5da983d-6c08-4c8d-871a-c75b4bdee77f/1-Photo-1.jpg)
-- [Group B: Oura overview, Withings BP, nerve score and weight](../../.codex-remote-attachments/01a07151-90e3-7681-a1ae-3a1b8d24f5a3/67d62d84-3ab3-49e8-a393-a197630f4b6e/1-Photo-1.jpg)
-- [Group C: Withings weight, AHI, heart sounds and body composition](../../.codex-remote-attachments/01a07151-90e3-7681-a1ae-3a1b8d24f5a3/41ea3246-576d-4817-91f0-5397ad8df108/1-Photo-1.jpg)
+- **Group A** · Oura sleep and spot HR
+- **Group B** · Oura overview, Withings BP, nerve score and weight
+- **Group C** · Withings weight, AHI, heart sounds and body composition
