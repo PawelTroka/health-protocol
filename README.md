@@ -1102,26 +1102,26 @@ Even if you do everything right you can be exposed to harmful environment, so it
 
 [Schedules and records](#vaccination-evidence-and-schedules) · [Destination advice](https://wwwnc.cdc.gov/travel/destinations/list)
 
-- Tuberculosis (BCG) 🇵🇱 (childhood; no routine booster) ✅
+- Tuberculosis (BCG) 🇮🇳 🇮🇩 🇳🇬 🇿🇦 (high-TB-burden settings; childhood dose recorded in Poland; no routine booster) ✅
 - Haemophilus influenzae type b (Hib) 🌍 (reported childhood; adult use for specific risks)
 - Tdap-IPV (Boostrix Polio) 🌍 (Tdap every 10 years, next 2029-08-21) ✅
 - Measles–Mumps–Rubella (MMR) 🌍 (verify coverage; catch up if needed)
 - Hepatitis A (Havrix) 🇱🇰 🇰🇪 🇮🇳 (2doses complete) ✅
 - Hepatitis B (Euvax B) 🌍 (3doses complete) ✅
 - HPV ([Gardasil 9](https://www.ema.europa.eu/pl/documents/product-information/gardasil-9-epar-product-information_pl.pdf)) 🌍 (optional; months 0, 2 and 6)
-- Typhoid ([Typhim Vi](https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22441/characteristic)) 🇱🇰 🇰🇪 🇮🇳 (every 3 years while risk continues, next 2028-10-22) ✅
+- Typhoid ([Typhim Vi](https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22441/characteristic)) 🇱🇰 🇮🇳 🇵🇰 🇧🇩 🇰🇪 (every 3 years while risk continues, next 2028-10-22) ✅
 - Influenza 🌍 (every autumn; 2026/27 received 2026-12-11) ✅
 - COVID-19 🌍 (3doses reported; review seasonal dose)
-- Tick-borne encephalitis (TBE/KZM) 🇵🇱 🇱🇹 🇨🇿 (3doses, then product/age-specific boosters)
+- Tick-borne encephalitis (TBE/KZM) 🇵🇱 🇪🇪 🇱🇻 🇱🇹 🇨🇿 🇦🇹 (regional endemic foci; 3doses, then product/age-specific boosters)
 - Japanese encephalitis (JZM) 🇱🇰 🇮🇳 🇹🇭 (dose 1: 2026-12-11 ✅; dose 2 planned 2026-12-18, confirm rapid-course eligibility)
-- Meningococcal ACWY 🇰🇪 🇧🇫 🇸🇦 (planned 2026-12-18; boosters while indicated)
+- Meningococcal ACWY 🇳🇬 🇧🇫 🇳🇪 🇸🇦 (African meningitis-belt examples and Hajj/Umrah; planned 2026-12-18; boosters while indicated)
 - Meningococcal B 🌍 (outbreak, asplenia or complement deficiency; separate from ACWY)
 - Varicella 🌍 (2doses if susceptible; reported chickenpox history to confirm)
-- Yellow fever (Stamaril) 🇰🇪 🇬🇭 🇧🇷 (no routine booster; verify [lifetime certificate](https://www.who.int/docs/default-source/documents/emergencies/travel-advice/extension-to-life-on-yellow-fever-vaccination-en.pdf)) ✅
+- Yellow fever (Stamaril) 🇬🇭 🇳🇬 🇰🇪 🇧🇷 (risk is limited to specific areas in some countries; no routine booster; verify [lifetime certificate](https://www.who.int/docs/default-source/documents/emergencies/travel-advice/extension-to-life-on-yellow-fever-vaccination-en.pdf)) ✅
 - Rabies 🇱🇰 🇰🇪 🇮🇳 (pre-exposure dose 1: 2026-12-11 ✅; dose 2 planned 2026-12-18, confirm product/route)
 - Cholera 🇰🇪 🇧🇩 (active transmission and exposure risk)
 - Dengue 🇱🇰 🇹🇭 🇧🇷 (repeat exposure; assess prior infection and eligibility)
-- [Chikungunya](https://www.cdc.gov/chikungunya/vaccines/index.html) 🇧🇷 🇮🇳 🇹🇭 (outbreak or extended stay in a risk area)
+- [Chikungunya](https://www.cdc.gov/chikungunya/vaccines/index.html) 🇱🇰 🇮🇳 🇹🇭 (outbreak or extended stay in a risk area)
 - [Mpox](https://www.gov.pl/web/zdrowie/komunikat-w-sprawie-mpox--najwazniejsze-informacje) 🌍 (specific exposure risk or known exposure)
 - Shingles ([Shingrix](https://www.ema.europa.eu/en/medicines/human/EPAR/shingrix)) 🌍 (2doses 2–6 months apart from age 50, or earlier with increased risk)
 - Pneumococcal ([PCV20](https://www.ema.europa.eu/en/medicines/human/EPAR/prevenar-20)) 🌍 (review age- and risk-based eligibility)
@@ -1240,7 +1240,7 @@ Medals combine **strength of benefits for this protocol × strength of evidence 
 - 🔄 Identified retailer Subscribe & Save route; activation, exact-SKU eligibility and current renewal terms require verification
 - 💊 Pills or a link to the supplement schedule; 🥤 drink/powder preparation
 - ✅ Vaccination recorded as received; read the dose/course and next-due text separately
-- 🌍 Worldwide relevance; country flags show examples. Travel recommendations and entry rules depend on route, season and eligibility.
+- 🌍 Broad/global relevance. Country flags are illustrative examples of higher-burden or travel-relevant settings, not an exhaustive list or a statement that an entire country is uniformly high-risk. Vaccine recommendations and entry rules depend on itinerary, season, exposure, age and eligibility.
 - ✅ In the [wardrobe](clothes/NaturalWardrobe.md), the specified colour and size were ordered
 - `[x]` / `[ ]` Selected / alternative in Diet; completed / pending in TODOs
 - ⛔️ / 🚫 / ❌️ Avoid; ✋️ limit; ⚠️ caution
