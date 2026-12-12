@@ -1161,7 +1161,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Relevance:** Global 🌍
   - **Schedule:**
     - **I dose:** From 6 months of age; initial seasonal vaccination [✅](vaccines/PersonalVaccinationHistory.md "2026-12-11 self-reported; brand unverified")
-    - **II dose:** ≥4 weeks after I dose only for children requiring two initial doses
+    - **(optional) II dose:** ≥4 weeks after I dose only for children requiring two initial doses
     - **Booster:** Every autumn [⏳](vaccines/PersonalVaccinationHistory.md "Autumn 2027; use then-current formulation")
   - **Protection:** Varies by season and strain; wanes within months
   - **Benefits:** Reduces influenza and severe outcomes
