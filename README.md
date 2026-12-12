@@ -1109,7 +1109,7 @@ Vaccination is one of the most effective preventive health interventions. It red
 
 [WHO recommendations](https://www.who.int/publications/m/item/table1-summary-of-who-position-papers-recommendations-for-routine-immunization) · [Polish adult schedule](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [Dose history](vaccines/PersonalVaccinationHistory.md)
 
-- 🥇 **Diphtheria–Tetanus–Pertussis–Polio** ([Boostrix Polio](https://www.gdziepolek.pl/wizyty/apteka/296), [Boostrix](https://baltimed.pl/opieka-podstawowa/szczepienia-ochronne/)) [✅](vaccines/PersonalVaccinationHistory.md "Tdap-IPV received 2019-08-21; routine tetanus/diphtheria review 2029-08-21; pertussis protection wanes; polio protection depends on completed primary series")
+- 🥇 **Diphtheria–Tetanus–Pertussis–Polio** ([Boostrix Polio](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Tdap-IPV received 2019-08-21; routine tetanus/diphtheria review 2029-08-21; pertussis protection wanes; polio protection depends on completed primary series")
   - **Relevance:** Global 🌍; Afghanistan 🇦🇫, Pakistan 🇵🇰, DR Congo 🇨🇩, Nigeria 🇳🇬, Chad 🇹🇩, South Sudan 🇸🇸
   - **Schedule:**
     - **I dose:** 2 months of age [✅](vaccines/PersonalVaccinationEvidence.pdf#page=1 "1991-05-16 — DTP + polio (historical timing differs from current schedule)")
@@ -1119,7 +1119,7 @@ Vaccination is one of the most effective preventive health interventions. It red
     - **Booster II:** 6 years of age [✅](vaccines/PersonalVaccinationEvidence.pdf#page=1 "1996-10-08 — DiTe + polio; pertussis not recorded")
     - **Booster III:** 14 years of age (Tdap) [✅](vaccines/PersonalVaccinationEvidence.pdf#page=2 "2004-05-06 — Td only; pertussis not documented")
     - **Booster IV:** 19 years of age (Td or Tdap) [✅](vaccines/PersonalVaccinationEvidence.pdf#page=5 "2008-09-01 — Td; administered before the current target age")
-    - **Booster:** Every 10 years in adulthood (Tdap; Tdap-IPV if polio protection is also indicated) [✅](vaccines/PersonalVaccinationHistory.md "2019-08-21 Boostrix Polio") [⏳](vaccines/PersonalVaccinationHistory.md "2029-08-21 routine Tdap review; wound prophylaxis may differ")
+    - **Adult Booster:** Every 10 years in adulthood (Tdap; Tdap-IPV if polio protection is also indicated) [✅](vaccines/PersonalVaccinationHistory.md "2019-08-21 Boostrix Polio") [⏳](vaccines/PersonalVaccinationHistory.md "2029-08-21 routine Tdap review; wound prophylaxis may differ")
   - **Protection:** Strong protection against tetanus, diphtheria and polio; pertussis protection wanes
   - **Benefits:** Prevents paralysis, respiratory failure and death
   - **Risks:** Non-live; pain, fever, rare allergy
