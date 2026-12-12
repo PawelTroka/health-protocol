@@ -1100,7 +1100,7 @@ Even if you do everything right you can be exposed to harmful environment, so it
 
 Vaccination is one of the most effective preventive health interventions. It reduces infectious disease, premature death, permanent disability and long-term complications. Many vaccines provide protection for decades or a lifetime; others require periodic boosters.
 
-[WHO recommendations](https://www.who.int/publications/m/item/table1-summary-of-who-position-papers-recommendations-for-routine-immunization) · [Polish adult schedule](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [Dose history](vaccines/PersonalVaccinationHistory.md)
+[WHO recommendations](https://www.who.int/publications/m/item/table1-summary-of-who-position-papers-recommendations-for-routine-immunization) · [Polish adult schedule](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [Personal profile dose history](vaccines/PersonalVaccinationHistory.md)
 
 - 🥇 **Diphtheria–Tetanus–Pertussis–Polio** ([Boostrix Polio](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Tdap-IPV received 2019-08-21; routine tetanus/diphtheria review 2029-08-21; pertussis protection wanes; polio protection depends on completed primary series")
   - **Relevance:** Global 🌍; Afghanistan 🇦🇫, Pakistan 🇵🇰, DR Congo 🇨🇩, Nigeria 🇳🇬, Chad 🇹🇩, South Sudan 🇸🇸
