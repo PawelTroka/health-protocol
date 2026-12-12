@@ -67,6 +67,7 @@
   - [Laundry](#laundry)
   - [Dishwasher care](#dishwasher-care)
 - [9. Vaccines](#9-vaccines)
+  - [Tricity vaccination points](#tricity-vaccination-points)
 - [10. Peptides](#10-peptides)
   - [Injection supplies](#injection-supplies)
 - [11. Surgeries](#11-surgeries)
@@ -77,6 +78,7 @@
   - [Timing & training](#timing--training)
   - [Supplement details](#supplement-details)
   - [Follow-up](#follow-up)
+  - [Vaccination evidence and schedules](#vaccination-evidence-and-schedules)
   - [Skin & teeth](#skin--teeth)
   - [Shopping](#shopping)
 - [TODOs / Things to consider](#todos--things-to-consider)
@@ -1097,25 +1099,47 @@ Even if you do everything right you can be exposed to harmful environment, so it
 - **Persistent limescale:** correct softener settings first. Use [Sonett 1l](https://www.ecosplendo.pl/sonett/odkamieniacz-1) in an empty machine only if its manual permits; follow the label and never mix cleaners.
 
 ## 9. Vaccines
-- Tuberculosis (BCG)	(given in childhood) ✅
-- Haemophilus influenzae type b (Hib) (given in childhood) ✅
-- Diphtheria‑Pertussis-Tetanus-Polio (dTpa-IPV) (every 10 years, next 2029-08-21) ✅
-- Measles‑Mumps‑Rubella (MMR)	(once)
-- Hepatitis A	(2doses) ✅
-- Hepatitis B	(3doses)
-- HPV (Gardasil 9)	(3doses)
-- Typhoid (Typhim VI) (every 3 years, next 2028-10-22) ✅
-- Influenza (Flu)	(every autumn)
-- COVID‑19	(3doses) ✅
-- Tick‑borne encephalitis (TBE) (3doses, then every 4 years)
-- Japanese Encephalitis	(3doses, then every 10 years)
-- Meningococcal ACWY (every 5 years)
-- Meningococcal B (2doses)
-- Varicella	(2doses if no history of chickenpox) ✅
-- Yellow Fever	(every 10 years, next 2029-08-21) ✅
-- Rabies (3doses)
-- Shingles (Herpes Zoster, Shingrix) (2doses when 50+ years old)
-- Pneumococcal (PCV20 (Prevnar 20)) (1dose when 65+ years old)
+
+[Schedules and records](#vaccination-evidence-and-schedules)
+
+- [Tuberculosis (BCG)](https://data.worldbank.org/indicator/SH.TBS.INCD?most_recent_value_desc=true) 🇰🇮 🇵🇬 🇵🇭 🇱🇸 🇹🇱 🇩🇯 🇲🇲 🇲🇳 (countries with the highest estimated TB incidence rates per capita in 2024; childhood dose recorded in Poland; no routine booster) ✅
+- Haemophilus influenzae type b (Hib) 🌍 (reported childhood; adult use for specific risks)
+- Tdap-IPV (Boostrix Polio) 🌍 (Tdap every 10 years, next 2029-08-21) ✅
+- Measles–Mumps–Rubella (MMR) 🌍 (verify coverage; catch up if needed)
+- Hepatitis A (Havrix) 🌍 (broad global distribution; high endemicity occurs in parts of Africa and Asia; 2doses complete) ✅
+- Hepatitis B (Euvax B) 🌍 (3doses complete) ✅
+- HPV ([Gardasil 9](https://www.ema.europa.eu/pl/documents/product-information/gardasil-9-epar-product-information_pl.pdf)) 🌍 (optional; months 0, 2 and 6)
+- Typhoid ([Typhim Vi](https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22441/characteristic)) 🇧🇫 🇧🇩 🇵🇬 (highest estimated country incidence rates in [GBD 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC12261836/); every 3 years while risk continues, next 2028-10-22) ✅
+- Influenza 🌍 (every autumn; 2026/27 received 2026-12-11) ✅
+- COVID-19 🌍 (3doses reported; review seasonal dose)
+- [Tick-borne encephalitis (TBE/KZM)](https://www.cdc.gov/mmwr/volumes/72/rr/rr7205a1.htm) 🇪🇪 🇱🇻 🇱🇹 🇸🇮 🇨🇿 (countries where the highest European incidence rates are commonly reported; 3doses, then product/age-specific boosters)
+- [Japanese encephalitis (JZM)](https://vaccinedatanavigator.org/disease-risk/diseases/japenc.html) 🇧🇹 🇳🇵 🇵🇭 🇻🇳 🇮🇳 (countries with the highest reported incidence or case burden in 2025; dose 1: 2026-12-11 ✅; dose 2 planned 2026-12-18, confirm rapid-course eligibility)
+- [Meningococcal ACWY](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/meningococcal-disease.html) 🇳🇬 🇳🇪 🇹🇩 🇧🇫 🇲🇱 (African meningitis-belt countries with established meningococcal risk; planned 2026-12-18; boosters while indicated)
+- Meningococcal B 🌍 (outbreak, asplenia or complement deficiency; separate from ACWY)
+- Varicella 🌍 (2doses if susceptible; reported chickenpox history to confirm)
+- [Yellow fever (Stamaril)](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-39) 🇧🇫 🇨🇲 🇦🇴 (countries reporting the most confirmed African cases in 2025; no routine booster; verify [lifetime certificate](https://www.who.int/docs/default-source/documents/emergencies/travel-advice/extension-to-life-on-yellow-fever-vaccination-en.pdf)) ✅
+- [Rabies](https://www.who.int/data/gho/data/indicators/indicator-details/gho/reported-number-of-human-rabies-deaths) 🇦🇫 🇵🇭 🇮🇳 🇦🇴 🇬🇭 (countries with the largest reported human-death counts in the latest available WHO data; substantial underreporting; pre-exposure dose 1: 2026-12-11 ✅; dose 2 planned 2026-12-18, confirm product/route)
+- [Cholera](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-38) 🇾🇪 🇸🇸 🇸🇩 🇨🇩 🇦🇴 🇳🇬 🇧🇩 (these seven countries accounted for 89% of reported cases and 91% of deaths in 2025)
+- [Dengue](https://www.chp.gov.hk/files/pdf/df_imported_cases_and_overseas_figures_eng.pdf) 🇧🇷 🇻🇳 🇰🇭 🇧🇩 🇱🇰 🇮🇩 🇲🇾 (countries with the largest reported 2026 case counts in available multi-country data; assess prior infection and eligibility)
+- [Chikungunya](https://www.who.int/docs/default-source/coronaviruse/situation-reports/who-rapid-risk-assessment---chikungunya-virus-disease--global-v.2.pdf?download=true#page=1) 🇧🇷 🇧🇴 🇦🇷 🇸🇷 🇨🇺 (countries accounting for approximately 99% of reported cases in the Americas in early 2026)
+- [Mpox](https://cdn.who.int/media/docs/default-source/_sage-2026/multi-country-outbreak-of-mpox--external-situation-report_68.pdf?download=true) 🇲🇬 🇦🇴 🇰🇪 🇨🇩 🇨🇲 (countries reporting the highest confirmed case counts in Africa during the six weeks to 19 July 2026; vaccination is for defined exposure groups)
+- Shingles ([Shingrix](https://www.ema.europa.eu/en/medicines/human/EPAR/shingrix)) 🌍 (2doses 2–6 months apart from age 50, or earlier with increased risk)
+- Pneumococcal ([PCV20](https://www.ema.europa.eu/en/medicines/human/EPAR/prevenar-20)) 🌍 (review age- and risk-based eligibility)
+- RSV 🌍 (review age- and risk-based eligibility)
+
+**After a possible rabies exposure:** [wash bites/scratches](https://www.who.int/news-room/fact-sheets/detail/rabies/) with soap and running water for ≥15min and seek [urgent care](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/rabies.html), even after vaccination.
+
+### Tricity vaccination points
+
+| Where | Contact / services |
+| --- | --- |
+| [Dr.Max](https://www.gdziepolek.pl/wizyty/apteka/296) · Podwale Grodzkie 1, Gdańsk | +48 506 311 127 |
+| [Cosmedica](https://www.gdziepolek.pl/wizyty/apteka/6694) · Czerwony Dwór 24, Gdańsk | +48 885 707 012 |
+| [Dr Teraz Morena](https://drteraz.pl/placowka/morena) · Rakoczego 11/U6, Gdańsk | +48 699 570 167 · [Travel vaccine list](https://drteraz.pl/szczepienia/gdansk/cennik) |
+| [Św. Ojca Pio](https://przychodniaojcapio.pl/oferta/medycyna-podrozy/) · Burzyńskiego 1, Gdańsk | +48 512 418 516 · [Availability](https://przychodniaojcapio.pl/poradnia-medycyny-podrozy-czynna-rowniez-w-wybrane-soboty/) / [certificates](https://przychodniaojcapio.pl/certyfikowany-osrodek-medycyny-podrozy-w-przychodni-sw-ojca-pio-2/) |
+| [UCMMiT](https://ucmmit.gdynia.pl/kontakt) · Powstania Styczniowego 9B, Gdynia | +48 588 808 808 (2 → 2) · [Products and prices](https://ucmmit.gdynia.pl/dla-pacjentow/cennik-uslug-medycznych/cennik-szczepien) |
+
+*Confirm product availability and on-site vaccination before booking; listings do not reserve doses.*
 
 ## 10. Peptides
 - 🥉 [BPC-157 10mg](https://pro-body.com/pl/produkt/bpc-157-10mg/) (250mcg daily) 🦴 🫀  
@@ -1216,6 +1240,7 @@ Medals combine **strength of benefits for this protocol × strength of evidence 
 - 🔄 Identified retailer Subscribe & Save route; activation, exact-SKU eligibility and current renewal terms require verification
 - 💊 Pills or a link to the supplement schedule; 🥤 drink/powder preparation
 - ✅ Vaccination recorded as received; read the dose/course and next-due text separately
+- 🌍 Broad/global relevance. Country flags identify illustrative examples of countries with the highest reported incidence or disease burden, or well-established endemic transmission. They are not travel recommendations, entry requirements or an exhaustive ranking; surveillance completeness differs, and risk can vary within a country.
 - ✅ In the [wardrobe](clothes/NaturalWardrobe.md), the specified colour and size were ordered
 - `[x]` / `[ ]` Selected / alternative in Diet; completed / pending in TODOs
 - ⛔️ / 🚫 / ❌️ Avoid; ✋️ limit; ⚠️ caution
@@ -1516,6 +1541,58 @@ Keep gram targets when changing scoops; for Collagen, calibrate to four original
 - **Astaxanthin / M.9:** Double Wood AstaReal® supplies 12mg active Astaxanthin in 1 oil softgel with Breakfast. **Choose this 12mg routine OR the separate 24mg four-week trial; never combine them.** Public 2026 testing includes Double Wood and reports that selected products met their labeled amounts; match the purchased lot rather than assuming every lot was independently tested. Small human trials support possible Skin/recovery benefits; a direct dose comparison did not establish extra functional benefit at 24mg. Assess consistent Skin photos after 12–16 weeks and comparable post-workout soreness; stop for new persistent adverse effects. The EU authorized supplement level is 8mg/day; 12mg exceeds it. The separate all-source ADI is 15.8mg/day at 79.1kg, with food and product overfill still extra; neither figure is an acute-toxicity threshold. [Dose comparison](https://doi.org/10.1016/j.scispo.2025.06.003) · [Testing](https://www.consumerlab.com/reviews/astaxanthin-supplements-review/astaxanthin/) · [EFSA](https://doi.org/10.2903/j.efsa.2020.5993) · [EU use conditions](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02017R2470-20260810)
 - **Iron / M.5:** 18mg daily with Breakfast. Fiber and minerals may reduce absorption. Recheck CBC, Ferritin and TSAT after 8–12 weeks and periodically. Previous results did not establish deficiency, so review long-term use with a clinician to avoid excess Iron. [NOW label](https://www.nowfoods.com/products/supplements/iron-18-mg-veg-capsules) · [NIH Iron guidance](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/)
 - **Other minerals:** recheck 25-OH Vitamin D and Calcium 8–12 weeks after the CaAKG change. Verify food Iodine inputs and the repeat thyroid assessment before adding Iodine. July Ferritin 42ng/ml/estimated TSAT ~30% and September Hemoglobin 15.3g/dl do not establish an Iron-pill indication. Do not add Potassium Salt by default; review with Kidney impairment or ACE-inhibitor/ARB/Potassium-sparing-diuretic use. [Iodine guidance](https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/) [Iron assessment](https://www.ausport.gov.au/ais/nutrition/supplements/group_a/medical-supplements2/iron/how-and-when-do-i-use-it)
+
+### Vaccination evidence and schedules
+
+[Polish adult schedule 2027, p48](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · Intervals run from actual doses; confirm the product and route.
+
+<details>
+<summary><strong>Dose history and sources</strong></summary>
+
+| Vaccine | Administration dates | Source |
+| --- | --- | --- |
+| BCG | 1991-02-18, 1997-12-05 | 000978 p1 |
+| DTP + Polio | 1991-05-16, 1991-06-26, 1991 (day 24, month unclear), 1992-10-15 | 000978 p1 |
+| Measles | 1992 (exact date unclear), 1997-09-17 | 000978 p1 |
+| DiTe + Polio | 1996-10-08 | 000978 p1 |
+| Td | 2004-05-06, 2008-09-01 | 000978 pp2, 5 |
+| Euvax B | 2005-01-28, 2005-02-28, 2005-07-28 | 000978 pp2–4 |
+| Havrix | 2018-07-24 (strength unclear), 2025-10-22 (Havrix 1440, dose II) | 000978 p6 · 000986 p1 |
+| Typhim Vi | 2018-07-24, 2025-10-22 | 000978 p7 · 000986 p1 |
+| Stamaril + Boostrix Polio | 2019-08-21 | 000978 p8 |
+
+Sources: `BRN3C2AF432B09F_000978.pdf` and `BRN3C2AF432B09F_000986.pdf`. Dates use signed dose entries; duplicate Td and administrative dates are excluded. The 2026-12-11 doses are self-reported; products/routes remain unconfirmed.
+
+[Anti-HBs 181IU/l, 2026-07-07, p3](results/GDYNPOW-SL-00054812-20260707230614-5.pdf) supports a vaccine response, not infection screening. The delayed second [Havrix dose](https://www.cdc.gov/mmwr/volumes/69/rr/rr6905a1.htm) completes the course. No routine Hepatitis A/B boosters while immunocompetent; no routine [Anti-HBs retesting](https://szczepienia.pzh.gov.pl/faq/czy-po-szczepieniu-przeciw-wzw-b-nalezy-rutynowo-oceniac-stezenie-przeciwcial-anty-hbs-we-krwi/). [Hepatitis B guidance](https://szczepienia.pzh.gov.pl/szczepionki/wzw-b/?strona=9)
+
+</details>
+
+- **MMR:** only measles is documented; first-dose age is unclear (valid from ≥12 months). Verify mumps/rubella coverage. For [travel catch-up](https://www.cdc.gov/measles/resources/before-after-travel-fact-sheet.html), complete 2doses ≥28 days apart unless otherwise immune, counting valid MMR doses.
+- **Live vaccines:** confirm eligibility for MMR, [Varicella](https://www.cdc.gov/chickenpox/hcp/vaccine-considerations/index.html) and Qdenga. Give MMR and Varicella together or [≥4 weeks apart](https://www.cdc.gov/vaccines/hcp/imz-best-practices/timing-spacing-immunobiologics.html).
+- **COVID-19:** [2026/27 guidance](https://www.gov.pl/web/zdrowie/komunikat-nr-39-ministra-zdrowia-w-sprawie-realizacji-szczepien-przeciw-covid-19-w-sezonie-20262027) uses [Spikevax XFG](https://www.ema.europa.eu/en/documents/product-information/spikevax-epar-product-information_en.pdf#page=54), 1dose ≥3 months after the last dose if due.
+- **HPV:** [expected benefit](https://www.cdc.gov/hpv/hcp/vaccination-considerations/) depends on future exposure.
+
+<details>
+<summary><strong>Product-specific courses and boosters</strong></summary>
+
+| Product | Primary course | Follow-up |
+| --- | --- | --- |
+| KZM · [FSME-IMMUN 0.5ml](https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/16072/characteristic) | Dose 2 after 1–3 months (day 14 if accelerated); dose 3 another 5–12 months later. | First booster 3 years after dose 3; then every 5 years until 60, then every 3 years. |
+| KZM · [Encepur Adults](https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/19267/characteristic) | Dose 2 after 14 days–3 months; dose 3 another 9–12 months later. Express: days 0, 7, 21. | First booster after 3 years (express: 12–18 months); then individualized, 5–10 years at ages 12–49, then 3 years. |
+| JZM · [IXIARO](https://www.ema.europa.eu/pl/documents/product-information/ixiaro-epar-product-information_pl.pdf#page=3) | Days 0, 28; rapid 0, 7 at ages 18–65. Finish ≥1 week before exposure. | For repeat exposure: booster at 12–24 months (12 for continuous risk), then 10 years later. |
+| Rabies · [Verorab](https://www.sanofi.com/assets/countries/poland/docs/products/szczepionki/VERORAB_ChPL_12.2024_.pdf#page=2) / [Rabipur](https://rejestrymedyczne.ezdrowie.gov.pl/api/rpl/medicinal-products/34983/characteristic) | Intramuscular pre-exposure days 0, 7 if immunocompetent. | For [travel risk beyond 3 years](https://www.cdc.gov/rabies/hcp/clinical-care/pre-exposure-prophylaxis.html): titre in years 1–3 or booster between day 21 and year 3. |
+
+</details>
+
+#### Vaccine indications
+
+| Vaccine | Key condition |
+| --- | --- |
+| Tdap / [Polio](https://www.cdc.gov/polio/vaccines/international-travelers.html) | Earlier tetanus assessment for wounds; travel IPV rules remain separate from routine Tdap boosters. |
+| [MenACWY](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/meningococcal-disease.html) | African meningitis belt, especially dry season; check Hajj/Umrah requirements. |
+| [Hib](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) | Adult vaccination for asplenia or stem cell transplant. |
+| Cholera · [Dukoral](https://www.ema.europa.eu/en/medicines/human/EPAR/dukoral) | 2 oral doses 1–6 weeks apart; finish ≥1 week before exposure. |
+| [Dengue](https://www.who.int/news-room/questions-and-answers/item/dengue-vaccines) · [Qdenga](https://www.ema.europa.eu/en/documents/product-information/qdenga-epar-product-information_en.pdf#page=3) | Months 0, 3; greater expected benefit after confirmed infection. Yellow fever/JZM vaccines can cause [false-positive dengue IgG](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/dengue.html). |
 
 ### Skin & teeth
 
