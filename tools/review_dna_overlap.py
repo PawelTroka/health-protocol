@@ -78,16 +78,20 @@ def review(export_path, clinvar_path, *, single_submitter=False):
     header = False
     records = 0
     with gzip.open(clinvar_path, "rt", encoding="utf-8") as stream:
-        for line in stream:
+        for line_number, line in enumerate(stream, 1):
+            if header and line.startswith("#"):
+                raise ValueError(f"Unexpected ClinVar VCF header at line {line_number}")
             if line.startswith("##"):
                 name, _, value = line[2:].rstrip().partition("=")
                 if name in {"source", "reference", "fileDate"}:
+                    if name in metadata:
+                        raise ValueError(f"Duplicate ClinVar ##{name} at line {line_number}")
                     metadata[name] = value
                 continue
             if line.startswith("#CHROM"):
                 if metadata.get("source") != "ClinVar" or metadata.get("reference") != "GRCh37":
                     raise ValueError("Expected a ClinVar VCF with ##reference=GRCh37")
-                if line.rstrip().split("\t") != [
+                if line.rstrip("\n").split("\t") != [
                     "#CHROM", "POS", "ID", "REF", "ALT", "QUAL", "FILTER", "INFO",
                 ]:
                     raise ValueError("Unexpected ClinVar VCF columns")
@@ -95,8 +99,16 @@ def review(export_path, clinvar_path, *, single_submitter=False):
                 continue
             if not header:
                 raise ValueError("Missing ClinVar VCF header")
+            # Validate before filtering. A truncated row can otherwise look ineligible.
+            if not line.endswith("\n"):
+                raise ValueError(f"Unterminated ClinVar VCF record at line {line_number}")
+            columns = line[:-1].split("\t")
+            if len(columns) != 8 or not all(field.strip() for field in columns):
+                raise ValueError(f"Expected 8 nonempty ClinVar VCF fields at line {line_number}")
+            chrom, pos, variation_id, ref, alt, _, _, info = columns
+            if not pos.isascii() or not pos.isdecimal() or int(pos) < 1:
+                raise ValueError(f"Invalid ClinVar VCF position at line {line_number}")
             records += 1
-            chrom, pos, variation_id, ref, alt, _, _, info = line.rstrip().split("\t", 7)
             if chrom not in CHROMOSOMES or ref not in BASES or alt not in BASES or ref == alt:
                 continue
             if not any(review_level in info for review_level in review_levels):
