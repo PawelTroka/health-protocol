@@ -1285,7 +1285,7 @@ Vaccination is one of the most effective preventive health interventions. It red
     - **II dose:** 1–3 months after I
     - **III dose:** 5–12 months after II
     - **Booster I:** Once, 3 years after III dose
-    - **Booster:** Every 5 years below 60; every 3 years from 60 if continuing risk
+    - **Additional Boosters:** Every 5 years below 60; every 3 years from 60 if continuing risk
   - **Protection:** High protection after complete series
   - **Benefits:** Prevents encephalitis and neurological disability
   - **Risks:** Non-live; pain, fever, rare allergy
