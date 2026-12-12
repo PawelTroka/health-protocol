@@ -2062,7 +2062,7 @@ result_notes = {
             ],
         },
         {
-            "text": "Prior prolactin elevations were likely due to high sexual activity before testing.",
+            "text": "Prolactin was high in January 2025 and January 2026, then within range in July 2026. Cause unclear.",
             "markers": [
                 {"row": "Prolactin", "target": "value", "dates": ["2026-01", "2025-01"]},
             ],
@@ -2075,7 +2075,7 @@ result_notes = {
             ],
         },
         {
-            "text": "Progesterone remains elevated because of ongoing daily 0.5 mg dutasteride use.",
+            "text": "Progesterone was high on all three tests. Check the dutasteride schedule at each draw. A drug effect is unconfirmed.",
             "markers": [
                 {"row": "Progesterone", "target": "value", "dates": ["2026-07", "2026-01", "2025-05"]},
             ],

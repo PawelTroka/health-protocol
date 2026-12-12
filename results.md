@@ -1040,9 +1040,9 @@ Lab scale −3 to +3, not percentages. 0 = reference; † = small association wi
 
 **Notes:**
 <sup>1</sup> Elevated estradiol may partly reflect high testosterone and body fat. Recheck with a sensitive E2 method and interpret with symptoms before considering suppression.
-<sup>2</sup> Prior prolactin elevations were likely due to high sexual activity before testing.
+<sup>2</sup> Prolactin was high in January 2025 and January 2026, then within range in July 2026. Cause unclear.
 <sup>3</sup> TSH remains slightly high at 4.25mIU/L, with FT3 and FT4 within range. July testing had biotin and preparation caveats; September washout is unknown.
-<sup>4</sup> Progesterone remains elevated because of ongoing daily 0.5 mg dutasteride use.
+<sup>4</sup> Progesterone was high on all three tests. Check the dutasteride schedule at each draw. A drug effect is unconfirmed.
 
 ## Structural & Diagnostic Imaging
 
