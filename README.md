@@ -1105,20 +1105,20 @@ Vaccination is one of the most effective preventive health interventions. It red
 - 🥇 **Diphtheria–Tetanus–Pertussis–Polio** ([Boostrix Polio](https://www.gdziepolek.pl/wizyty/apteka/296), [Boostrix](https://baltimed.pl/opieka-podstawowa/szczepienia-ochronne/)) [✅](vaccines/PersonalVaccinationHistory.md "Tdap-IPV received 2019-08-21; routine tetanus/diphtheria review 2029-08-21; pertussis protection wanes; polio protection depends on completed primary series")
   - **Relevance:** Global 🌍; Afghanistan 🇦🇫, Pakistan 🇵🇰, DR Congo 🇨🇩, Nigeria 🇳🇬, Chad 🇹🇩, South Sudan 🇸🇸
   - **Schedule:**
-    - **I dose:** 2 months of age
-    - **II dose:** 4 months of age
-    - **III dose:** 5–6 months of age
-    - **Booster I:** 16–18 months of age
-    - **Booster II:** 6 years of age
-    - **Booster III:** 14 years of age (Tdap)
-    - **Booster IV:** 19 years of age (Td or Tdap)
+    - **I dose:** 2 months of age [✅](vaccines/PersonalVaccinationEvidence.pdf#page=1 "1991-05-16 — DTP + polio (historical timing differs from current schedule)")
+    - **II dose:** 4 months of age [✅](vaccines/PersonalVaccinationEvidence.pdf#page=1 "1991-06-26 — DTP + polio")
+    - **III dose:** 5–6 months of age [✅](vaccines/PersonalVaccinationEvidence.pdf#page=1 "1991, day 24, month unclear — DTP + polio; exact date not legible")
+    - **Booster I:** 16–18 months of age [✅](vaccines/PersonalVaccinationEvidence.pdf#page=1 "1992-10-15 — DTP + polio")
+    - **Booster II:** 6 years of age [✅](vaccines/PersonalVaccinationEvidence.pdf#page=1 "1996-10-08 — DiTe + polio; pertussis not recorded")
+    - **Booster III:** 14 years of age (Tdap) [✅](vaccines/PersonalVaccinationEvidence.pdf#page=2 "2004-05-06 — Td only; pertussis not documented")
+    - **Booster IV:** 19 years of age (Td or Tdap) [✅](vaccines/PersonalVaccinationEvidence.pdf#page=5 "2008-09-01 — Td; administered before the current target age")
     - **Booster:** Every 10 years in adulthood (Tdap; Tdap-IPV if polio protection is also indicated) [✅](vaccines/PersonalVaccinationHistory.md "2019-08-21 Boostrix Polio") [⏳](vaccines/PersonalVaccinationHistory.md "2029-08-21 routine Tdap review; wound prophylaxis may differ")
   - **Protection:** Strong protection against tetanus, diphtheria and polio; pertussis protection wanes
   - **Benefits:** Prevents paralysis, respiratory failure and death
   - **Risks:** Non-live; pain, fever, rare allergy
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [WHO polio surveillance](https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee) · [Age-specific primary and booster schedules](https://pacjent.gov.pl/szczepienia-dzieci-pierwsze-24-miesiace-zycia) · [Polish vaccination schedule](https://szczepienia.pzh.gov.pl/kalendarz-szczepien-2026/) · Primary doses require age-appropriate DTaP-containing products; Boostrix products are boosters. Incomplete adult primary series requires individualized catch-up.
 
-- 🥇 **Measles–Mumps–Rubella** ([Priorix](https://www.gdziepolek.pl/wizyty/apteka/296)) [⚠️](vaccines/PersonalVaccinationHistory.md "Measles doses recorded in 1992 and 1997; owner suspects MMR, but mumps/rubella components unverified. Poland introduced routine MMR in 2003.")
+- 🥇 **Measles–Mumps–Rubella** ([Priorix](https://www.gdziepolek.pl/wizyty/apteka/296))
   - **Relevance:** Global 🌍
   - **Schedule:**
     - **I dose:** 12–15 months of age or catch-up if susceptible
@@ -1126,7 +1126,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Protection:** Two doses about 97% effective against measles; mumps protection lower
   - **Benefits:** Prevents encephalitis and congenital rubella
   - **Risks:** Live; fever, rare febrile seizures; avoid pregnancy and severe immunosuppression
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Historical Polish schedule](https://vaccine-schedule.ecdc.europa.eu/Scheduler/ByCountry?IncludeAdultAgeGroup=true&IncludeChildAgeGroup=true&SelectedCountryId=166&SelectedVersionId=45)
+  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
 - 🥇 **Hepatitis B** ([Engerix B](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Series completed 2005-07-28; Anti-HBs response documented 2026-07-07; no routine booster if immunocompetent")
   - **Relevance:** Global 🌍; sub-Saharan Africa, Western Pacific
