@@ -1118,6 +1118,7 @@ Vaccination is one of the most effective preventive health interventions. It red
     - **Booster I:** 16–18 months of age
     - **Booster II:** 6 years of age
     - **Booster III:** 14 years of age (Tdap)
+    - **Booster IV:** 19 years of age (Td or Tdap)
     - **Booster:** Every 10 years in adulthood (Tdap; Tdap-IPV if polio protection is also indicated) [✅](vaccines/PersonalVaccinationHistory.md "2019-08-21 Boostrix Polio") [⏳](vaccines/PersonalVaccinationHistory.md "2029-08-21 routine Tdap review; wound prophylaxis may differ")
   - **Protection:** Strong protection against tetanus, diphtheria and polio; pertussis protection wanes
   - **Benefits:** Prevents paralysis, respiratory failure and death
@@ -1128,7 +1129,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Relevance:** Global 🌍
   - **Schedule:**
     - **I dose:** 12–15 months of age or catch-up if susceptible
-    - **II dose:** ≥28 days after I for adult catch-up; childhood interval per national schedule
+    - **II dose:** 6 years of age; ≥28 days after I for adult catch-up
   - **Protection:** Two doses about 97% effective against measles; mumps protection lower
   - **Benefits:** Prevents encephalitis and congenital rubella
   - **Risks:** Live; fever, rare febrile seizures; avoid pregnancy and severe immunosuppression
@@ -1271,11 +1272,11 @@ Vaccination is one of the most effective preventive health interventions. It red
 - 🥈 **Respiratory syncytial virus (RSV)** ([Abrysvo](https://www.gdziepolek.pl/wizyty/apteka/296))
   - **Relevance:** Global 🌍
   - **Schedule:**
-    - **I dose:** 75 years of age; 50–74 with increased risk (earlier for eligible high-risk adults); pregnancy: separate gestational schedule
+    - **I dose:** 50 years of age; from 18 with increased risk after assessment; pregnancy: separate gestational schedule
   - **Protection:** Reduces severe lower respiratory disease
   - **Benefits:** Prevents hospitalization
   - **Risks:** Non-live; rare neurologic safety signals; maternal timing matters
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Adult RSV eligibility](https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html)
+  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Adult RSV eligibility](https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html) · Age-based recommendations differ: US CDC recommends routine vaccination from 75, or 50–74 with increased risk; the earlier target follows Polish PSO 2027, which is prospective.
 
 - 🥈 **Tick-borne encephalitis** ([FSME-IMMUN](https://www.gdziepolek.pl/wizyty/apteka/296))
   - **Relevance:** Europe, northern Asia; Estonia 🇪🇪, Latvia 🇱🇻, Lithuania 🇱🇹, Slovenia 🇸🇮, Czechia 🇨🇿, Poland 🇵🇱
@@ -1435,7 +1436,7 @@ Vaccination is one of the most effective preventive health interventions. It red
 - 🥉 **Enterovirus 71** (EnVAX-A71)
   - **Relevance:** China 🇨🇳, Taiwan 🇹🇼, East and Southeast Asia
   - **Schedule:**
-    - **I dose:** 2 months to under 6 years of age in Taiwan; select exact locally authorized product
+    - **I dose:** 2 months to under 6 years of age (product-specific eligibility)
     - **II dose:** Product-specific interval; 28 days for some products, not a universal schedule
     - **Booster:** Product- and age-specific; consult approved local label
   - **Protection:** High efficacy against EV71, not all hand-foot-mouth viruses
@@ -1455,7 +1456,7 @@ Vaccination is one of the most effective preventive health interventions. It red
 - 🥉 **Plague** (EV live plague vaccine)
   - **Relevance:** Madagascar 🇲🇬, DR Congo 🇨🇩, Peru 🇵🇪
   - **Schedule:**
-    - **I dose:** No verified current schedule or eligible provider; specialist assessment only
+    - **I dose:** Specialist assessment; schedule not established
   - **Protection:** Limited modern comparative evidence
   - **Benefits:** Intended to prevent plague
   - **Risks:** Product-dependent; specialist assessment
