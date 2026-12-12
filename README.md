@@ -1423,12 +1423,6 @@ Each row changes only the named choice from the default day. Tempeh and Egg days
 
 Food adds unquantified Creatine, Taurine and other compounds. The Lycopene and Matcha figures use generic food estimates. [Matcha analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC10665233/) [Tomato composition](https://fdc.nal.usda.gov/food-details/170457/nutrients)
 
-#### Vitamins and minerals
-
-- **Magnesium:** conservative supplemental accounting exceeds EFSA 250mg/day in all scenarios; Sauna also exceeds US 350mg/day. These limits mainly concern GI effects and exclude food Magnesium. Kidney impairment needs particular review. [EFSA limits](https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf) · [NIH guidance](https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/).
-- **Iron / M.5:** 18mg daily with Breakfast. Fiber and minerals may reduce absorption. [NOW label](https://www.nowfoods.com/products/supplements/iron-18-mg-veg-capsules) · [NIH guidance](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/).
-- **Potassium:** do not add Potassium Salt by default; review with Kidney impairment or ACE-inhibitor/ARB/Potassium-sparing-diuretic use.
-
 | Nutrient | Quantified daily intake | Sources / remaining uncertainty |
 | --- | --- | --- |
 | Vitamin D3 | 3,000IU | M.0.3 MicroVitamin+ 1,000IU + B.8-9 CaAKG 2,000IU |
