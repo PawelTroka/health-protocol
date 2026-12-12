@@ -31,7 +31,7 @@ Varicella: childhood infection confirmed by the protocol owner; natural immunity
 
 ## Planned vaccinations
 
-Targets as of 2026-12-12. Proposed dates are not bookings or confirmed indications; verify prior vaccination records, product, eligibility and contraindications with the clinician. Calculate subsequent dates from actual administration. Age-based dates are review milestones under current guidance, not predictions of future recommendations.
+Targets as of 2026-12-12. For a selected primary course, complete every indicated dose; maintain protection with recommended boosters while eligibility or exposure persists. A titre-based alternative or risk-dependent review is not an automatic injection appointment. Proposed dates are not bookings or confirmed indications; verify prior vaccination records, product, eligibility and contraindications with the clinician. Calculate subsequent dates from actual administration. Age-based dates are review milestones under current guidance, not predictions of future recommendations.
 
 | Vaccine | Target | Status |
 | --- | --- | --- |
@@ -41,12 +41,12 @@ Targets as of 2026-12-12. Proposed dates are not bookings or confirmed indicatio
 | TBE | 2027-01-25; 2027-02-25; 2027-07-25 | Proposed standard FSME-IMMUN primary course for outdoor exposure; first booster 2030-07-25, subsequent review 2035-07-25 if protection still needed |
 | HPV | 2027-01-25; 2027-03-25; 2027-07-25 | Proposed adult Gardasil 9 series only if unvaccinated and elected after individual assessment; III dose required for adult-start course |
 | Influenza | September–October 2027 | Next seasonal vaccination; repeat annually |
-| Rabies | 2027-12-18–2029-12-18 | Conditional titre check for sustained risk after planned completion; alternatively booster within applicable window (≥21 days to 3 years after primary series) |
-| Japanese encephalitis | 2027-12-18–2028-12-18 | Conditional booster before re-exposure; next 10 years after actual first booster |
+| Rabies | 2027-12-18–2029-12-18 | Recommended titre check for sustained risk after planned completion (boost if <0.5 IU/mL); alternatively booster within applicable window (≥21 days to 3 years after primary series) |
+| Japanese encephalitis | 2027-12-18–2028-12-18 | Recommended booster at 12 months for continuous risk or 12–24 months before re-exposure; next 10 years after actual first booster before further exposure |
 | COVID-19 | Autumn 2027 | Review updated seasonal recommendations |
 | Typhoid | 2028-10-22 | Risk-based review before relevant travel |
 | Tdap | 2029-08-21 | Routine 10-year target; wound prophylaxis may differ |
-| MenACWY | 2031-12-18 | Conditional review if sustained risk and initial vaccination occurs 2026-12-18 |
+| MenACWY | 2031-12-18 | Recommended booster if sustained risk and initial vaccination occurs 2026-12-18 |
 | Pneumococcal | 2041-02-14 | Age 50, review earlier if risk factors emerge |
 | Shingles | 2041-02-14; 2041-04-14 | Age 50, second dose projected 2 months later |
 | RSV | Autumn 2041 | Age 50 seasonal planning milestone; reassess indications at that time |
