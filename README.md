@@ -1128,9 +1128,9 @@ Country flags identify epidemiological relevance, not entry requirements. Countr
 - 🥇 **Hepatitis B** ([Engerix B](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Completed series; Anti-HBs 181 IU/L on 2026-07-07")
   - **Relevance:** Global 🌍; high endemicity in Africa and Western Pacific
   - **Schedule:**
-    - **I dose:** Birth or adult catch-up [✅](vaccines/PersonalVaccinationHistory.md "2005-01-28")
-    - **II dose:** 1 month after I [✅](vaccines/PersonalVaccinationHistory.md "2005-02-28")
-    - **III dose:** 6 months after I [✅](vaccines/PersonalVaccinationHistory.md "2005-07-28")
+    - **I dose:** Birth or adult catch-up [✅](vaccines/PersonalVaccinationEvidence.pdf#page=2 "2005-01-28")
+    - **II dose:** 1 month after I [✅](vaccines/PersonalVaccinationEvidence.pdf#page=2 "2005-02-28")
+    - **III dose:** 6 months after I [✅](vaccines/PersonalVaccinationEvidence.pdf#page=2 "2005-07-28")
     - **Booster:** None routinely required in immunocompetent responders
   - **Protection:** Over 90% of healthy younger adults respond; protection lasts decades
   - **Benefits:** Prevents cirrhosis and liver cancer
@@ -1173,7 +1173,7 @@ Country flags identify epidemiological relevance, not entry requirements. Countr
 - 🥇 **Tuberculosis** (BCG)
   - **Relevance:** 🌏 High incidence in parts of Africa, Asia and Oceania
   - **Schedule:**
-    - **I dose:** At birth where indicated [✅](vaccines/PersonalVaccinationHistory.md "1991-02-18 and 1997-12-05")
+    - **I dose:** At birth where indicated [✅](vaccines/PersonalVaccinationEvidence.pdf#page=1 "1991-02-18 and 1997-12-05")
     - **Booster:** None routinely required
   - **Protection:** Strongest protection against severe childhood TB; variable pulmonary protection
   - **Benefits:** Prevents childhood TB meningitis and disseminated TB
@@ -1212,21 +1212,21 @@ Country flags identify epidemiological relevance, not entry requirements. Countr
   - **Risks:** Non-live; pain, rare allergy; after exposure wash wound ≥15min and seek urgent care
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
-- 🥇 **Yellow fever** ([Stamaril](https://drteraz.pl/szczepienia/gdansk/cennik)) [✅](vaccines/PersonalVaccinationHistory.md "2019-08-21; protection expected in most recipients")
+- 🥇 **Yellow fever** ([Stamaril](https://drteraz.pl/szczepienia/gdansk/cennik)) [✅](vaccines/PersonalVaccinationEvidence.pdf#page=8 "2019-08-21; protection expected in most recipients")
   - **Relevance:** 🌎 Tropical Africa and South America; Brazil 🇧🇷, Nigeria 🇳🇬, DR Congo 🇨🇩 are endemic examples
   - **Schedule:**
-    - **I dose:** ≥10 days before exposure [✅](vaccines/PersonalVaccinationHistory.md "2019-08-21")
+    - **I dose:** ≥10 days before exposure [✅](vaccines/PersonalVaccinationEvidence.pdf#page=8 "2019-08-21")
     - **Booster:** None routinely required
   - **Protection:** Long-lasting protection
   - **Benefits:** Prevents hemorrhage, organ failure and death
   - **Risks:** Live; rare serious neurologic or viscerotropic disease; assess immune status, age and thymus disorders
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
-- 🥈 **Hepatitis A** ([Havrix](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Completed two-dose course; protection expected")
+- 🥈 **Hepatitis A** ([Havrix](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationEvidence.pdf#page=9 "Completed two-dose course; protection expected")
   - **Relevance:** Global 🌍; high endemicity in parts of Africa and Asia
   - **Schedule:**
-    - **I dose:** ≥2 weeks before exposure when feasible [✅](vaccines/PersonalVaccinationHistory.md "2018-07-24")
-    - **II dose:** 6–12 months after I [✅](vaccines/PersonalVaccinationHistory.md "2025-10-22")
+    - **I dose:** ≥2 weeks before exposure when feasible [✅](vaccines/PersonalVaccinationEvidence.pdf#page=6 "2018-07-24")
+    - **II dose:** 6–12 months after I [✅](vaccines/PersonalVaccinationEvidence.pdf#page=9 "2025-10-22")
     - **Booster:** None routinely required
   - **Protection:** High protection lasting decades
   - **Benefits:** Prevents acute hepatitis and rare liver failure
@@ -1323,7 +1323,7 @@ Country flags identify epidemiological relevance, not entry requirements. Countr
 - 🥈 **Typhoid** ([Typhim Vi](https://www.gdziepolek.pl/wizyty/apteka/296))
   - **Relevance:** 🌏 South Asia and parts of Africa and Oceania; Bangladesh 🇧🇩, Pakistan 🇵🇰, India 🇮🇳 endemic examples
   - **Schedule:**
-    - **I dose:** ≥2 weeks before exposure [✅](vaccines/PersonalVaccinationHistory.md "2025-10-22")
+    - **I dose:** ≥2 weeks before exposure [✅](vaccines/PersonalVaccinationEvidence.pdf#page=9 "2025-10-22")
     - **Booster:** Every 3 years if ongoing risk [⏳](vaccines/PersonalVaccinationHistory.md "2028-10-22")
   - **Protection:** Moderate protection; wanes
   - **Benefits:** Reduces typhoid fever
