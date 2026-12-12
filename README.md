@@ -1416,7 +1416,7 @@ Each row changes only the named choice from the default day. Tempeh and Egg days
 | PHGG | 7g powder | A.0.3; 6g dietary Fiber, additional to Psyllium |
 | Collagen Peptides | 25.83g | M.0.3.1.1 MicroVitamin+ 12.5g + B.0.3 standalone 13.33g — 4scoops (4x~10ml) |
 | Betaine (TMG) | 2.5g | M.0.3.2.1 MicroVitamin+ 500mg + M.14/L.12 standalone 1g each |
-| Free Taurine | 4g | M.0.3 MicroVitamin+ 1g + B.3-4 standalone 3g; Magnesium Taurate's ~1.29g Taurine moiety is separate; free Taurine exceeds the standalone product's one-capsule directions ([label](https://ostrovit.com/pl/products/ostrovit-tauryna-1500-mg-120-kapsulek-25516.html)) |
+| Free Taurine | 4g | M.0.3 MicroVitamin+ 1g + B.3-4 standalone 3g; Magnesium Taurate's ~1.29g Taurine moiety is separate |
 | Caffeine | 223mg supplemental; ~252–291mg with Matcha | B.0.2 EvoBomb 200mg + L.6-7 Cocoa Flavanols 23mg + Diet Matcha 2g (~29–68mg) |
 | Lycopene | 30mg supplemental; ~32.6mg with checked Tomatoes | M.0.3 MicroVitamin+ 10mg + L.9 standalone 20mg + Diet Tomatoes 100g (~2.57mg) |
 | Omega-3 | 2g EPA+DHA on non-Fatty-Fish days | L.2-3: EPA 1.38g + DHA 620mg; no capsules on the listed Salmon/Sardine/Mackerel days |
