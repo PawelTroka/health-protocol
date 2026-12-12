@@ -1100,29 +1100,29 @@ Even if you do everything right you can be exposed to harmful environment, so it
 
 ## 9. Vaccines
 
-[Schedules and records](#vaccination-evidence-and-schedules) · [Destination advice](https://wwwnc.cdc.gov/travel/destinations/list)
+[Schedules and records](#vaccination-evidence-and-schedules)
 
-- Tuberculosis (BCG) 🇮🇳 🇮🇩 🇳🇬 🇿🇦 (high-TB-burden settings; childhood dose recorded in Poland; no routine booster) ✅
+- [Tuberculosis (BCG)](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-disease-burden/1-1-tb-incidence) 🇮🇳 🇮🇩 🇵🇭 🇨🇳 🇵🇰 🇳🇬 🇨🇩 🇧🇩 (countries with the largest share of global TB cases; childhood dose recorded in Poland; no routine booster) ✅
 - Haemophilus influenzae type b (Hib) 🌍 (reported childhood; adult use for specific risks)
 - Tdap-IPV (Boostrix Polio) 🌍 (Tdap every 10 years, next 2029-08-21) ✅
 - Measles–Mumps–Rubella (MMR) 🌍 (verify coverage; catch up if needed)
-- Hepatitis A (Havrix) 🇱🇰 🇰🇪 🇮🇳 (2doses complete) ✅
+- Hepatitis A (Havrix) 🌍 (broad global distribution; high endemicity occurs in parts of Africa and Asia; 2doses complete) ✅
 - Hepatitis B (Euvax B) 🌍 (3doses complete) ✅
 - HPV ([Gardasil 9](https://www.ema.europa.eu/pl/documents/product-information/gardasil-9-epar-product-information_pl.pdf)) 🌍 (optional; months 0, 2 and 6)
-- Typhoid ([Typhim Vi](https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22441/characteristic)) 🇱🇰 🇮🇳 🇵🇰 🇧🇩 🇰🇪 (every 3 years while risk continues, next 2028-10-22) ✅
+- Typhoid ([Typhim Vi](https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22441/characteristic)) 🇧🇫 🇧🇩 🇵🇬 (highest estimated country incidence rates in GBD 2021; every 3 years while risk continues, next 2028-10-22) ✅
 - Influenza 🌍 (every autumn; 2026/27 received 2026-12-11) ✅
 - COVID-19 🌍 (3doses reported; review seasonal dose)
-- Tick-borne encephalitis (TBE/KZM) 🇵🇱 🇪🇪 🇱🇻 🇱🇹 🇨🇿 🇦🇹 (regional endemic foci; 3doses, then product/age-specific boosters)
-- Japanese encephalitis (JZM) 🇱🇰 🇮🇳 🇹🇭 (dose 1: 2026-12-11 ✅; dose 2 planned 2026-12-18, confirm rapid-course eligibility)
-- Meningococcal ACWY 🇳🇬 🇧🇫 🇳🇪 🇸🇦 (African meningitis-belt examples and Hajj/Umrah; planned 2026-12-18; boosters while indicated)
+- [Tick-borne encephalitis (TBE/KZM)](https://www.cdc.gov/mmwr/volumes/72/rr/rr7205a1.htm) 🇪🇪 🇱🇻 🇱🇹 🇸🇮 🇨🇿 (countries where the highest European incidence rates are commonly reported; 3doses, then product/age-specific boosters)
+- [Japanese encephalitis (JZM)](https://vaccinedatanavigator.org/disease-risk/diseases/japenc.html) 🇧🇹 🇳🇵 🇵🇭 🇻🇳 🇮🇳 (countries with the highest reported incidence or case burden in 2025; dose 1: 2026-12-11 ✅; dose 2 planned 2026-12-18, confirm rapid-course eligibility)
+- Meningococcal ACWY 🇳🇬 🇳🇪 🇹🇩 🇧🇫 🇲🇱 (African meningitis-belt countries with established meningococcal risk; planned 2026-12-18; boosters while indicated)
 - Meningococcal B 🌍 (outbreak, asplenia or complement deficiency; separate from ACWY)
 - Varicella 🌍 (2doses if susceptible; reported chickenpox history to confirm)
-- Yellow fever (Stamaril) 🇬🇭 🇳🇬 🇰🇪 🇧🇷 (risk is limited to specific areas in some countries; no routine booster; verify [lifetime certificate](https://www.who.int/docs/default-source/documents/emergencies/travel-advice/extension-to-life-on-yellow-fever-vaccination-en.pdf)) ✅
-- Rabies 🇱🇰 🇰🇪 🇮🇳 (pre-exposure dose 1: 2026-12-11 ✅; dose 2 planned 2026-12-18, confirm product/route)
-- Cholera 🇰🇪 🇧🇩 (active transmission and exposure risk)
-- Dengue 🇱🇰 🇹🇭 🇧🇷 (repeat exposure; assess prior infection and eligibility)
-- [Chikungunya](https://www.cdc.gov/chikungunya/vaccines/index.html) 🇱🇰 🇮🇳 🇹🇭 (outbreak or extended stay in a risk area)
-- [Mpox](https://www.gov.pl/web/zdrowie/komunikat-w-sprawie-mpox--najwazniejsze-informacje) 🌍 (specific exposure risk or known exposure)
+- [Yellow fever (Stamaril)](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-39) 🇧🇫 🇨🇲 🇦🇴 (countries reporting the most confirmed African cases in 2025; no routine booster; verify [lifetime certificate](https://www.who.int/docs/default-source/documents/emergencies/travel-advice/extension-to-life-on-yellow-fever-vaccination-en.pdf)) ✅
+- [Rabies](https://ourworldindata.org/grapher/global-health?health_area=neglected_tropical_diseases&indicator=rabies&metric=reported_deaths&source=who) 🇵🇭 🇮🇳 🇦🇴 🇬🇭 🇸🇸 (largest reported human-death totals in 2024; surveillance substantially undercounts burden; pre-exposure dose 1: 2026-12-11 ✅; dose 2 planned 2026-12-18, confirm product/route)
+- [Cholera](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-38) 🇾🇪 🇸🇸 🇸🇩 🇨🇩 🇦🇴 🇳🇬 🇧🇩 (these seven countries accounted for 89% of reported cases and 91% of deaths in 2025)
+- [Dengue](https://www.who.int/publications/i/item/who-wer10052-665-678) 🇧🇷 🇦🇷 🇲🇽 🇨🇴 🇮🇩 🇮🇳 (countries with the largest reported case burdens in the WHO 2024 global update; assess prior infection and eligibility)
+- [Chikungunya](https://www.ecdc.europa.eu/en/public-health-events/2025-eip-00043/2025-11-14) 🇮🇳 🇧🇩 🇱🇰 🇲🇺 (countries reporting substantial outbreaks in 2025, with India the most affected in Asia)
+- [Mpox](https://cdn.who.int/media/docs/default-source/_sage-2026/multi-country-outbreak-of-mpox--external-situation-report_68.pdf?download=true) 🇨🇩 🇺🇬 🇸🇱 🇧🇮 🇲🇬 (countries with substantial reported confirmed burden during the 2025–26 outbreak; vaccination is for defined exposure groups)
 - Shingles ([Shingrix](https://www.ema.europa.eu/en/medicines/human/EPAR/shingrix)) 🌍 (2doses 2–6 months apart from age 50, or earlier with increased risk)
 - Pneumococcal ([PCV20](https://www.ema.europa.eu/en/medicines/human/EPAR/prevenar-20)) 🌍 (review age- and risk-based eligibility)
 - RSV 🌍 (review age- and risk-based eligibility)
@@ -1240,7 +1240,7 @@ Medals combine **strength of benefits for this protocol × strength of evidence 
 - 🔄 Identified retailer Subscribe & Save route; activation, exact-SKU eligibility and current renewal terms require verification
 - 💊 Pills or a link to the supplement schedule; 🥤 drink/powder preparation
 - ✅ Vaccination recorded as received; read the dose/course and next-due text separately
-- 🌍 Broad/global relevance. Country flags are illustrative examples of higher-burden or travel-relevant settings, not an exhaustive list or a statement that an entire country is uniformly high-risk. Vaccine recommendations and entry rules depend on itinerary, season, exposure, age and eligibility.
+- 🌍 Broad/global relevance. Country flags identify illustrative examples of countries with the highest reported incidence or disease burden, or well-established endemic transmission. They are not travel recommendations, entry requirements or an exhaustive ranking; surveillance completeness differs, and risk can vary within a country.
 - ✅ In the [wardrobe](clothes/NaturalWardrobe.md), the specified colour and size were ordered
 - `[x]` / `[ ]` Selected / alternative in Diet; completed / pending in TODOs
 - ⛔️ / 🚫 / ❌️ Avoid; ✋️ limit; ⚠️ caution
