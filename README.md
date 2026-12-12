@@ -1112,229 +1112,230 @@ Vaccination is one of the most effective preventive health interventions. It red
 - 🥇 **Diphtheria–Tetanus–Pertussis–Polio** ([Boostrix Polio](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Tdap-IPV received 2019-08-21; routine tetanus/diphtheria review 2029-08-21; pertussis protection wanes; polio protection depends on completed primary series")
   - **Relevance:** Global 🌍; Afghanistan 🇦🇫, Pakistan 🇵🇰, DR Congo 🇨🇩, Nigeria 🇳🇬, Chad 🇹🇩, South Sudan 🇸🇸
   - **Schedule:**
-    - **I dose:** 2 months of age [✅](vaccines/PersonalVaccinationEvidence.pdf#page=1 "1991-05-16 — DTP + polio (historical timing differs from current schedule)")
-    - **II dose:** 4 months of age [✅](vaccines/PersonalVaccinationEvidence.pdf#page=1 "1991-06-26 — DTP + polio")
-    - **III dose:** 5–6 months of age [✅](vaccines/PersonalVaccinationEvidence.pdf#page=1 "1991, day 24, month unclear — DTP + polio; exact date not legible")
-    - **Booster I:** 16–18 months of age [✅](vaccines/PersonalVaccinationEvidence.pdf#page=1 "1992-10-15 — DTP + polio")
-    - **Booster II:** 6 years of age [✅](vaccines/PersonalVaccinationEvidence.pdf#page=1 "1996-10-08 — DiTe + polio; pertussis not recorded")
-    - **Booster III:** 14 years of age (Tdap) [✅](vaccines/PersonalVaccinationEvidence.pdf#page=2 "2004-05-06 — Td only; pertussis not documented")
-    - **Booster IV:** 19 years of age (Td or Tdap) [✅](vaccines/PersonalVaccinationEvidence.pdf#page=5 "2008-09-01 — Td; administered before the current target age")
-    - **Adult Booster:** Every 10 years in adulthood (Tdap; Tdap-IPV if polio protection is also indicated) [✅](vaccines/PersonalVaccinationHistory.md "2019-08-21 Boostrix Polio") [📅](vaccines/PersonalVaccinationHistory.md "2029-08-21 routine Tdap target; wound prophylaxis may differ")
-  - **Protection:** Strong protection against tetanus, diphtheria and polio; pertussis protection wanes
-  - **Benefits:** Prevents paralysis, respiratory failure and death
-  - **Risks:** Non-live; pain, fever, rare allergy
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [WHO polio surveillance](https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee) · [Age-specific primary and booster schedules](https://pacjent.gov.pl/szczepienia-dzieci-pierwsze-24-miesiace-zycia) · [Polish vaccination schedule](https://szczepienia.pzh.gov.pl/kalendarz-szczepien-2026/) · Primary doses require age-appropriate DTaP-containing products; Boostrix products are boosters. Incomplete adult primary series requires individualized catch-up.
+    - **I dose:** DTP in month 2 of life (from 6 weeks) [✅](vaccines/PersonalVaccinationHistory.md "1991-05-16 — DTP + polio (historical timing differs from current schedule)")
+    - **II dose:** DTP in month 4, with IPV dose I [✅](vaccines/PersonalVaccinationHistory.md "1991-06-26 — DTP + polio")
+    - **III dose:** DTP in month 6, with IPV dose II [✅](vaccines/PersonalVaccinationHistory.md "1991, day 24, month unclear — DTP + polio; exact date not legible")
+    - **IV dose:** DTP in months 16–18, with IPV dose III [✅](vaccines/PersonalVaccinationHistory.md "1992-10-15 — DTP + polio")
+    - **Booster I:** DTaP and IPV in the 6th year of life · 1996 record (DiTe + polio only) [✅](vaccines/PersonalVaccinationHistory.md "1996-10-08 — DiTe + polio; pertussis not recorded")
+    - **Booster II:** Tdap in the 14th year of life · 2004 record (Td only) [✅](vaccines/PersonalVaccinationHistory.md "2004-05-06 — Td only; pertussis not documented")
+    - **Booster III:** Td in the 19th year of life · 2008 record (given earlier) [✅](vaccines/PersonalVaccinationHistory.md "2008-09-01 — Td; administered before the current target age")
+    - **Adult Booster:** Every 10 years in adulthood (Tdap; Tdap-IPV if polio protection is also indicated) [✅](vaccines/PersonalVaccinationHistory.md "2019-08-21 Boostrix Polio") [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2029-08-21 routine Tdap target; wound prophylaxis may differ")
+  - **Protection:** Tetanus and diphtheria protection is high after a complete course; pertussis protection wanes within years. IPV protects against paralytic polio.
+  - **Benefits:** Prevents painful muscle spasms, airway obstruction, respiratory failure, paralysis and death.
+  - **Risks:** Non-live; pain, fever, rare allergy.
+  - **Evidence:** [Polish PSO 2027 (childhood schedule)](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=46) · [WHO polio surveillance](https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee) · [Age-specific primary and booster schedules](https://pacjent.gov.pl/szczepienia-dzieci-pierwsze-24-miesiace-zycia) · [Polish vaccination schedule](https://szczepienia.pzh.gov.pl/kalendarz-szczepien-2026/) · Polish standard schedule shown. Combination schedules differ. Boostrix Polio is a booster. Historical checkmarks refer to the recorded products and dates.
 
-- 🥇 **Measles–Mumps–Rubella** ([Priorix](https://www.gdziepolek.pl/wizyty/apteka/296))
+- 🥇 **Measles, mumps and rubella** ([Priorix](https://www.gdziepolek.pl/wizyty/apteka/296))
   - **Relevance:** Global 🌍
   - **Schedule:**
-    - **I dose:** 12–15 months of age or catch-up if susceptible [📅](vaccines/PersonalVaccinationHistory.md "2026-12-14 proposed, earliest available before travel if eligible; confirm prior MMR and live-vaccine contraindications")
-    - **II dose:** 6 years of age; ≥28 days after I for adult catch-up [📅](vaccines/PersonalVaccinationHistory.md "2027-01-25 proposed after return; at least 28 days after actual I dose")
-  - **Protection:** Two doses about 97% effective against measles; mumps protection lower
-  - **Benefits:** Prevents encephalitis and congenital rubella
-  - **Risks:** Live; fever, rare febrile seizures; avoid pregnancy and severe immunosuppression
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
+    - **I dose:** Months 13–15 of life in Poland or adult catch-up if susceptible [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2026-12-14 proposed, earliest available before travel if eligible; confirm prior MMR and live-vaccine contraindications")
+    - **II dose:** In the 6th year of life in Poland or ≥28 days after I dose for adult catch-up [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2027-01-25 proposed after return; at least 28 days after actual I dose")
+  - **Protection:** Two MMR doses are about 97% effective against measles and 88% against mumps; one dose is about 97% effective against rubella. Mumps protection can wane.
+  - **Benefits:** Prevents brain inflammation, deafness, pneumonia and congenital rubella-related birth defects.
+  - **Risks:** Live; fever, rare febrile seizures; avoid pregnancy and severe immunosuppression.
+  - **Evidence:** [CDC MMR effectiveness](https://www.cdc.gov/vaccines/hcp/by-disease/mmr.html) · [Polish PSO 2027 (childhood schedule)](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=46)
 
-- 🥇 **Hepatitis B** ([Engerix B](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Series completed 2005-07-28; Anti-HBs response documented 2026-07-07; no routine booster if immunocompetent")
+- 🥇 **Hepatitis B** ([Engerix B](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Euvax B series completed 2005-07-28; Anti-HBs response documented 2026-07-07; no routine booster if immunocompetent")
   - **Relevance:** Global 🌍; sub-Saharan Africa, Western Pacific
   - **Schedule:**
-    - **I dose:** Birth or adult catch-up [✅](vaccines/PersonalVaccinationEvidence.pdf#page=2 "2005-01-28")
-    - **II dose:** 1 month after I [✅](vaccines/PersonalVaccinationEvidence.pdf#page=2 "2005-02-28")
-    - **III dose:** 6 months after I [✅](vaccines/PersonalVaccinationEvidence.pdf#page=2 "2005-07-28")
-  - **Protection:** Over 90% of healthy younger adults respond; protection lasts decades
-  - **Benefits:** Prevents cirrhosis and liver cancer
-  - **Risks:** Non-live; pain, rare allergy
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
+    - **I dose:** Birth or adult catch-up [✅](vaccines/PersonalVaccinationHistory.md "2005-01-28 — Euvax B")
+    - **II dose:** 1 month after I dose [✅](vaccines/PersonalVaccinationHistory.md "2005-02-28 — Euvax B")
+    - **III dose:** 6 months after I dose [✅](vaccines/PersonalVaccinationHistory.md "2005-07-28 — Euvax B")
+  - **Protection:** Over 90% of healthy younger adults develop protective anti-HBs; immunocompetent responders generally retain protection for decades.
+  - **Benefits:** Prevents cirrhosis and liver cancer.
+  - **Risks:** Non-live; pain, rare allergy.
+  - **Evidence:** [Polish PSO 2027](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [PZH booster guidance](https://szczepienia.pzh.gov.pl/szczepionki/wzw-b/?strona=9)
 
 - 🥇 **Human papillomavirus (HPV)** ([Gardasil 9](https://www.gdziepolek.pl/wizyty/apteka/296))
   - **Relevance:** Global 🌍
   - **Schedule:**
-    - **I dose:** 9–14 years of age; optional shared decision at 27–45 [📅](vaccines/PersonalVaccinationHistory.md "2027-01-25 proposed if no documented HPV series and clinician/owner elect catch-up")
-    - **II dose:** 6–12 months after I if starting before 15; otherwise 2 months after I [📅](vaccines/PersonalVaccinationHistory.md "2027-03-25 proposed; 2 months after actual I dose")
-    - **III dose:** 6 months after I dose if starting at ≥15 years, immunocompromised, or the two-dose schedule requires a third dose [📅](vaccines/PersonalVaccinationHistory.md "2027-07-25 proposed; 6 months after actual I dose (adult three-dose course)")
-  - **Protection:** High efficacy against vaccine-type precancer before exposure
-  - **Benefits:** Prevents several cancers and genital warts
-  - **Risks:** Non-live; pain, fainting, rare allergy
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Gardasil 9 product information](https://www.ema.europa.eu/en/medicines/human/EPAR/gardasil-9)
+    - **I dose:** 9–14 years of age; catch-up from 15 years, including adults after individual assessment [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2027-01-25 proposed if no documented HPV series and clinician/owner elect catch-up")
+    - **II dose:** 6–12 months after I dose if starting at 9–14; otherwise 2 months after I dose [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2027-03-25 proposed; 2 months after actual I dose")
+    - **III dose:** 6 months after I dose if starting at ≥15 years, immunocompromised, or the two-dose schedule requires a third dose [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2027-07-25 proposed; 6 months after actual I dose (adult three-dose course)")
+  - **Protection:** About 97% efficacy against high-grade disease caused by the five additional vaccine types in susceptible trial participants; not a treatment for existing infection.
+  - **Benefits:** Prevents cervical, anal and other HPV-associated cancers, precancerous lesions and genital warts.
+  - **Risks:** Non-live; pain, fainting, rare allergy.
+  - **Evidence:** [EMA Gardasil 9](https://www.ema.europa.eu/en/medicines/human/EPAR/gardasil-9) · [Polish PSO 2027](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48)
 
 - 🥇 **Influenza** ([Vaxigrip / Influvac (2026/2027)](https://www.gdziepolek.pl/wizyty/apteka/296))
   - **Relevance:** Global 🌍
   - **Schedule:**
     - **I dose:** From 6 months of age; initial seasonal vaccination [✅](vaccines/PersonalVaccinationHistory.md "2026-12-11 self-reported; brand unverified")
     - **(optional) II dose:** ≥4 weeks after I dose for children requiring a two-dose first-season course
-    - **Booster:** Every autumn [📅](vaccines/PersonalVaccinationHistory.md "September–October 2027 proposed; use then-current seasonal formulation")
-  - **Protection:** Varies by season and strain; wanes within months
-  - **Benefits:** Reduces influenza and severe outcomes
-  - **Risks:** Non-live; pain, fever; rare Guillain–Barré association in some seasons
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Polish seasonal products](https://szczepienia.pzh.gov.pl/szczepionki/grypa/?strona=9)
+    - **Booster:** Every autumn [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "September–October 2027 proposed; use then-current seasonal formulation")
+  - **Protection:** Effectiveness varies by circulating strain, age and season; protection wanes over months.
+  - **Benefits:** Reduces pneumonia, respiratory failure, hospitalization and death.
+  - **Risks:** Non-live; pain, fever; rare Guillain–Barré association in some seasons.
+  - **Evidence:** [Polish PSO 2027](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [Polish seasonal products](https://szczepienia.pzh.gov.pl/szczepionki/grypa/?strona=9)
 
 - 🥇 **Pneumococcal disease** ([Prevenar 20 (PCV20)](https://www.gdziepolek.pl/wizyty/apteka/296))
   - **Relevance:** Global 🌍
   - **Schedule:**
-    - **I dose:** 50 years of age, or earlier if risk eligible [📅](vaccines/PersonalVaccinationHistory.md "2041-02-14 age-50 planning milestone; recheck current recommendations and risk factors before vaccination")
-  - **Protection:** Serotype-specific protection
-  - **Benefits:** Prevents invasive disease and pneumonia
-  - **Risks:** Non-live; pain, fever, rare allergy
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
+    - **I dose:** 50 years of age, or from 19 years with specified risk factors (PCV20/PCV21) [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2041-02-14 age-50 planning milestone; recheck current recommendations and risk factors before vaccination")
+  - **Protection:** Serotype-specific protection.
+  - **Benefits:** Prevents bloodstream infection, meningitis, severe pneumonia and death.
+  - **Risks:** Non-live; pain, fever, rare allergy.
+  - **Evidence:** [EMA Prevenar 20](https://www.ema.europa.eu/en/medicines/human/EPAR/prevenar-20) · [Polish PSO 2027](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [Adult age and risk eligibility](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
 - 🥇 👶 **Tuberculosis** (BCG)
   - **Relevance:** India 🇮🇳, Indonesia 🇮🇩, China 🇨🇳, Philippines 🇵🇭, Pakistan 🇵🇰, Nigeria 🇳🇬, Bangladesh 🇧🇩, DR Congo 🇨🇩
   - **Schedule:**
     - **I dose:** At birth where indicated [✅](vaccines/PersonalVaccinationHistory.md "1991-02-18")
     - **(historical) II dose:** 6 years of age [✅](vaccines/PersonalVaccinationHistory.md "1997-12-05; no routine repeat dose today")
-  - **Protection:** Strongest protection against severe childhood TB; variable pulmonary protection
-  - **Benefits:** Prevents childhood TB meningitis and disseminated TB
-  - **Risks:** Live; local ulcer, rare disseminated BCG in immunodeficiency
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
+  - **Protection:** Protection is strongest against severe childhood TB; adult pulmonary protection varies and lifelong immunity is not assured.
+  - **Benefits:** Prevents childhood TB meningitis and disseminated TB.
+  - **Risks:** Live; local ulcer, rare disseminated BCG in immunodeficiency.
+  - **Evidence:** [Polish PSO 2027 (childhood schedule)](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=46)
 
 - 🥇 👶 **Haemophilus influenzae type b** ([Infanrix hexa](https://baltimed.pl/opieka-podstawowa/szczepienia-ochronne/))
   - **Relevance:** Global 🌍
   - **Schedule:**
-    - **I dose:** 2 months of age
-    - **II dose:** 3–4 months of age
-    - **III dose:** 5–6 months of age
-    - **Booster:** 16–18 months of age; adult vaccination only for specific medical indications
-  - **Protection:** High protection against invasive Hib
-  - **Benefits:** Prevents meningitis and sepsis
-  - **Risks:** Non-live; pain, fever, rare allergy
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
+    - **I dose:** Month 2 of life under the standard Polish schedule
+    - **II dose:** Month 4
+    - **III dose:** Month 6
+    - **Booster:** Months 16–18. Combination vaccines and special-risk adult schedules can differ.
+  - **Protection:** High protection against invasive Hib.
+  - **Benefits:** Prevents bacterial meningitis, bloodstream infection, airway obstruction and death.
+  - **Risks:** Non-live; pain, fever, rare allergy.
+  - **Evidence:** [Polish PSO 2027 (childhood schedule)](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=46)
 
 - 🥇 👶 **Rotavirus** ([Rotarix](https://gcz.com.pl/cennik/))
   - **Relevance:** Global 🌍
   - **Schedule:**
-    - **I dose:** 6 weeks of age or later within product age limit
-    - **II dose:** ≥4 weeks after I; complete by 24 weeks of age
-  - **Protection:** Strong protection against severe gastroenteritis
-  - **Benefits:** Prevents dehydration and death
-  - **Risks:** Live oral; small intussusception risk; avoid in SCID or prior intussusception
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
+    - **I dose:** From 6 weeks of age; start early enough to complete before 24 weeks
+    - **II dose:** ≥4 weeks after I dose; preferably complete before 16 weeks and no later than 24 weeks
+  - **Protection:** Strong protection against severe gastroenteritis.
+  - **Benefits:** Prevents dehydration and death.
+  - **Risks:** Live oral; about 1 additional intussusception case per 20,000–100,000 vaccinated US infants, usually within a week after I or II dose; avoid after previous intussusception or in severe combined immunodeficiency.
+  - **Evidence:** [EMA Rotarix](https://www.ema.europa.eu/en/medicines/human/EPAR/rotarix) · [CDC safety](https://www.cdc.gov/vaccine-safety/vaccines/rotavirus.html)
 
 - 🥇 **Rabies** ([Verorab / Rabipur](https://www.gdziepolek.pl/wizyty/apteka/296))
   - **Relevance:** India 🇮🇳, Bangladesh 🇧🇩, Pakistan 🇵🇰, Nepal 🇳🇵, Sri Lanka 🇱🇰, Indonesia 🇮🇩, Philippines 🇵🇭, Vietnam 🇻🇳, Cambodia 🇰🇭, Laos 🇱🇦, Thailand 🇹🇭, Ethiopia 🇪🇹, Tanzania 🇹🇿, Kenya 🇰🇪, Nigeria 🇳🇬
   - **Schedule:**
     - **I dose:** ≥2 weeks before exposure when eligible for the two-dose course [✅](vaccines/PersonalVaccinationHistory.md "2026-12-11 self-reported")
-    - **II dose:** 7 days after I dose [📅](vaccines/PersonalVaccinationHistory.md "2026-12-18; confirm regimen")
-    - **(optional) Booster:** Once, ≥21 days to 3 years after primary series for CDC risk category 3, or titre check in years 1–3; higher-risk categories require different monitoring [⏳](vaccines/PersonalVaccinationHistory.md "2027-12-18 to 2029-12-18 titre review if sustained risk; alternative booster from day 21 through year 3 after actual primary completion; planned II dose 2026-12-18")
-  - **Protection:** Primes immunity; post-exposure treatment still required
-  - **Benefits:** Prevents almost invariably fatal symptomatic rabies
-  - **Risks:** Non-live; pain, rare allergy; after exposure wash wound ≥15min and seek urgent care
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [CDC risk-category schedule](https://www.cdc.gov/rabies/hcp/clinical-care/pre-exposure-prophylaxis.html)
+    - **II dose:** 7 days after I dose [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2026-12-18; confirm regimen")
+    - **(optional) Booster:** Once, ≥21 days to 3 years after primary series for CDC risk category 3, or titre check in years 1–3; higher-risk categories require different monitoring [⏳](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2027-12-18 to 2029-12-18 titre review if sustained risk; alternative booster from day 21 through year 3 after actual primary completion; planned II dose 2026-12-18")
+  - **Protection:** Primes immunity; post-exposure treatment still required.
+  - **Benefits:** Prevents almost invariably fatal symptomatic rabies.
+  - **Risks:** Non-live; pain, rare allergy; after possible exposure [wash wounds with soap and water for ≥15min](https://www.cdc.gov/rabies/when-to-seek-care/) and seek urgent care even if vaccinated.
+  - **Evidence:** [CDC travel rabies](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/rabies.html) · [Polish PSO 2027](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [CDC risk-category schedule](https://www.cdc.gov/rabies/hcp/clinical-care/pre-exposure-prophylaxis.html)
 
-- 🥇 **Yellow fever** ([Stamaril](https://drteraz.pl/szczepienia/gdansk/cennik)) [✅](vaccines/PersonalVaccinationHistory.md "Protection expected from 2019-08-31; usually lifelong, certificate valid for life; exceptions require assessment")
-  - **Relevance:** Brazil 🇧🇷, Bolivia 🇧🇴, Colombia 🇨🇴, Peru 🇵🇪, Venezuela 🇻🇪, Nigeria 🇳🇬, DR Congo 🇨🇩, Ghana 🇬🇭, Angola 🇦🇴, Uganda 🇺🇬, Kenya 🇰🇪
+- 🥇 **Yellow fever** ([Stamaril](https://www.gdziepolek.pl/produkty/74596/stamaril-iniekcja/apteki/w-gdansku)) [✅](vaccines/PersonalVaccinationHistory.md "Protection expected from 2019-08-31; usually lifelong, certificate valid for life; exceptions require assessment")
+  - **Relevance:** Angola 🇦🇴, Benin 🇧🇯, Burkina Faso 🇧🇫, Burundi 🇧🇮, Cameroon 🇨🇲, Central African Republic 🇨🇫, Chad 🇹🇩, Republic of the Congo 🇨🇬, Côte d’Ivoire 🇨🇮, DR Congo 🇨🇩, Equatorial Guinea 🇬🇶, Ethiopia 🇪🇹, Gabon 🇬🇦, Gambia 🇬🇲, Ghana 🇬🇭, Guinea 🇬🇳, Guinea-Bissau 🇬🇼, Kenya 🇰🇪, Liberia 🇱🇷, Mali 🇲🇱, Mauritania 🇲🇷, Niger 🇳🇪, Nigeria 🇳🇬, Senegal 🇸🇳, Sierra Leone 🇸🇱, South Sudan 🇸🇸, Sudan 🇸🇩, Togo 🇹🇬, Uganda 🇺🇬, Argentina 🇦🇷, Bolivia 🇧🇴, Brazil 🇧🇷, Colombia 🇨🇴, Ecuador 🇪🇨, French Guiana 🇬🇫, Guyana 🇬🇾, Panama 🇵🇦, Paraguay 🇵🇾, Peru 🇵🇪, Suriname 🇸🇷, Trinidad and Tobago 🇹🇹, Venezuela 🇻🇪
   - **Schedule:**
-    - **I dose:** ≥10 days before exposure [✅](vaccines/PersonalVaccinationEvidence.pdf#page=8 "2019-08-21")
-  - **Protection:** Long-lasting protection
-  - **Benefits:** Prevents hemorrhage, organ failure and death
-  - **Risks:** Live; rare serious neurologic or viscerotropic disease; assess immune status, age and thymus disorders
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
+    - **I dose:** ≥10 days before exposure or entry requiring a certificate, generally from 9 months of age [✅](vaccines/PersonalVaccinationHistory.md "2019-08-21 documented")
+    - **(optional) Booster:** Selected immunocompromised recipients, pregnancy at initial dose or high-risk repeat travel after specialist assessment; not needed by most
+  - **Protection:** One dose provides durable, usually lifelong protection; international certificate valid for life after the initial 10-day interval.
+  - **Benefits:** Prevents hemorrhage, organ failure and death.
+  - **Risks:** Live; rare neurotropic and viscerotropic disease; risk increases at ≥60 years. US YF-VAX surveillance estimates about 0.8 and 0.3 cases per 100,000 doses respectively; product/population differences apply.
+  - **Evidence:** [CDC yellow fever](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/yellow-fever.html)
 
 - 🥈 **Hepatitis A** ([Havrix](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Series completed 2025-10-22; protection expected for decades; no routine booster if immunocompetent")
   - **Relevance:** Global 🌍; India 🇮🇳, Pakistan 🇵🇰, Bangladesh 🇧🇩, Nepal 🇳🇵, Sri Lanka 🇱🇰, Egypt 🇪🇬, Morocco 🇲🇦, Kenya 🇰🇪, Indonesia 🇮🇩
   - **Schedule:**
-    - **I dose:** ≥2 weeks before exposure when feasible [✅](vaccines/PersonalVaccinationEvidence.pdf#page=6 "2018-07-24")
-    - **II dose:** 6–12 months after I [✅](vaccines/PersonalVaccinationEvidence.pdf#page=9 "2025-10-22")
-  - **Protection:** High protection lasting decades
-  - **Benefits:** Prevents acute hepatitis and rare liver failure
-  - **Risks:** Non-live; pain, rare allergy
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
+    - **I dose:** ≥2 weeks before exposure when feasible [✅](vaccines/PersonalVaccinationHistory.md "2018-07-24")
+    - **II dose:** 6–12 months after I dose [✅](vaccines/PersonalVaccinationHistory.md "2025-10-22")
+  - **Protection:** Most healthy recipients develop antibody within a month of I dose; completed course protects for decades.
+  - **Benefits:** Prevents acute hepatitis and rare liver failure.
+  - **Risks:** Non-live; pain, rare allergy.
+  - **Evidence:** [CDC hepatitis A](https://www.cdc.gov/mmwr/volumes/69/rr/rr6905a1.htm) · [Polish PSO 2027](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48)
 
 - 🥈 **COVID-19** ([Spikevax XFG (2026/2027)](https://www.gdziepolek.pl/wizyty/apteka/296))
   - **Relevance:** Global 🌍
   - **Schedule:**
-    - **I dose:** From 12 years of age, 50mcg; younger children require age-specific schedules [📅](vaccines/PersonalVaccinationHistory.md "2026-12-14 proposed if current seasonal dose is missing and eligible; verify digital record and required interval since last dose")
-    - **Booster:** Each season when recommended for the age/risk group; additional doses only according to the current risk-specific schedule [⏳](vaccines/PersonalVaccinationHistory.md "Autumn 2027 seasonal review; follow then-current eligibility, formulation and interval")
-  - **Protection:** Protection against severe disease wanes more slowly than infection protection
-  - **Benefits:** Reduces hospitalization and death
-  - **Risks:** Non-live; fever, fatigue, rare myocarditis with some products
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Polish 2026/2027 programme](https://www.gov.pl/web/zdrowie/komunikat-nr-39-ministra-zdrowia-w-sprawie-realizacji-szczepien-przeciw-covid-19-w-sezonie-20262027)
+    - **I dose:** From 12 years of age, 50mcg; younger children require age-specific schedules [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2026-12-14 proposed if current seasonal dose is missing and eligible; verify digital record and required interval since last dose")
+    - **Booster:** Each season when recommended for the age/risk group; additional doses only according to the current risk-specific schedule [⏳](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "Autumn 2027 seasonal review; follow then-current eligibility, formulation and interval")
+  - **Protection:** Protection against severe disease wanes more slowly than infection protection.
+  - **Benefits:** Reduces hospitalization and death.
+  - **Risks:** Non-live; fever, fatigue, rare myocarditis with some products.
+  - **Evidence:** [Polish PSO 2027](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [Polish 2026/2027 programme](https://www.gov.pl/web/zdrowie/komunikat-nr-39-ministra-zdrowia-w-sprawie-realizacji-szczepien-przeciw-covid-19-w-sezonie-20262027)
 
 - 🥈 **Varicella** ([Varilrix](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Childhood varicella infection confirmed by owner; natural immunity expected, no vaccine recorded; clinician verification if formal evidence is needed")
   - **Relevance:** Global 🌍
   - **Schedule:**
     - **I dose:** If susceptible (no reliable evidence of childhood infection or vaccination)
-    - **II dose:** ≥4 weeks after I in adults, per product
-  - **Protection:** High protection especially against severe disease
-  - **Benefits:** Prevents pneumonia and encephalitis
-  - **Risks:** Live; avoid pregnancy and severe immunosuppression
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Evidence of immunity](https://www.cdc.gov/chickenpox/hcp/vaccine-considerations/)
+    - **II dose:** ≥4 weeks after I dose in adults, per product
+  - **Protection:** Two doses are about 90% effective against chickenpox and strongly protect against severe disease; immunity after natural infection is usually durable.
+  - **Benefits:** Prevents pneumonia and encephalitis.
+  - **Risks:** Live; avoid pregnancy and severe immunosuppression.
+  - **Evidence:** [Polish PSO 2027](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [CDC varicella](https://www.cdc.gov/chickenpox/vaccines/index.html) · [Evidence of immunity](https://www.cdc.gov/chickenpox/hcp/vaccine-considerations/)
 
 - 🥈 **Herpes zoster** ([Shingrix](https://www.gdziepolek.pl/wizyty/apteka/296))
   - **Relevance:** Global 🌍
   - **Schedule:**
-    - **I dose:** 50 years of age or earlier if risk eligible [📅](vaccines/PersonalVaccinationHistory.md "2041-02-14 age-50 planning milestone; reassess indications earlier if risk changes")
-    - **II dose:** 2–6 months after I [📅](vaccines/PersonalVaccinationHistory.md "2041-04-14 proposed; 2 months after actual I dose; reassess product recommendations")
-  - **Protection:** Over 90% efficacy in pivotal older-adult trials
-  - **Benefits:** Prevents shingles and postherpetic neuralgia
-  - **Risks:** Non-live; frequent transient pain and fatigue
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
+    - **I dose:** 50 years of age, or 18 years with increased risk [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2041-02-14 age-50 planning milestone; reassess indications earlier if risk changes")
+    - **II dose:** 2–6 months after I dose (shorter interval may be indicated in immunocompromised people) [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2041-04-14 proposed; 2 months after actual I dose; reassess product recommendations")
+  - **Protection:** Over 90% efficacy in pivotal older-adult trials.
+  - **Benefits:** Prevents painful rash, chronic nerve pain and sight-threatening complications.
+  - **Risks:** Non-live; frequent transient pain and fatigue.
+  - **Evidence:** [Polish PSO 2027](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [EMA Shingrix](https://www.ema.europa.eu/en/medicines/human/EPAR/shingrix)
 
 - 🥈 **Respiratory syncytial virus (RSV)** ([Abrysvo](https://www.gdziepolek.pl/wizyty/apteka/296))
   - **Relevance:** Global 🌍
   - **Schedule:**
-    - **I dose:** 50 years of age; from 18 with increased risk after assessment; pregnancy: separate gestational schedule [📅](vaccines/PersonalVaccinationHistory.md "Autumn 2041 age-50 planning milestone under current Polish 2027 guidance; reassess then-current recommendations")
-  - **Protection:** Reduces severe lower respiratory disease
-  - **Benefits:** Prevents hospitalization
-  - **Risks:** Non-live; rare neurologic safety signals; maternal timing matters
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Adult RSV eligibility](https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html) · Age-based recommendations differ: US CDC recommends routine vaccination from 75, or 50–74 with increased risk; the earlier target follows Polish PSO 2027, which is prospective.
+    - **I dose:** 50 years of age; from 18 with increased risk after assessment; pregnancy: separate gestational schedule [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "Autumn 2041 age-50 planning milestone under current Polish 2027 guidance; reassess then-current recommendations")
+  - **Protection:** Reduces severe lower respiratory disease.
+  - **Benefits:** Reduces severe lower respiratory tract illness, respiratory failure and hospitalization.
+  - **Risks:** Non-live; rare neurologic safety signals; maternal timing matters.
+  - **Evidence:** [Polish PSO 2027](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [EMA Abrysvo](https://www.ema.europa.eu/en/medicines/human/EPAR/abrysvo) · [Adult RSV eligibility](https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html) · Polish PSO 2027 also recommends vaccination from age 50 and from 18 with increased risk; local eligibility varies. · Age-based recommendations differ: US CDC recommends routine vaccination from 75, or 50–74 with increased risk; the earlier target follows Polish PSO 2027, which is prospective.
 
 - 🥈 **Tick-borne encephalitis** ([FSME-IMMUN](https://www.gdziepolek.pl/wizyty/apteka/296))
-  - **Relevance:** Europe, northern Asia; Estonia 🇪🇪, Latvia 🇱🇻, Lithuania 🇱🇹, Slovenia 🇸🇮, Czechia 🇨🇿, Poland 🇵🇱
+  - **Relevance:** Estonia 🇪🇪, Latvia 🇱🇻, Lithuania 🇱🇹, Czechia 🇨🇿, Slovenia 🇸🇮, Poland 🇵🇱, Austria 🇦🇹, Belarus 🇧🇾, Belgium 🇧🇪, Bosnia and Herzegovina 🇧🇦, Bulgaria 🇧🇬, China 🇨🇳, Croatia 🇭🇷, Denmark 🇩🇰, Finland 🇫🇮, France 🇫🇷, Germany 🇩🇪, Hungary 🇭🇺, Italy 🇮🇹, Japan 🇯🇵, Kazakhstan 🇰🇿, Kyrgyzstan 🇰🇬, Liechtenstein 🇱🇮, Moldova 🇲🇩, Mongolia 🇲🇳, Netherlands 🇳🇱, Norway 🇳🇴, Romania 🇷🇴, Russia 🇷🇺, Serbia 🇷🇸, Slovakia 🇸🇰, Sweden 🇸🇪, Switzerland 🇨🇭, Ukraine 🇺🇦, United Kingdom 🇬🇧
   - **Schedule:**
-    - **I dose:** January–March before the April–November tick season in temperate Europe; earlier if exposure is expected [📅](vaccines/PersonalVaccinationHistory.md "2027-01-25 proposed after travel; confirm prior doses and outdoor exposure")
-    - **II dose:** 1–3 months after I [📅](vaccines/PersonalVaccinationHistory.md "2027-02-25 proposed; 1 month after actual I dose")
-    - **III dose:** 5–12 months after II [📅](vaccines/PersonalVaccinationHistory.md "2027-07-25 proposed; 5 months after actual II dose")
-    - **Booster I:** Once, 3 years after III dose [⏳](vaccines/PersonalVaccinationHistory.md "2030-07-25 projected if III dose administered 2027-07-25 and continued protection indicated")
-    - **Additional Boosters:** Every 5 years below 60; every 3 years from 60 if continuing risk [⏳](vaccines/PersonalVaccinationHistory.md "2035-07-25 projected next review if first booster administered 2030-07-25 and risk continues")
-  - **Protection:** High protection after complete series
-  - **Benefits:** Prevents encephalitis and neurological disability
-  - **Risks:** Non-live; pain, fever, rare allergy
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Seasonality](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/tick-borne-encephalitis.html)
+    - **I dose:** January–March before the April–November tick season in temperate Europe; earlier if exposure is expected [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2027-01-25 proposed after travel; confirm prior doses and outdoor exposure")
+    - **II dose:** 1–3 months after I [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2027-02-25 proposed; 1 month after actual I dose")
+    - **III dose:** 5–12 months after II [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2027-07-25 proposed; 5 months after actual II dose")
+    - **Booster I:** Once, 3 years after III dose [⏳](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2030-07-25 projected if III dose administered 2027-07-25 and continued protection indicated")
+    - **Additional Boosters:** Every 5 years below 60; every 3 years from 60 if continuing risk [⏳](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2035-07-25 projected next review if first booster administered 2030-07-25 and risk continues")
+  - **Protection:** High protection after complete series.
+  - **Benefits:** Prevents encephalitis and neurological disability.
+  - **Risks:** Non-live; pain, fever, rare allergy.
+  - **Evidence:** [CDC country risk](https://www.cdc.gov/tick-borne-encephalitis/data-maps/) · [Polish PSO 2027](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [Seasonality](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/tick-borne-encephalitis.html)
 
 - 🥈 **Japanese encephalitis** ([IXIARO](https://www.gdziepolek.pl/wizyty/apteka/296))
-  - **Relevance:** India 🇮🇳, Bangladesh 🇧🇩, Nepal 🇳🇵, Sri Lanka 🇱🇰, China 🇨🇳, Japan 🇯🇵, South Korea 🇰🇷, Indonesia 🇮🇩, Philippines 🇵🇭, Vietnam 🇻🇳, Thailand 🇹🇭, Cambodia 🇰🇭, Laos 🇱🇦, Myanmar 🇲🇲, Malaysia 🇲🇾
+  - **Relevance:** Australia 🇦🇺, Bangladesh 🇧🇩, Bhutan 🇧🇹, Brunei 🇧🇳, Cambodia 🇰🇭, China 🇨🇳, India 🇮🇳, Indonesia 🇮🇩, Japan 🇯🇵, Laos 🇱🇦, Malaysia 🇲🇾, Myanmar 🇲🇲, Nepal 🇳🇵, North Korea 🇰🇵, Pakistan 🇵🇰, Papua New Guinea 🇵🇬, Philippines 🇵🇭, Russia 🇷🇺, Singapore 🇸🇬, South Korea 🇰🇷, Sri Lanka 🇱🇰, Taiwan 🇹🇼, Thailand 🇹🇭, Timor-Leste 🇹🇱, Vietnam 🇻🇳
   - **Schedule:**
     - **I dose:** ≥35 days before exposure (≥14 days for eligible accelerated course at 18–65 years) [✅](vaccines/PersonalVaccinationHistory.md "2026-12-11 self-reported")
-    - **II dose:** 28 days after I dose (7 days for eligible accelerated course) [📅](vaccines/PersonalVaccinationHistory.md "2026-12-18; confirm product and eligibility")
-    - **Booster I:** Once, 12 months after II dose for continuous exposure risk; otherwise at 12–24 months before re-exposure [⏳](vaccines/PersonalVaccinationHistory.md "2027-12-18 to 2028-12-18 projected if primary series completed 2026-12-18; only if re-exposure expected")
-    - **Booster II:** Once, 10 years after Booster I, before further exposure [⏳](vaccines/PersonalVaccinationHistory.md "2037-12-18 earliest projected if Booster I given 2027-12-18; 10 years after actual booster, only before re-exposure")
-  - **Protection:** High neutralizing antibody response; clinical efficacy inferred
-  - **Benefits:** Prevents fatal encephalitis and disability
-  - **Risks:** Non-live; pain, headache, rare allergy
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [IXIARO product schedule](https://www.medicines.org.uk/emc/product/6534/smpc) · [IXIARO product information](https://www.ema.europa.eu/en/medicines/human/EPAR/ixiaro)
+    - **II dose:** 28 days after I dose (7 days for eligible accelerated course) [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2026-12-18 proposed only for accelerated IXIARO at ages 18–65. Complete both doses ≥7 days before exposure.")
+    - **Booster I:** Once, 12 months after II dose for continuous exposure risk; otherwise at 12–24 months before re-exposure [⏳](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2027-12-18 to 2028-12-18 projected if primary series completed 2026-12-18; only if re-exposure expected")
+    - **Booster II:** Once, 10 years after Booster I, before further exposure [⏳](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2037-12-18 earliest projected if Booster I given 2027-12-18; 10 years after actual booster, only before re-exposure")
+  - **Protection:** About 97% achieved protective antibody titres after a standard adult course; clinical effectiveness is inferred, not directly measured in efficacy trials.
+  - **Benefits:** Prevents fatal encephalitis and disability.
+  - **Risks:** Non-live; pain, headache, rare allergy.
+  - **Evidence:** [EMA IXIARO](https://www.ema.europa.eu/en/medicines/human/EPAR/ixiaro) · [CDC destination table](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/japanese-encephalitis.html) · [IXIARO product schedule](https://www.medicines.org.uk/emc/product/6534/smpc)
 
 - 🥈 **Meningococcal ACWY** ([Nimenrix / MenQuadfi](https://www.gdziepolek.pl/wizyty/apteka/296))
   - **Relevance:** Global 🌍; Niger 🇳🇪, Chad 🇹🇩, Burkina Faso 🇧🇫, Mali 🇲🇱, Nigeria 🇳🇬
   - **Schedule:**
-    - **I dose:** ≥10 days before exposure when indicated [📅](vaccines/PersonalVaccinationHistory.md "2026-12-18 planned")
+    - **I dose:** 65 years of age, or earlier when indicated by risk; ≥10 days before relevant travel [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2026-12-18 proposed only if indicated for this itinerary or medical risk")
     - **(optional) II dose:** 8 weeks after I dose for high-risk groups requiring a two-dose primary series (not routine for other adults)
-    - **Booster:** Every 5 years for adults with continuing elevated risk [⏳](vaccines/PersonalVaccinationHistory.md "2031-12-18 projected review if I dose administered 2026-12-18 and ongoing risk; no automatic booster otherwise")
-  - **Protection:** Serogroup-specific protection wanes
-  - **Benefits:** Prevents sepsis and meningitis
-  - **Risks:** Non-live; pain, fever, rare allergy
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · Age-based recommendations vary by jurisdiction; Polish PSO 2027 is prospective. · [Meningococcal risk-based recommendations](https://www.cdc.gov/vaccines/vpd/mening/hcp/recommendations.html)
+    - **Booster:** Every 5 years for adults with continuing elevated risk [⏳](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2031-12-18 projected review if I dose administered 2026-12-18 and ongoing risk; no automatic booster otherwise")
+  - **Protection:** Serogroup-specific protection wanes.
+  - **Benefits:** Prevents rapidly fatal bloodstream infection, meningitis, limb loss and neurological disability.
+  - **Risks:** Non-live; pain, fever, rare allergy.
+  - **Evidence:** [CDC travel meningococcal guidance](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/meningococcal-disease.html) · [Polish PSO 2027](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [EMA Nimenrix](https://www.ema.europa.eu/en/medicines/human/EPAR/nimenrix) · Age-based recommendations vary by jurisdiction; Polish PSO 2027 is prospective. · [Meningococcal risk-based recommendations](https://www.cdc.gov/vaccines/vpd/mening/hcp/recommendations.html)
 
 - 🥈 **Meningococcal B** ([Bexsero](https://www.gdziepolek.pl/wizyty/apteka/296))
   - **Relevance:** Global 🌍
   - **Schedule:**
-    - **I dose:** 65 years of age, or earlier when indicated by age or medical risk [📅](vaccines/PersonalVaccinationHistory.md "2056-02-14 age-65 planning milestone under Polish 2027 schedule; earlier only if indicated; reassess then-current recommendations")
-    - **II dose:** ≥1 month after I in adults [📅](vaccines/PersonalVaccinationHistory.md "2056-03-14 projected if Bexsero I dose on 2056-02-14; verify then-current product interval")
+    - **I dose:** 65 years of age, or earlier when indicated by age or medical risk [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2056-02-14 age-65 planning milestone under Polish 2027 schedule; earlier only if indicated; reassess then-current recommendations")
+    - **II dose:** ≥1 month after I dose for Bexsero in adults [📅](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2056-03-14 projected if Bexsero I dose on 2056-02-14; verify then-current product interval")
     - **(optional) Booster I:** Once, 1 year after primary series for people with ongoing high risk
     - **(optional) Additional Boosters:** Every 2–3 years if high risk continues
-  - **Protection:** Strain-specific protection wanes
-  - **Benefits:** Prevents invasive MenB disease
-  - **Risks:** Non-live; fever, pain, rare allergy
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · Age-based recommendations vary by jurisdiction; Polish PSO 2027 is prospective. · [Meningococcal risk-based recommendations](https://www.cdc.gov/vaccines/vpd/mening/hcp/recommendations.html)
+  - **Protection:** Strain-specific protection wanes.
+  - **Benefits:** Prevents rapidly progressive sepsis, meningitis, limb loss and death.
+  - **Risks:** Non-live; fever, pain, rare allergy.
+  - **Evidence:** [EMA Bexsero](https://www.ema.europa.eu/en/medicines/human/EPAR/bexsero) · [Polish PSO 2027](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · Age-based recommendations vary by jurisdiction; Polish PSO 2027 is prospective. · [Meningococcal risk-based recommendations](https://www.cdc.gov/vaccines/vpd/mening/hcp/recommendations.html)
 
 - 🥈 **Typhoid** ([Typhim Vi](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "2025-10-22 revaccination; partial protection expected after 2 weeks; risk-based review 2028-10-22")
   - **Relevance:** India 🇮🇳, Pakistan 🇵🇰, Bangladesh 🇧🇩, Nepal 🇳🇵, Sri Lanka 🇱🇰, Afghanistan 🇦🇫, Indonesia 🇮🇩, Philippines 🇵🇭, Cambodia 🇰🇭, Myanmar 🇲🇲, Nigeria 🇳🇬, Kenya 🇰🇪, Uganda 🇺🇬, Tanzania 🇹🇿
   - **Schedule:**
     - **I dose:** ≥2 weeks before exposure [✅](vaccines/PersonalVaccinationHistory.md "2018-07-24")
-    - **Booster:** Every 3 years for continued exposure risk [✅](vaccines/PersonalVaccinationHistory.md "2025-10-22") [⏳](vaccines/PersonalVaccinationHistory.md "2028-10-22 risk-based revaccination review")
-  - **Protection:** Moderate protection; wanes
-  - **Benefits:** Reduces typhoid fever
-  - **Risks:** Non-live; pain, fever, rare allergy
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [WHO typhoid vaccination recommendations](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-32/)
+    - **Booster:** Every 3 years for continued exposure risk [✅](vaccines/PersonalVaccinationHistory.md "2025-10-22") [⏳](vaccines/PersonalVaccinationHistory.md#planned-vaccinations "2028-10-22 risk-based revaccination review")
+  - **Protection:** Injectable Vi vaccine provides partial protection, commonly about 50–80%; does not protect against paratyphoid.
+  - **Benefits:** Reduces severe bloodstream infection, intestinal bleeding or perforation and death.
+  - **Risks:** Non-live; pain, fever, rare allergy.
+  - **Evidence:** [Polish Typhim Vi product information](https://www.sanofi.com/assets/countries/poland/docs/products/szczepionki/TYPHIM-Vi_ChPL_12.2024.pdf) · [CDC typhoid](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/typhoid-and-paratyphoid-fever.html) · [Polish PSO 2027](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [WHO typhoid vaccination recommendations](https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-32/)
 
 - 🥈 **Malaria** (R21/Matrix-M or RTS,S)
   - **Relevance:** Nigeria 🇳🇬, DR Congo 🇨🇩, Mozambique 🇲🇿, Uganda 🇺🇬, Ghana 🇬🇭, Kenya 🇰🇪, Burkina Faso 🇧🇫, Mali 🇲🇱, Niger 🇳🇪, Cameroon 🇨🇲, Sudan 🇸🇩, South Sudan 🇸🇸, Zambia 🇿🇲
@@ -1344,10 +1345,10 @@ Vaccination is one of the most effective preventive health interventions. It red
     - **III dose:** 1 month after II dose
     - **IV dose:** 6–18 months after III dose according to product and programme
     - **(optional) Booster:** Once, 1 year after IV dose in highly seasonal or persistently high-risk settings; programme-specific
-  - **Protection:** Partial protection against clinical and severe malaria
-  - **Benefits:** Reduces childhood morbidity and mortality
-  - **Risks:** Non-live; fever and local reactions
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [WHO malaria vaccine schedule](https://www.who.int/news-room/questions-and-answers/item/q-a-on-rts-s-malaria-vaccine)
+  - **Protection:** Partial protection against clinical and severe malaria.
+  - **Benefits:** Reduces severe childhood malaria, anaemia, cerebral malaria and death; travellers still need mosquito protection and indicated chemoprophylaxis.
+  - **Risks:** Non-live; fever and local reactions.
+  - **Evidence:** [WHO 2026 malaria vaccine guidance](https://www.who.int/news-room/questions-and-answers/item/q-a-on-rts-s-malaria-vaccine) · [WHO malaria vaccines](https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/malaria)
 
 - 🥈 **Cholera** ([Dukoral](https://www.gdziepolek.pl/wizyty/apteka/296))
   - **Relevance:** Nigeria 🇳🇬, DR Congo 🇨🇩, South Sudan 🇸🇸, Sudan 🇸🇩, Yemen 🇾🇪, Afghanistan 🇦🇫, Angola 🇦🇴, Bangladesh 🇧🇩, Cameroon 🇨🇲, Haiti 🇭🇹
@@ -1356,49 +1357,49 @@ Vaccination is one of the most effective preventive health interventions. It red
     - **II dose:** 1–6 weeks after I dose
     - **III dose:** 1–6 weeks after II dose at ages 2–5 (required for this age group); finish primary course ≥1 week before exposure
     - **Booster:** Within 2 years at ≥6 years of age or 6 months at ages 2–5 for continuous protection; repeat primary course after longer lapse
-  - **Protection:** Moderate time-limited protection
-  - **Benefits:** Prevents severe watery diarrhea and dehydration
-  - **Risks:** Non-live oral; gastrointestinal symptoms
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [ECDC outbreak surveillance](https://www.ecdc.europa.eu/en/public-health-events/2006-eip-00031/2026-10-27) · [Dukoral product information](https://www.ema.europa.eu/en/medicines/human/EPAR/dukoral)
+  - **Protection:** Moderate time-limited protection.
+  - **Benefits:** Prevents severe watery diarrhea and dehydration.
+  - **Risks:** Non-live oral; gastrointestinal symptoms.
+  - **Evidence:** [EMA Dukoral](https://www.ema.europa.eu/en/medicines/human/EPAR/dukoral) · [CDC cholera](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/cholera.html) · [ECDC outbreak surveillance](https://www.ecdc.europa.eu/en/public-health-events/2006-eip-00031/2026-10-27)
 
 - 🥈 **Dengue** ([Qdenga](https://drteraz.pl/szczepienia/gdansk/cennik))
-  - **Relevance:** Brazil 🇧🇷, Colombia 🇨🇴, Peru 🇵🇪, Mexico 🇲🇽, Cuba 🇨🇺, India 🇮🇳, Bangladesh 🇧🇩, Sri Lanka 🇱🇰, Thailand 🇹🇭, Vietnam 🇻🇳, Indonesia 🇮🇩, Philippines 🇵🇭, Maldives 🇲🇻, Kenya 🇰🇪
+  - **Relevance:** Afghanistan 🇦🇫, Bangladesh 🇧🇩, Bhutan 🇧🇹, Brunei 🇧🇳, Cambodia 🇰🇭, India 🇮🇳, Indonesia 🇮🇩, Laos 🇱🇦, Malaysia 🇲🇾, Myanmar 🇲🇲, Nepal 🇳🇵, Philippines 🇵🇭, Saudi Arabia 🇸🇦, Singapore 🇸🇬, Sri Lanka 🇱🇰, Taiwan 🇹🇼, Thailand 🇹🇭, Timor-Leste 🇹🇱, Vietnam 🇻🇳, Yemen 🇾🇪, Macau 🇲🇴, Burkina Faso 🇧🇫, Cameroon 🇨🇲, Côte d’Ivoire 🇨🇮, Egypt 🇪🇬, Eritrea 🇪🇷, Ethiopia 🇪🇹, Gabon 🇬🇦, Kenya 🇰🇪, Mauritius 🇲🇺, Mayotte 🇾🇹, Réunion 🇷🇪, Senegal 🇸🇳, Seychelles 🇸🇨, Somalia 🇸🇴, Sudan 🇸🇩, Tanzania 🇹🇿, Anguilla 🇦🇮, Antigua and Barbuda 🇦🇬, Aruba 🇦🇼, Bahamas 🇧🇸, Barbados 🇧🇧, Belize 🇧🇿, Bolivia 🇧🇴, Brazil 🇧🇷, British Virgin Islands 🇻🇬, Cayman Islands 🇰🇾, Chile 🇨🇱, Colombia 🇨🇴, Costa Rica 🇨🇷, Cuba 🇨🇺, Dominica 🇩🇲, Dominican Republic 🇩🇴, French Guiana 🇬🇫, Grenada 🇬🇩, Guadeloupe 🇬🇵, Guatemala 🇬🇹, Guyana 🇬🇾, Haiti 🇭🇹, Honduras 🇭🇳, Jamaica 🇯🇲, Martinique 🇲🇶, Mexico 🇲🇽, Nicaragua 🇳🇮, Panama 🇵🇦, Paraguay 🇵🇾, Peru 🇵🇪, Puerto Rico 🇵🇷, Saint Barthélemy 🇧🇱, Saint Kitts and Nevis 🇰🇳, Saint Lucia 🇱🇨, Saint Martin 🇲🇫, Saint Vincent and the Grenadines 🇻🇨, Sint Maarten 🇸🇽, Suriname 🇸🇷, Trinidad and Tobago 🇹🇹, Turks and Caicos 🇹🇨, US Virgin Islands 🇻🇮, Venezuela 🇻🇪, American Samoa 🇦🇸, Cook Islands 🇨🇰, Fiji 🇫🇯, French Polynesia 🇵🇫, Maldives 🇲🇻, Micronesia 🇫🇲, Nauru 🇳🇷, Palau 🇵🇼, Papua New Guinea 🇵🇬, Samoa 🇼🇸, Solomon Islands 🇸🇧, Tonga 🇹🇴, Tuvalu 🇹🇻, Vanuatu 🇻🇺, Wallis and Futuna 🇼🇫
   - **Schedule:**
-    - **I dose:** When eligible after exposure assessment
-    - **II dose:** 3 months after I
-  - **Protection:** Varies by serotype and prior infection
-  - **Benefits:** Reduces symptomatic dengue and hospitalization
-  - **Risks:** Live; avoid pregnancy and immunosuppression; eligibility essential
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [CDC dengue risk](https://www.cdc.gov/dengue/areas-with-risk/)
+    - **I dose:** From 4 years, only after individual risk assessment; prioritize documented prior dengue and substantial future exposure for travellers
+    - **II dose:** 3 months after I dose
+  - **Protection:** Clinical efficacy varies by prior infection, serotype and time; evidence in dengue-naive travellers is limited.
+  - **Benefits:** Reduces symptomatic dengue and hospitalization.
+  - **Risks:** Live; avoid pregnancy and immunosuppression; eligibility essential.
+  - **Evidence:** [EMA Qdenga](https://www.ema.europa.eu/en/medicines/human/EPAR/qdenga) · [CDC current country risk](https://www.cdc.gov/dengue/areas-with-risk/index.html)
 
-- 🥈 **Mpox / smallpox** (Imvanex)
+- 🥈 **Mpox / smallpox** ([Imvanex / JYNNEOS](https://www.gov.pl/web/wsse-krakow/szczepienie-przeciwko-mpox))
   - **Relevance:** Global 🌍; Central Africa, West Africa, Europe, Americas
   - **Schedule:**
-    - **I dose:** When eligible for defined exposure risk
-    - **II dose:** ≥28 days after I
+    - **I dose:** Polish programme for eligible adults ≥18 years. EU Imvanex authorization starts at age 2. Seek immediate assessment after exposure (ideally vaccinate within 4 days, up to 14 days if asymptomatic).
+    - **II dose:** ≥28 days after I dose for previously unvaccinated recipients
     - **(optional) Booster:** For designated ongoing occupational orthopoxvirus exposure: specialist-defined interval; no routine booster for other recipients
-  - **Protection:** Observational protection against mpox; duration uncertain
-  - **Benefits:** Reduces mpox disease and severe outcomes
-  - **Risks:** Non-replicating live vaccine; local reactions
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [WHO global epidemiology](https://www.who.int/publications/m/item/multi-country-outbreak-of-mpox--external-situation-report--69---14-september-2026) · [Mpox vaccination considerations](https://www.cdc.gov/monkeypox/hcp/vaccine-considerations/)
+  - **Protection:** Observational protection against mpox; duration uncertain.
+  - **Benefits:** Reduces painful lesions, severe complications and hospitalization; smallpox vaccination is restricted to special preparedness or laboratory risks.
+  - **Risks:** Non-replicating live vaccine; local reactions.
+  - **Evidence:** [EMA Imvanex](https://www.ema.europa.eu/en/medicines/human/EPAR/imvanex) · [Polish mpox pathway](https://www.gov.pl/web/wsse-krakow/szczepienie-przeciwko-mpox) · [WHO global epidemiology](https://www.who.int/publications/m/item/multi-country-outbreak-of-mpox--external-situation-report--69---14-september-2026) · [Mpox vaccination considerations](https://www.cdc.gov/monkeypox/hcp/vaccine-considerations/)
 
 - 🥈 **Ebola (Zaire ebolavirus)** (Ervebo)
   - **Relevance:** DR Congo 🇨🇩, Uganda 🇺🇬, Guinea 🇬🇳, Liberia 🇱🇷, Sierra Leone 🇸🇱
   - **Schedule:**
-    - **I dose:** When eligible under outbreak or occupational programme
-  - **Protection:** Strong outbreak trial protection against Zaire ebolavirus
-  - **Benefits:** Prevents frequently fatal Ebola disease
-  - **Risks:** Live vector; fever, joint pain
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
+    - **I dose:** From 1 year of age when designated outbreak or occupational risk warrants vaccination
+  - **Protection:** Strong outbreak trial protection against Zaire ebolavirus.
+  - **Benefits:** Prevents severe hemorrhagic illness, shock, organ failure and death from Zaire ebolavirus; does not establish protection against other Ebola species.
+  - **Risks:** Live vector; fever, joint pain.
+  - **Evidence:** [EMA Ervebo](https://www.ema.europa.eu/en/medicines/human/EPAR/ervebo)
 
 - 🥉 **Chikungunya** ([Vimkunya](https://tropicalmed.pl/dostepnosc-szczepionek))
   - **Relevance:** Brazil 🇧🇷, Colombia 🇨🇴, India 🇮🇳, Indonesia 🇮🇩, Mexico 🇲🇽, Nigeria 🇳🇬, Pakistan 🇵🇰, Peru 🇵🇪, Philippines 🇵🇭, Thailand 🇹🇭
   - **Schedule:**
-    - **I dose:** When eligible for meaningful exposure
-  - **Protection:** Authorization based on immune response; clinical effectiveness uncertain
-  - **Benefits:** Intended to prevent acute disease and chronic joint pain
-  - **Risks:** Non-live VLP; local pain and fatigue
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [EMA Vimkunya](https://www.ema.europa.eu/en/medicines/human/EPAR/vimkunya)
+    - **I dose:** From 12 years of age when meaningful exposure warrants vaccination
+  - **Protection:** About 98% of recipients aged 12–64 met the target antibody response at day 22; this is not 98% clinical effectiveness. Duration and clinical effectiveness remain under study.
+  - **Benefits:** Intended to prevent severe acute fever and disabling chronic joint pain.
+  - **Risks:** Non-live VLP; local pain and fatigue.
+  - **Evidence:** [CDC current risk](https://www.cdc.gov/chikungunya/data-maps/index.html) · [EMA Vimkunya](https://www.ema.europa.eu/en/medicines/human/EPAR/vimkunya)
 
 - 🥉 **Anthrax** (BioThrax)
   - **Relevance:** Central and South America, sub-Saharan Africa, Central and Southwest Asia, Southern and Eastern Europe, Caribbean
@@ -1409,30 +1410,30 @@ Vaccination is one of the most effective preventive health interventions. It red
     - **Booster I:** Once, 6 months after III dose
     - **Booster II:** Once, 12 months after III dose
     - **(optional) Additional Boosters:** Every year if continuing high risk; post-exposure schedule differs
-  - **Protection:** Human effectiveness estimates limited
-  - **Benefits:** Prevents potentially fatal anthrax
-  - **Risks:** Non-live; local reactions
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Geographic distribution](https://www.cdc.gov/anthrax/prevention/occupational-exposure.html)
+  - **Protection:** Human effectiveness estimates limited.
+  - **Benefits:** Prevents potentially fatal systemic infection, respiratory failure and shock.
+  - **Risks:** Non-live; local reactions.
+  - **Evidence:** [FDA BioThrax](https://www.fda.gov/vaccines-blood-biologics/vaccines/biothrax) · [Geographic distribution](https://www.cdc.gov/anthrax/prevention/occupational-exposure.html)
 
 - 🥉 **Adenovirus types 4 and 7** (Adenovirus Type 4 and Type 7 Vaccine, Live, Oral)
   - **Relevance:** United States 🇺🇸
   - **Schedule:**
-    - **I dose:** At entry to eligible military programme (both oral tablets)
-  - **Protection:** High protection in military recruits
-  - **Benefits:** Prevents febrile respiratory illness
-  - **Risks:** Live; shedding precautions
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
+    - **I dose:** 17–50 years of age at entry to the eligible US military programme (both oral tablets)
+  - **Protection:** High protection in military recruits.
+  - **Benefits:** Prevents febrile respiratory illness.
+  - **Risks:** Live; shedding precautions.
+  - **Evidence:** [FDA adenovirus vaccine](https://www.fda.gov/vaccines-blood-biologics/vaccines/adenovirus-type-4-and-type-7-vaccine-live-oral)
 
 - 🥉 **Hepatitis E** (Hecolin)
   - **Relevance:** China 🇨🇳, Pakistan 🇵🇰, India 🇮🇳, South Asia, sub-Saharan Africa
   - **Schedule:**
-    - **I dose:** When eligible under local authorization
-    - **II dose:** 1 month after I
-    - **III dose:** 6 months after I
-  - **Protection:** High efficacy in pivotal trial
-  - **Benefits:** Prevents hepatitis E
-  - **Risks:** Non-live; local reactions
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
+    - **I dose:** From 16 years of age where authorized and after individual risk assessment
+    - **II dose:** 1 month after I dose
+    - **III dose:** 6 months after I dose
+  - **Protection:** Clinical trial efficacy remained high during a 10-year follow-up in healthy Chinese adults; effectiveness in pregnancy and special populations is less established.
+  - **Benefits:** Prevents acute hepatitis and potentially fatal liver failure; infection during pregnancy can be particularly severe.
+  - **Risks:** Non-live; local reactions.
+  - **Evidence:** [WHO safety review](https://www.who.int/groups/global-advisory-committee-on-vaccine-safety/topics/hepatitis-e-vaccines) · [10-year randomized trial follow-up](https://www.sciencedirect.com/science/article/pii/S0140673623022341) · [2026 India consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC13516169/) — Regional licensing and product-label eligibility still require regulatory verification.
 
 - 🥉 **Enterovirus 71** (EnVAX-A71)
   - **Relevance:** China 🇨🇳, Taiwan 🇹🇼, East and Southeast Asia
@@ -1440,38 +1441,38 @@ Vaccination is one of the most effective preventive health interventions. It red
     - **I dose:** 2 months to under 6 years of age (product-specific eligibility)
     - **II dose:** Product-specific interval; 28 days for some products, not a universal schedule
     - **(optional) Booster:** If required by the selected product and age-specific schedule; consult approved local label
-  - **Protection:** High efficacy against EV71, not all hand-foot-mouth viruses
-  - **Benefits:** Prevents severe neurological complications
-  - **Risks:** Non-live; fever and local reactions
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
+  - **Protection:** High efficacy in trials of some EV71 vaccines; antibody response is not proof of efficacy for every product. Does not cover all causes of hand-foot-mouth disease.
+  - **Benefits:** Prevents EV71-associated brainstem encephalitis, paralysis and cardiopulmonary failure.
+  - **Risks:** Non-live; fever and local reactions.
+  - **Evidence:** [Taiwan CDC](https://www.cdc.gov.tw/Category/Page/u87VWWvbc8dH6BcgAguctw) · [2026 systematic review](https://www.mdpi.com/2076-393x/14/3/235) — Do not extrapolate an individual product's age limits or effectiveness to other EV71 vaccines.
 
 - 🥉 **Q fever** (Q-Vax)
   - **Relevance:** Australia 🇦🇺
   - **Schedule:**
-    - **I dose:** After required negative skin and serology screening
-  - **Protection:** High protection in occupational studies
-  - **Benefits:** Prevents acute Q fever
-  - **Risks:** Non-live; severe local reactions in sensitized people
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
+    - **I dose:** From 15 years of age after negative serology and skin test and review of prior vaccination/infection history
+  - **Protection:** High protection in occupational studies.
+  - **Benefits:** Prevents acute febrile illness, pneumonia and hepatitis; chronic infection can cause endocarditis.
+  - **Risks:** Non-live; severe local reactions in sensitized people.
+  - **Evidence:** [Australian Immunisation Handbook](https://immunisationhandbook.health.gov.au/contents/vaccine-preventable-diseases/q-fever)
 
 - 🥉 **Plague** (EV live plague vaccine)
   - **Relevance:** Madagascar 🇲🇬, DR Congo 🇨🇩, Peru 🇵🇪
   - **Schedule:**
-    - **I dose:** Specialist assessment; schedule not established
-  - **Protection:** Limited modern comparative evidence
-  - **Benefits:** Intended to prevent plague
-  - **Risks:** Product-dependent; specialist assessment
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Published registration instructions](https://vakcina.ru/files/tmpfiles/pdf-instrukcii/2021-09-21-vac/chumnaya/instruc.pdf)
+    - **I dose:** Not established without an independently verified current product label
+  - **Protection:** Limited modern comparative evidence.
+  - **Benefits:** Potential prevention of fatal septicemic or pneumonic infection; modern product-specific effectiveness uncertain.
+  - **Risks:** Product-dependent; specialist assessment.
+  - **Evidence:** [Published Russian Ministry of Health product instructions, registration LSR-005759/08](https://vakcina.ru/files/tmpfiles/pdf-instrukcii/2021-09-21-vac/chumnaya/instruc.pdf); current registry, product schedule and access remain to be verified.
 
 - 🥉 **Tularemia** (Microgen live tularemia vaccine)
   - **Relevance:** Northern Hemisphere, Russia 🇷🇺, Europe, North America
   - **Schedule:**
     - **I dose:** From 7 years of age (14 in specified foci) for eligible risk groups; prior-infection screening required
     - **Booster:** Every 5 years after I dose if continuing eligible risk
-  - **Protection:** Limited modern clinical evidence
-  - **Benefits:** Intended to prevent tularemia
-  - **Risks:** Live; immune-status assessment
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Published product monograph](https://www.lsgeotar.ru/drugs/live-tularemia-vaccine-AEBz)
+  - **Protection:** Russian product instructions describe immunity developing within 20–30 days and lasting up to 5 years; contemporary clinical effectiveness not independently established.
+  - **Benefits:** Potential prevention of severe pneumonia and systemic infection; modern product-specific effectiveness uncertain.
+  - **Risks:** Live; immune-status assessment.
+  - **Evidence:** [Russian product monograph R N002348/01](https://www.lsgeotar.ru/drugs/live-tularemia-vaccine-AEBz); current registry and supply need confirmation.
 
 - 🥉 **Hantavirus hemorrhagic fever** (Hantavax)
   - **Relevance:** China 🇨🇳, South Korea 🇰🇷
@@ -1480,10 +1481,10 @@ Vaccination is one of the most effective preventive health interventions. It red
     - **II dose:** 1 month after I dose
     - **III dose:** 1 month after II dose under the current product monograph
     - **Booster:** 11 months after III dose under the product monograph; national guidance also describes a 0, 1, 13-month regimen, so confirm locally
-  - **Protection:** Evidence varies by product
-  - **Benefits:** Intended to reduce HFRS risk
-  - **Risks:** Non-live; local reactions
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Product monograph](https://www.health.kr/drug/A11AKP08G3541)
+  - **Protection:** Product monograph reports about 81% neutralizing-antibody seroconversion after three primary doses; clinical effectiveness and protection against other hantaviruses are uncertain.
+  - **Benefits:** Potentially reduces hemorrhagic fever with renal failure; protection against other hantavirus syndromes is not established.
+  - **Risks:** Non-live; local reactions.
+  - **Evidence:** [South Korean Hantavax monograph](https://www.health.kr/drug/A11AKP08G3541) · [KDCA guidance](https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5279)
 
 - 🥉 **Leptospirosis** ([Spirolept](https://www.pasteur.fr/fr/votre-sante/un-centre-medical-votre-service/vaccins-disponibles-au-centre-medical))
   - **Relevance:** France 🇫🇷, Cuba 🇨🇺, China 🇨🇳, tropical and subtropical regions
@@ -1492,16 +1493,20 @@ Vaccination is one of the most effective preventive health interventions. It red
     - **II dose:** 15 days after I dose
     - **Booster I:** Once, 4–6 months after II dose
     - **Additional Boosters:** Every 2 years if exposure persists
-  - **Protection:** Serovar-specific protection
-  - **Benefits:** Intended to reduce leptospirosis
-  - **Risks:** Product-dependent; specialist assessment
-  - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [French product information](https://base-donnees-publique.medicaments.gouv.fr/medicament/64175998/extrait)
+  - **Protection:** Protection is serogroup-specific (Icterohaemorrhagiae); French public guidance estimates protection for about 2 years after first booster.
+  - **Benefits:** Potentially prevents severe kidney or liver failure, pulmonary hemorrhage and death; only covered serovars.
+  - **Risks:** Product-dependent; specialist assessment.
+  - **Evidence:** [French authorized product information](https://base-donnees-publique.medicaments.gouv.fr/medicament/64175998/extrait) · [French public-health guidance](https://www.vaccination-info-service.fr/Les-maladies-et-leurs-vaccins/Leptospirose)
 
 ### Vaccination providers
 
-Prefer [Dr.Max Podwale Grodzkie 1](https://www.gdziepolek.pl/wizyty/apteka/296) when exact product and administration are confirmed. Alternatives: [Cosmedica](https://www.gdziepolek.pl/wizyty/apteka/6694), [Dr Teraz](https://drteraz.pl/szczepienia/gdansk/cennik), [UCMMiT](https://ucmmit.gdynia.pl/dla-pacjentow/cennik-uslug-medycznych/cennik-szczepien). Country lists indicate risk, not automatic vaccination or entry requirements; risk varies by itinerary and date. Verify exact product, eligibility and stock. Regional products require specialist access and authorization review.
+- **Gdańsk & Gdynia** · Try [Dr.Max Podwale Grodzkie 1](https://www.gdziepolek.pl/wizyty/apteka/296) first, then [Cosmedica](https://www.gdziepolek.pl/wizyty/apteka/6694), [Dr Teraz](https://drteraz.pl/szczepienia/gdansk/cennik) or [UCMMiT](https://ucmmit.gdynia.pl/dla-pacjentow/cennik-uslug-medycznych/cennik-szczepien). Confirm the product, stock and on-site vaccination before booking. Dr.Max calendar checked 2026-12-12.
+- **Special orders** · [TropicalMed](https://tropicalmed.pl/dostepnosc-szczepionek) lists Vimkunya. Check Spirolept with Institut Pasteur.
+- **Children** · [BaltiMed](https://baltimed.pl/opieka-podstawowa/szczepienia-ochronne/) and [Gdańskie Centrum Zdrowia](https://gcz.com.pl/cennik/) list paediatric products. Ask neonatal or primary care services about BCG. Malaria vaccines are for childhood programmes in endemic areas.
+- **Restricted access** · BioThrax and oral adenovirus vaccines have occupational or military restrictions. Ervebo and Imvanex depend on exposure risk.
+- **No Polish provider confirmed** · Hecolin, EnVAX-A71, Q-Vax, EV plague vaccine, Microgen tularemia vaccine and Hantavax. Plague schedule unverified.
 
-Availability: routine providers are booking leads, not verified stock. BCG uses neonatal/primary care services; malaria vaccines are childhood endemic-country programmes, not routine adult travel vaccines. BioThrax and the live oral adenovirus vaccine are restricted occupational/military products. Ervebo and Imvanex are risk-based. No ordinary Polish provider confirmed for Hecolin, EnVAX-A71, Q-Vax, EV plague vaccine, Microgen tularemia vaccine or Hantavax; plague schedule remains unverified. Confirm Spirolept eligibility and supply with Institut Pasteur; Vimkunya is listed for advance order.
+Flags show disease risk. Check entry rules and eligibility for the actual itinerary. PSO 2027 applies from 2027. The [WHO 2026 full vaccine product list](https://www.who.int/publications/m/item/full-vaccine-product-list) covers procurement. Check local authorisation separately.
 
 ## 10. Peptides
 - 🥉 [BPC-157 10mg](https://pro-body.com/pl/produkt/bpc-157-10mg/) (250mcg daily) 🦴 🫀  
