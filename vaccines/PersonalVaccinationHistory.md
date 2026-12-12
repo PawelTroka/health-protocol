@@ -21,6 +21,8 @@ Scans reviewed 2026-12-09 · `BRN3C2AF432B09F_000978.pdf` and `BRN3C2AF432B09F_0
 - **Hepatitis B** · [2026-07-07 lab report, p3](../results/GDYNPOW-SL-00054812-20260707230614-5.pdf) shows Anti-HBs 181IU/l (positive ≥10IU/l), supporting a vaccine response. No routine [repeat titre](https://szczepienia.pzh.gov.pl/faq/czy-po-szczepieniu-przeciw-wzw-b-nalezy-rutynowo-oceniac-stezenie-przeciwcial-anty-hbs-we-krwi/) or [booster](https://szczepienia.pzh.gov.pl/szczepionki/wzw-b/?strona=9) while immunocompetent. Anti-HBs alone cannot screen for infection.
 - **2026-12-11** · Self-reported JZM dose 1, pre-exposure Rabies dose 1 and seasonal Influenza. Verify products and routes with the clinic.
 
+- **Measles / MMR** · Owner suspects the childhood records represent combined MMR; the written records identify measles. Poland introduced routine combined MMR in 2003 ([ECDC historical schedule](https://vaccine-schedule.ecdc.europa.eu/Scheduler/ByCountry?IncludeAdultAgeGroup=true&IncludeChildAgeGroup=true&SelectedCountryId=166&SelectedVersionId=45)). Mumps and rubella vaccine components remain unverified; do not infer administration from the suspicion alone.
+
 </details>
 
-Varicella: childhood infection reported by the protocol owner; clinician verification if required. Original scans: [PersonalVaccinationEvidence.pdf](PersonalVaccinationEvidence.pdf) (pages 1–8: historical records; page 9: 2025 records).
+Varicella: childhood infection confirmed by the protocol owner; natural immunity expected. Clinician verification if formal evidence of immunity is required. Original scans: [PersonalVaccinationEvidence.pdf](PersonalVaccinationEvidence.pdf) (pages 1–8: historical records; page 9: 2025 records).
