@@ -76,6 +76,7 @@ TIER_BY_CODE = {
     "L.5": "🥈",
     "L.6": "🥇",
     "L.7": "🥇",
+    "L.8": "🥈",
     "L.9": "🥉",
     "L.10": "🥈",
     "L.11": "🥈",
@@ -259,7 +260,7 @@ PAGES = [
             item("L.5", "Sodium Butyrate", "500 mg", icons="🚽 🦠 🔥 🛡️ 🧠 ⏰", note="Butyric acid 400 mg"),
             item("L.6", "Cocoa Flavanols", "250 mg", icons="🫀 ❤️ 🧠"),
             item("L.7", "Cocoa Flavanols", "250 mg", icons="🫀 ❤️ 🧠"),
-            empty("L.8"),
+            item("L.8", "Lactase (Intoleran)", "10,000FCC", icons="🚽", note="ONLY WITH LACTOSE • First bite of the meal", kind="warning"),
             item("L.9", "Lycopene", "20 mg", icons="👨‍🦳 🍅 ❤️"),
         ],
     },
@@ -689,7 +690,7 @@ def build_document():
     p = header.paragraphs[0]
     p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
     compact_paragraph(p)
-    run = p.add_run("HEALTH PROTOCOL • PHYSICAL SLOT MAP • 24 NOV 2026")
+    run = p.add_run("HEALTH PROTOCOL • PHYSICAL SLOT MAP • 12 DEC 2026")
     set_repeatable_font(run, 6.5, bold=True, color=COLORS["muted"])
 
     footer = section.footer
