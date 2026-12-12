@@ -82,6 +82,7 @@
   - [Totals](#totals)
   - [Food & calculation notes](#food--calculation-notes)
   - [Timing & training](#timing--training)
+  - [Sleep & bedroom targets](#sleep--bedroom-targets)
   - [Supplement details](#supplement-details)
   - [Skin & teeth](#skin--teeth)
   - [Shopping](#shopping)
@@ -129,24 +130,35 @@
 - 🥉 Natural materials in [bedding](#bedding-and-textiles) and [clothing](#natural-wardrobe)
 
 ## 1. Sleep
-Sleep is your number 1 priority. It is more important than diet, more important than exercise, more important than anything else; your whole life should be optimized around sleep. If I were to chose skipping breakfast but getting 1 hour of additional sleep I would gladly do it, same with exercise.
-- **Duration & consistency:** Allow ~9h in bed for ~8h of actual sleep (adjust to daytime alertness); keep bed/wake times within ~30–60min, including weekends. 😴 ⏰
-- **Bedroom:**
-  - **Temperature / humidity:** 17–19°C (preferred: 18°C); 40–50% relative humidity, without condensation or mold. 🌡️ 💧
-  - **Light / noise:** Near-total darkness (blackout blinds, cover LEDs) and quiet (ideally <30 dBA); use quiet AC or low-volume steady noise only if helpful. 🌑 🔇
-  - **Bed:** Reserve for sleep and intimacy. 🛏️
-- **Air quality** (see [Clean air](#clean-air)):
-  - **PM2.5:** Aim for <10 µg/m³ overnight (lower is better); use a HEPA purifier sized for ~4–5 equivalent air changes/hour at its **actual nighttime fan speed**. 🫁 ❤️
-  - **CO₂:** Prefer <800 ppm, or <1,000 ppm where practical, using fresh-air ventilation (filtered when outdoor air is polluted); a purifier or ordinary split AC does not remove CO₂. 😴
-  - **Sources / upkeep:** Avoid smoke, scented candles, fragrances and ozone generators; maintain filters and clean humidifiers regularly. 🫁
-- **Daylight & wind-down:** Get 20–30min outdoors soon after waking plus daylight during the day (with UV protection); dim lights 1–2h before bed and spend the final 30–60min relaxing without stimulating work or bright screens. Dim warm/red lights are fine. 😴 😌
-- **Devices:** Turned off or "Do Not Disturb" **00:00–10:14**. 😴
-- **Stimulants:** Stop any caffeine or other stimulants ≥8–10h before bed (earlier after high doses or if sensitive); check Matcha and the daily HSN EvoBomb 2.0 200mg Caffeine dose against bedtime. 😴
-- **Meals & alcohol:** Finish large meals ≥2–3h before sleep (a light snack is fine); avoid alcohol, especially in the evening. 😴
-- **Exercise:** Train regularly; move intense evening sessions earlier if they disrupt sleep. 💪
-- **Sleep problems:** Avoid extended frustrated wakefulness in bed; if you truly cannot fall asleep read a book or even go back to work; seek assessment for persistent insomnia, loud snoring, gasping or unexplained daytime sleepiness. 😴
-- **Sex & Sauna:*** Could make it easier to fall asleep if used strategically. Use Sauna 1-3h before sleep to relax, use good sex 0-1h before sleep to make it easier to fall asleep. 😴 😌
-- **Review:** Use [Sleep Tracking](#daily-tracking) and daytime functioning over 2–4-week trends; distinguish time in bed from sleep, and don't chase wearable sleep-stage estimates. 😴
+
+**~9h in bed for ~8h asleep.** Keep bed and wake times within 30–60min, including weekends. 😴 ⏰
+
+| When | Routine |
+|---|---|
+| On waking | **20–30min outdoors**. Daytime light with [UV protection](#skincare). 😴 |
+| ≥8h before bed | Stop caffeine. Prefer ≥10h for EvoBomb. Count [Matcha and HSN EvoBomb 2.0 (200mg)](#timing--training). 😴 |
+| **3h before bed** | Use **dim red lights**. Dim screens. [≤10lx melanopic EDI at the eye](#sleep--bedroom-targets). 😴 |
+| 2–3h before bed | Finish large meals. Light snack if needed. Avoid alcohol. 😴 |
+| Final 30–60min | Read or relax. Put away work and bright screens. 😴 😌 |
+| **00:00–10:14** | Devices off or **Do Not Disturb**. Extend through sleep. 😴 |
+
+| Bedroom | Personal target |
+|---|---|
+| 🌡️ Temperature | **18°C**. Adjust [bedding](#bedding-and-textiles) for comfort. |
+| 💧 Humidity | Aim for **50% RH** at most. Lower if condensation appears. |
+| 🌑 Light | Blackout blinds, LEDs covered, lights off. |
+| 🔇 [Noise](https://www.who.int/europe/news-room/fact-sheets/item/noise) | **<30dBA** overnight average at the bed. Minimise abrupt peaks. |
+| CO₂ | **<800ppm**. Increase fresh air for repeated **≥1,000ppm**. 😴 |
+| PM2.5 | **<10µg/m³ overnight mean**. Run HEPA all night. 🫁 ❤️ |
+| [Filtration](#sleep--bedroom-targets) | **~5 room volumes/h** at overnight fan speed. |
+
+- (optional) Finish Sauna 1–3h before bed. Intimacy in the final hour if relaxing. 😌
+- Move intense evening [training](#3-exercise) earlier if sleep worsens. 💪
+- Review [Oura duration and awakenings](#daily-tracking) over **2–4 weeks**. Adjust time in bed by daytime alertness. Stage estimates are approximate. 😴
+- Reserve bed for sleep and intimacy. If wide awake or frustrated, read elsewhere in dim light. Return when sleepy. 😴
+- Seek assessment for persistent insomnia, [breathing pauses, loud snoring, gasping or unexplained daytime sleepiness](https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms). [CBT-I](https://www.nhlbi.nih.gov/health/insomnia/treatment) is first-line for chronic insomnia. 😴
+
+[Setup & evidence](#sleep--bedroom-targets) · [Evening supplements](#evening)
 
 ## 2. Testing
 
@@ -1946,6 +1958,15 @@ Tags apply to the written portion/preparation, not a certified product. **Unmark
 
 - **Package record:** FIT&more Bez limitu at 151zł/month. This is the original price; current price and active status need checking in the [account](https://medicoversport.pl/pakiety/login).
 - **Entry:** use the [Medicover Sport app or SMS](https://medicoversport.pl/jak-korzystac-z-pakietu). Club coverage, visit intervals, repeat entries and any surcharges depend on the package; check its current rules in the app or via the [package-status instructions](https://medicoversport.pl/pytania-i-odpowiedzi). At Sport Life, register the QR entry at reception no earlier than 15min before training.
+
+### Sleep & bedroom targets
+
+- **Caffeine** · Move earlier if sleep suffers. The [timing trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC11985402/) tested 100mg and 400mg. The 10h cutoff for 200mg is a personal choice.
+- **[Melanopic equivalent daylight illuminance (EDI)](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001571)** · **≥250lx** by day, **≤1lx** asleep. Include screens. Measure at eye level in the direction of view with a spectral meter. Ordinary lux readings alone are insufficient.
+- **[Monitors](#clean-air)** · Log CO₂ (NDIR), PM2.5, temperature and RH overnight. [Place at head height](https://www.hse.gov.uk/ventilation/using-co2-monitors.htm), >50cm from faces and away from doors, windows and vents. Calibrate per manual.
+- **Air** · CO₂ indicates [ventilation](https://www.ashrae.org/file%20library/about/position%20documents/pd-on-indoor-carbon-dioxide-english.pdf). The ppm targets are personal ventilation settings. [WHO PM2.5 guidelines](https://www.who.int/teams/environment-climate-change-and-health/air-quality-and-health/health-impacts/types-of-pollutants) use 5µg/m³ annually and 15µg/m³ over 24h.
+- **[HEPA sizing](https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home)** · 20m² × 2.7m = 54m³ → CADR ≈270m³/h at overnight speed. HEPA and ordinary split AC cannot remove CO₂. Use filtered fresh air during outdoor pollution.
+- **Upkeep** · Avoid smoke, incense, scented candles and ozone generators. [Empty, dry and refill humidifiers daily](https://www.epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers). Follow cleaning and filter schedules. Fix dampness or mould. 🫁
 
 ### Supplement details
 
