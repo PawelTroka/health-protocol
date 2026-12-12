@@ -1423,6 +1423,8 @@ Each row changes only the named choice from the default day. Tempeh and Egg days
 
 Food adds unquantified Creatine, Taurine and other compounds. The Lycopene and Matcha figures use generic food estimates. [Matcha analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC10665233/) [Tomato composition](https://fdc.nal.usda.gov/food-details/170457/nutrients)
 
+#### Vitamins and minerals
+
 | Nutrient | Quantified daily intake | Sources / remaining uncertainty |
 | --- | --- | --- |
 | Vitamin D3 | 3,000IU | M.0.3 MicroVitamin+ 1,000IU + B.8-9 CaAKG 2,000IU |
