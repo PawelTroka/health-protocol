@@ -1550,7 +1550,6 @@ Current supplies from [medeocare](https://allegro.pl/uzytkownik/medeocare); 100p
 | **The Good** | Relatively good habits, good diet and exercise, good blood markers and cardiovascular health, amazing lipids, good overall health including psychological health |
 | **The Bad** | IBS-U symptoms present (but very well managed with the current supplement stack and diet); lactose intolerance; androgenetic alopecia; diastasis recti after hernia repair. [Known conditions](#known) · [Watchlist](#watchlist) · [Resolved history](#resolved) · [Surgeries](#surgeries). |
 | **Areas to improve** | Sleep still not optimal, flexibility/mobility training missing, not enough walking, HIIT training not executed consistently, zero power/dynamic training, poor social connections |
-| **Surgery history & plans** | [Six completed operations](#completed-surgeries) · [Genioplasty assessment](#surgery-genioplasty) · [Other options](#planned-and-considered-surgery) |
 | **Routine** | [Protein-sparing Mediterranean diet](#4-diet) · [Five weekday lifts, cardio and weekend activities](#3-exercise) · [~8h sleep](#1-sleep) · [Full stack](#5-supplements-and-drugs) |
 | **Medicines** | [Lunch](#lunch) · Ezetimibe 10mg and Tadalafil 5mg daily. [Evening](#evening) · Oral Minoxidil 5mg daily, Dutasteride 0.5mg every other day and Isotretinoin 10mg weekly. |
 | **Injections** | Tirzepatide 1.5mg weekly; BPC-157 250mcg daily; TB-500 2mg weekly; CJC-1295 with DAC 0.5–1mg weekly. [Peptide schedules and alternatives](#10-peptides). |
@@ -1589,10 +1588,10 @@ Current supplies from [medeocare](https://allegro.pl/uzytkownik/medeocare); 100p
 
 | Condition | History |
 | --- | --- |
-| ✅ **Nasal septal deviation** | Surgically treated; August 2026 CT showed patent nasal passages with slight residual left-convex deviation. [CT](results.md#2026-08-14--facial-skeleton-ct) · [Surgery](#surgeries). |
-| ✅ **Epigastric hernia** | Childhood hernia repaired; no hernia on May 2026 ultrasound. Maternal grandfather had an abdominal hernia. [Surgery](#surgeries) · [Family history](#family-history). |
-| ✅ **Palatal lesion** | Successfully excised. [Surgery](#surgeries). |
-| ✅ **Right thigh lipoma** | Removed. [Surgery](#surgeries). |
+| ✅ **Nasal septal deviation** | Surgically treated; August 2026 CT showed patent nasal passages with slight residual deviation. [Surgery & CT follow-up](#completed-surgeries). |
+| ✅ **Epigastric hernia** | Childhood hernia repaired; no hernia on May 2026 ultrasound. Maternal grandfather had an abdominal hernia. [Surgery](#completed-surgeries) · [Family history](#family-history). |
+| ✅ **Palatal lesion** | Successfully excised. [Surgery](#completed-surgeries). |
+| ✅ **Right thigh lipoma** | Removed. [Surgery](#completed-surgeries). |
 | ✅ **Right shoulder / scapula** | [Pain with heavy lifts](#3-exercise) and an old injury below the right shoulder blade resolved while using BPC-157, TB-500 and Tirzepatide. The injured muscle and treatment effect remain uncertain. |
 | ✅ **Right metatarsal injury** | Past injury, resolved. [Training history](#3-exercise). |
 
@@ -1638,8 +1637,6 @@ From family reports and [MyHeritage family tree](https://www.myheritage.pl/famil
 
 [Completed surgeries](#completed-surgeries) · [Planned & considered surgery](#planned-and-considered-surgery)
 
-Nonsurgical care · [Face](#face) · [Eyes](#eyes) · [Hair](#hair) · [ABS](#abs)
-
 #### Completed surgeries
 
 | Date | Operation | Details & follow-up |
@@ -1649,15 +1646,15 @@ Nonsurgical care · [Face](#face) · [Eyes](#eyes) · [Hair](#hair) · [ABS](#ab
 | 10 November 2025 | **FUE + DHI hairline and beard transplant** | [EsteWorld](https://www.esteworld.com.tr/en), Istanbul · Mild IV sedation and local Lidocaine. 4,500 grafts to lower the hairline and fill beard gaps. |
 | 12 December 2025 | **Palatal lesion excision** | [Markiewicz Clinic](https://markiewiczclinic.com), Gdańsk · [Aleksandra Karkowska](https://www.znanylekarz.pl/aleksandra-karkowska-plichta/stomatolog/gdansk) · Local anesthesia. Removed the lesion above the upper incisors seen on [dental CBCT, 27 October 2025](results/DentalCBCT-2025-10-27/DentalCBCT-2025-10-27.zip). |
 | 13 January 2026 | **Epigastric hernia repair (hernia linea alba)** | [Garden Clinic Hospital](https://gardenclinic.pl/pl/garden-clinic-hospital), Gdańsk · [Dr. Andrzej Lehmann](https://drlehmann.pl) · Deep IV sedation. Repaired the childhood 8×8mm defect without mesh. [Pre-op ultrasound, 4 December 2025](results/AbdominalWallUltrasound-2025-12-04/Report.pdf). [19 May 2026 ultrasound](results/AbdominalWallUltrasound-2026-05-19/Report.pdf) showed no hernia or fluid collection. Linea alba up to ~4cm. Progress core work cautiously. [Compare reports](results.md#2025-12-04--abdominal-and-abdominal-wall-ultrasound--before-repair). |
-| 28 February 2026 | **Septorhinoplasty + conchoplasty** | [Memorial Bahçelievler](https://www.memorial.com.tr/hastaneler-ve-tip-merkezleri/memorial-bahcelievler-hastanesi), Istanbul · [Dr. Ahmet Altintas](https://ahmetaltintas.com/en/homepage/) · General anesthesia. Four-hour open repair for breathing and appearance (5° deviation and deviated septum on CBCT). Partial improvement. Tip still swollen on 28 August 2026. |
+| 28 February 2026 | **Septorhinoplasty + conchoplasty** | [Memorial Bahçelievler](https://www.memorial.com.tr/hastaneler-ve-tip-merkezleri/memorial-bahcelievler-hastanesi), Istanbul · [Dr. Ahmet Altintas](https://ahmetaltintas.com/en/homepage/) · General anesthesia. Four-hour open repair for breathing and appearance (5° deviation and deviated septum on CBCT). Partial improvement. [August 2026 CT](results.md#2026-08-14--facial-skeleton-ct) showed a slight residual leftward deviation and open nasal passages. Tip still swollen on 28 August 2026. |
 
 #### Planned and considered surgery
 
-**4 December 2026** · Awaiting genioplasty assessment. No date booked.
+*Status as of 4 December 2026.*
 
 | Procedure | Status | Context / next step |
 | --- | --- | --- |
-| <a id="surgery-genioplasty"></a>**Genioplasty** | Planned, pending assessment | Dr. Rafał Pokrowiecki, OT.CO · Awaiting review of the [14 August facial CT](results/FacialCT-2026-08-14/README.md) resent on 27 November 2026. Candidacy and technique undecided. |
+| <a id="surgery-genioplasty"></a>**Genioplasty** | Planned, pending assessment | Dr. Rafał Pokrowiecki, OT.CO · Awaiting review of the [14 August facial CT](results/FacialCT-2026-08-14/README.md) resent on 27 November 2026. Candidacy and technique undecided. No date booked. |
 | **Chin implant** | Alternative | Asked K2 about an implant under local anesthesia on 6 March 2026. |
 | <a id="surgery-eyelids"></a>**Upper + lower blepharoplasty** | Considered | K2 enquiry, 6 March 2026 · Eyelid rejuvenation under local anesthesia. |
 | **Otoplasty** | Considered | K2 enquiry, 6 March 2026 · Mild prominence, right more than left. Local anesthesia discussed. |
