@@ -1,7 +1,7 @@
 # Health Protocol
 ## *optimized for Health, Longevity, Looksmaxxing & Sexual Health*
 
-**overview:** [Personal health profile](#basics) · [Family](#family-history) · [Genetics](#genetic-findings) · [Health results](results.md).
+*quick overview:* [Personal health profile](#basics) · [Health results](results.md)
 
 ## Table of Importance
 
