@@ -17,6 +17,7 @@
   - [Specialist Screenings](#specialist-screenings)
   - [Gastrointestinal Health](#gastrointestinal-health)
 - [3. Exercise](#3-exercise)
+  - [Training rules](#training-rules)
   - [Monday: Push](#monday-push-upper-chest-width-triceps-neck)
   - [Tuesday: Pull](#tuesday-pull-lats-upper-back-rear-delts-biceps-forearms)
   - [Wednesday: Legs](#wednesday-legs-glutehamstring-dominant)
@@ -279,9 +280,10 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 ### Ultimate Optimized Daily Activity & Training Routine: Aesthetics, Longevity & Sexual Health
 
 #### Core Philosophy:
-- **Looksmaxxing (Aesthetics):** Focuses heavily on the V-taper (broad shoulders/lats), an upper chest "shelf", a masculine neck, and thick forearms. **Zero direct oblique work** and stomach vacuums are included to keep the waist tight. Direct quad work is minimized to prevent a "blocky" lower half, focusing instead on longevity, mobility and an athletic posterior chain.
-- **Longevity & Health:** Ego lifting is removed. Use a **3-0-1-0 tempo** (3 seconds lowering, 1 second lifting) to protect joints and maximize hypertrophy. **Hernia & Diastasis Recti Care:** Exhale on the concentric (lifting) phase—no Valsalva maneuver—to manage intra-abdominal pressure. **The No-Doming/No-Coning Rule:** Focus on deep Transverse Abdominis (TVA) drawing (belly button to spine) and prevent any stomach doming/coning (midline ridge) during core work. Spinal loading is minimized by prioritizing chest-supported back exercises and dumbbell variations over heavy barbell lifts.
-- **Sexual Health:** Heavy emphasis on glutes, hamstrings, and hip hinge movements (like Hip Thrusts) for hip power and pelvic floor health. Mandatory Zone 2 cardio is included for cardiovascular and endothelial health.
+- **Looksmaxxing** · Prioritize lateral delts, lats, upper chest, neck, forearms, glutes and calves. Keep quad work modest and skip direct oblique isolation. Vacuums are optional abdominal control practice.
+- **Longevity & Health** · Lower under control and lift smoothly through a comfortable range. Optional tempo 3-0-1-0. Favor supported lifts that suit the shoulder and abdomen.
+- **Hernia & Diastasis Recti** · Exhale on effort. Avoid prolonged breath-holding or straining. If control slips or pronounced doming appears, reduce load, range or reach. Stop for new repair-site pain or a bulge and get assessed. [Seek urgent care for a painful bulge or vomiting](https://www.nhs.uk/conditions/hernia/).
+- **Sexual Health** · Train hip strength and control. Aerobic conditioning can support erectile function. Tailor pelvic-floor work individually, including relaxation.
 - **Synergy:** Push days alternate between (Chest Press + Lateral Raise) and (Shoulder Press + Pec Fly). Tuesday pairs pull-ups with the chest-supported row; Friday pairs pulldowns with the dumbbell row. Y raises fall on Tuesday and wall slides on Thursday. Gym workouts are compressed into **5 consecutive weekdays**, leaving your weekends completely free of typical gym lifts to focus on outdoor conditioning and socializing. Four weekday workouts finish with 20 minutes of easy Zone 2 cardio; the timing and modalities are selected to limit interference with lifting while supporting cardiovascular health.
 - **Personal Structural Assessment:** Fairly aesthetic frame overall. My proportions are actually closer to athletic aesthetic build, "men's physique" type frame, than to ultra-wide comic-book "classic physique" clavicle genetics.
   - **Measurements:** [Body and facial measurements](results.md#body-measurements), latest reported 2026-11-07.
@@ -307,6 +309,17 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 
 ---
 
+#### Training Rules
+
+- **Warm-up** · Start easy and build up to the first lift. Log warm-ups separately. Record load, reps and reps in reserve (RIR). Listed loads are references.
+- **Effort** · Leave 2–3 reps in reserve on compounds and 1–2 on isolation work. Keep neck, core and scapular drills comfortable. Stop before form breaks down or symptoms appear.
+- **Progression** · Keep set counts, form and RIR steady. Once all sets beat the target by 1–2 reps in two comparable sessions, add the smallest weight increment and return to the listed reps. For ranges, increase weight when every set reaches the top. Maintain thigh performance.
+- **Rest** · Allow 2–3mins for compounds and 90–120s for isolation work. Rest longer if needed.
+- **Recovery** · If performance drops across two comparable sessions with persistent fatigue or soreness, halve working sets for 5–7 days at 3–4 RIR. Reassess symptoms, form, sleep and performance.
+- **Review** · Check logs, recovery and consistent photos or measurements after 6–8 weeks. Change one variable at a time.
+
+---
+
 #### **Monday: Push (Upper Chest, Width, Triceps, Neck)**
 *Focus: Upper chest shelf, shoulder width, and neck thickness.*
 *Synergy: Chest Press + Lateral Raise.*
@@ -315,8 +328,8 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 - 🥇 **Side Delts**: Cable Lateral Raises (Behind the back): 15 × 7.5kg, 13 × 10kg, 12 × 12.5kg *(Use wrist cuffs to maximize lateral delt isolation & V-taper; Pro-Tip: Set pulley at hip/wrist height to overload the lateral delt in the stretched position)* 🗿 💪
 - 🥇 **Triceps**: Single Arm Cuff Pushdown (or V-bar): 15 × 15kg, 13 × 17.5kg, 12 × 20kg 🗿 💪
 - 🥇 **Neck**: Resistance Band Neck Curls: 20 × 2.5kg, 18 × 3.75kg, 15 × 5kg (Start light to avoid injury) 🗿 💪
-- 🥇 **Core**: Standing Cable Crunches: 20 × 25kg, 18 × 30kg, 16 × 35kg (Exhale fully on contraction; TVA focus: draw in, keep stomach flat, prevent coning, stop if midline ridge forms) 🗿 💪
-- 🥉 **Waist**: Stomach Vacuums: 3x 60s 🗿
+- 🥇 **Core**: Standing Cable Crunches: 20 × 25kg, 18 × 30kg, 16 × 35kg (Exhale on the curl. Shorten the range or reduce the load if abdominal control slips) 🗿 💪
+- 🥉 **Waist**: Stomach Vacuums: 3x 60s (optional) 🗿
 - 🥇 **Post-Workout Zone 2 Cardio**: StairMaster: 20mins at level 8/20 *(Easy Zone 2 / talk-test pace; keep steps controlled, avoid pushing through the toes, and do not turn it into a glute/calf burner. Best StairMaster slot because it follows an upper-body push day and is far enough from Wednesday legs plus weekend sprints.)* ❤️ 🫁 ⏰ 🍆
 
 ---
@@ -330,20 +343,20 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 - 🥈 **Lower Traps/Scapular Control**: Chest-Supported Prone Y Raise: 14 x 6kg, 12 x 8kg, 10 x 10kg *(Light load, comfortable range; avoid painful arcs and uncomfortable pad pressure on the abdominal repair)* 🦴 💪 🤸
 - 🥇 **Biceps**: Dumbbell Preacher Curl (Lengthened bias): 12 × 10kg, 11 × 12.5kg, 10 × 15kg *(Pro-Tip: Stop 10° short of lockout at bottom and 90% at top to protect bicep tendon and keep constant tension)* 🗿 💪
 - 🥇 **Forearms (Wrist Flexion)**: Single Arm Dumbbell Wrist Curls off a bench: 20 × 7.5kg, 18 × 10kg, 16 × 12.5kg 🗿 💪
-- 🥇 **Core**: Hanging Knee Raises: 20 × 4kg, 18 × 6kg, 16 × 8kg *(Pro-Tip: Focus on posterior pelvic tilt and curling pelvis upward; draw in TVA; stop if coning/doming occurs; alternative: Dead Bugs)* 🗿 💪
+- 🥇 **Core**: Hanging Knee Raises: 20 × 4kg, 18 × 6kg, 16 × 8kg *(Curl the pelvis upward on the exhale. Switch to Dead Bugs if control slips)* 🗿 💪
 - 🥇 **Post-Workout Zone 2 Cardio**: Stationary Bike: 20mins at level 12/20 *(Low-to-moderate resistance, smooth cadence, relaxed grip. Best here because it avoids extra shoulder/grip demand after pull day and limits leg fatigue before Wednesday legs.)* ❤️ 🫁 ⏰ 🍆
 
 ---
 
 #### **Wednesday: Legs (Glute/Hamstring Dominant)**
 *Focus: Hip strength and control, an athletic posterior chain, and physical function.*
-- 🥇 **Glutes/Hips**: Hip Thrusts: 12 × 60kg, 12 × 70kg, 11 × 80kg, 10 × 90kg (Glute strength and hip-extension control. Squeeze at top, coordinate pelvic floor/kegel contraction; Pro-Tip: Maintain a strict chin tuck to tilt pelvis and fully isolate glutes) 💪 🗿 🍆 ⏰
+- 🥇 **Glutes/Hips**: Hip Thrusts: 12 × 60kg, 12 × 70kg, 11 × 80kg, 10 × 90kg (Squeeze the glutes at the top without arching the back) 💪 🗿 🍆 ⏰
 - 🥇 **Hamstrings/Glutes**: Romanian Deadlift (RDL) with Dumbbells: 12 × 25kg, 11 × 27.5kg, 10 × 30kg (Slight knee bend; hinge hips back, keep Dumbbells close and spine neutral; use a controlled, comfortable range) 💪 🗿 ⏰
 - 🥇 **Quads**: Bulgarian Split Squats: 12 × 10kg, 10 × 12.5kg *(Pro-Tip: Statically lock torso; provides joint longevity and quad stimulation without adding blocky width)* 💪 ⏰
 - 🥇 **Glutes**: Glute Kickbacks (Cable or Machine): 15 × 10kg, 15 × 12.5kg, 15 × 15kg per leg 🗿 💪
 - 🥇 **Posterior Chain**: 45° Back Extensions (Rounded back, glute squeeze): 15 × 10kg, 15 × 15kg, 15 × 20kg *(Pro-Tip: Set pad 2" below hip crease to let pelvis pivot freely, keeping spine statically rounded)* 💪 🗿
 - 🥇 **Calves**: Single Leg Calf Press (on selectorized machine): 20 × 80kg, 18 × 90kg, 16 × 100kg, 14 × 110kg, 12 x 120kg, 10 x 130kg (Slow negative) 🗿 💪
-- 🥈 **Core**: Dead Bugs: 3x 60s (Deep core stability, press lower back into floor, excellent for hernia prevention & diastasis recti) 💪
+- 🥈 **Core**: Dead Bugs: 3x 60s (Keep the trunk steady and breathe throughout. Shorten the reach if the back arches) 💪
 
 **Recovery:**
 - 🥈 **Sauna**: 60mins *(Post-workout recovery, cardiovascular health & skin health, [hydrate with electrolytes](#during-workout))* ❤️
@@ -358,8 +371,8 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 - 🥇 **Triceps**: Overhead Cable Extension (Pairs with pushdowns for triceps synergy): 15 × 15kg, 14 × 17.5kg, 12 × 20kg 🗿 💪
 - 🥇 **Neck**: Resistance Band Neck Extensions: 20 × 3.75kg, 18 × 5kg, 16 × 6.25kg 🗿 💪
 - 🥈 **Scapular Control**: Forearm Wall Slides with Foam Roller: 20x, 18x, 16x *(Press forearms lightly into the roller; allow upward scapular rotation without arching the lower back)* 🦴 🤸 💪
-- 🥇 **Core**: Reverse Crunches: 35 reps, 30 reps, 25 reps *(Pro-Tip: Keep lower back flat; draw in TVA; stop if coning occurs; alternative: Dead Bugs)* 🗿 💪
-- 🥉 **Waist**: Stomach Vacuums: 3x 75s 🗿
+- 🥇 **Core**: Reverse Crunches: 35 reps, 30 reps, 25 reps *(Curl the pelvis slowly on the exhale. Shorten the range or switch to Dead Bugs if control slips)* 🗿 💪
+- 🥉 **Waist**: Stomach Vacuums: 3x 75s (optional) 🗿
 - 🥇 **Post-Workout Zone 2 Cardio**: Elliptical: 20mins at level 12/25 *(Smooth, low-impact pace; use light/no arm drive if the right shoulder feels irritated. Best here because it raises heart rate the day after legs without much eccentric loading.)* ❤️ 🫁 ⏰ 🍆
 
 ---
