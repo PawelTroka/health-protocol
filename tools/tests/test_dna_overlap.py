@@ -24,11 +24,12 @@ class DnaOverlapTests(unittest.TestCase):
         self.array = Path(temp.name) / "array.gz"
         self.vcf = Path(temp.name) / "clinvar.gz"
 
-    def check(self, probes, variants, build="GRCh37", sentinel=SENTINEL):
+    def check(self, probes, variants, build="GRCh37", sentinel=SENTINEL, metadata=""):
         with gzip.open(self.array, "wt", encoding="utf-8") as output:
             output.write(ARRAY_HEADER + sentinel + probes)
         with gzip.open(self.vcf, "wt", encoding="utf-8") as output:
             output.write(f"##source=ClinVar\n##reference={build}\n")
+            output.write(metadata)
             output.write("#CHROM\tPOS\tID\tREF\tALT\tQUAL\tFILTER\tINFO\n")
             output.write("".join(variants))
         return review(self.array, self.vcf)
@@ -76,6 +77,43 @@ class DnaOverlapTests(unittest.TestCase):
         ]:
             with self.subTest(build=build, sentinel=sentinel), self.assertRaises(ValueError):
                 self.check("rs1,1,1,AG\n", [variant(1, 1)], build, sentinel)
+
+    def test_rejects_ambiguous_metadata_and_headers_inside_data(self):
+        for metadata in ["##reference=GRCh37\n", "##source=ClinVar\n",
+                         "##fileDate=20261115\n##fileDate=20261116\n"]:
+            with self.subTest(metadata=metadata), self.assertRaisesRegex(ValueError, "Duplicate"):
+                self.check("", [variant(1, 1)], metadata=metadata)
+        with self.assertRaisesRegex(ValueError, "Duplicate"):
+            self.check("", [variant(1, 1)], build="GRCh38", metadata="##reference=GRCh37\n")
+        for header in ["##reference=GRCh38\n", "##source=Other\n",
+                       "#CHROM\tPOS\tID\tREF\tALT\tQUAL\tFILTER\tINFO\n"]:
+            with self.subTest(header=header), self.assertRaisesRegex(ValueError, "header"):
+                self.check("", [variant(1, 1), header, variant(2, 2)])
+
+    def test_checks_record_structure_before_filtering(self):
+        # Even an out-of-scope chromosome must have a complete record.
+        row = "Y\t2\t2\tA\tG\t.\t.\t."
+        for malformed in [
+            row + "\tunexpected\n", row + "\t\n", row.rsplit("\t", 1)[0] + "\n",
+            row[:-1] + "\n", row.replace("\tA\t", "\t\t") + "\n",
+            row.replace("Y\t2", "Y\t0") + "\n", row.replace("Y\t2", "Y\tbad") + "\n",
+            variant(2, 2).split("Pathogenic")[0],
+        ]:
+            with self.subTest(malformed=malformed), self.assertRaisesRegex(ValueError, "line 5"):
+                self.check("rs1,1,1,AG\n", [variant(1, 1), malformed])
+
+    def test_repeated_info_declarations_and_valid_zero_matches(self):
+        result = self.check("", ["Y\t2\t2\tA\tG\t.\t.\t.\n"], metadata=(
+            "##fileDate=20261115\n"
+            '##INFO=<ID=RS,Number=1,Type=Integer,Description="rsID">\n'
+            '##INFO=<ID=CLNSIG,Number=.,Type=String,Description="Classification">\n'
+        ))
+        self.assertEqual(result["reference"], {
+            "source": "ClinVar", "reference": "GRCh37", "fileDate": "20261115",
+        })
+        self.assertEqual(result["vcf_records"], 1)
+        self.assertEqual(result["eligible_autosomal_x_snv_records"], 0)
+        self.assertEqual(result["alternate_candidates"], [])
 
     def test_single_submitter_comparison_keeps_evidence_groups_separate(self):
         primary = self.check("rs1,1,1,AG\nrs2,1,2,GG\n", [
