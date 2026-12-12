@@ -148,7 +148,13 @@ The retained supplier links establish identities; destination stock, final price
 
 ## Useful current change: Mackerel availability
 
-The exact [Vilgain190g Mackerel](https://vilgain.pl/vilgain-filety-z-makreli-w-bio-oliwie-z-oliwek-extra-virgin/190-g-41430) public page now displays18.99zł and Add to cart, plus125g drained solids and **Scomber scombrus** in the ingredient list. This updates the previous unavailable/species-unresolved public-page observation. The geographical origin list is broad; inspect the actual delivered label when replenishing. No automatic subscription control was found. The banner's free-delivery offer from99zł and first-purchase coupon do not establish an enduring free-home-courier route. Eight reported owned packs defer buying more.
+**12 December 2026** · The [current Vilgain ingredients](https://vilgain.pl/vilgain-filety-z-makreli-w-bio-oliwie-z-oliwek-extra-virgin/190-g-41430) list *S. japonicus*. Check the eight packs on hand for *Scomber scombrus* before buying more.
+
+**Pan do Mar** · Call Zielarnia24 about [Pan do Mar 220g](https://zielarnia24.pl/32483,makrela-w-oliwie-z-oliwek-bio-220g-pan-do-mar.html). The [maker confirms the target species and organic EVOO](https://pandomar.net/de/productos/?cat=caballa&producto=1370). The [same EAN 8412439286726](https://naturalnawyspa.pl/product/makrela-filety-w-bio-oliwie-z-oliwek-extra-virgin-220-g-154-g-sloik-pan-do-mar/) lists 154g drained. Verify that nutrition values apply to drained fish before calculating a 125g serving. Organic refers to the oil.
+
+**Emperatriz** · [Bioshi’s 190g/125g jar](https://bioshi.pl/pl/products/makrela-filety-w-bio-oliwie-z-oliwek-extra-virgin-190-g-125-g-sloik-emperatriz-91402) lists *S. scombrus*. The [manufacturer’s 180g/120g jar](https://conservasemperatriz.com/producto/caballa-en-aceite-de-oliva-virgen-extra-ecologico/) lists *S. japonicus* and different nutritional values. Check the exact label and EAN on the 190g jar.
+
+**Earlier listing** · [Vilgain 190g Mackerel](https://vilgain.pl/vilgain-filety-z-makreli-w-bio-oliwie-z-oliwek-extra-virgin/190-g-41430) was available at 18.99zł for 125g drained and listed *S. scombrus*. No subscription was visible. The 99zł delivery banner and first-order coupon did not confirm recurring free home delivery.
 
 ## Practical routing decision
 
