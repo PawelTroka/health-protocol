@@ -766,9 +766,9 @@ Follow the scheduled entries below. [Codes & preparation](#supplement-codes) · 
 💊 pills:
 - 🥈 **M.1** [Bifidobacterium longum 35624® 1bln CFU](https://mollo.pl/symbiosys-alflorex-30-kapsulek-2993-p) 🚽 🦠 🛡️
 - 🥇 **M.2** 2x [Bifidobacterium bifidum HI-MIMBb75 (Kijimea IBS PRO) 500mln](https://kijimea.pl/products/kijimea-ibs-pro) 🚽 🦠
-- 🥈 **M.3** [Fernblock® (Heliocare Ultra) 480mg](https://liki24.pl/p/suplement-diety-na-skore-heliocare-ultra-30-kapsulek-cantabria/) (high-UV days only) ☀️
-- 🥈 **M.4** [Limosilactobacillus reuteri Gastrus® 200mln CFU](https://allegro.pl/oferta/biogaia-gastrus-ibs-60-kapsulek-17595352392) 🚽 🦠
+- 🥈 **M.3** [Limosilactobacillus reuteri Gastrus® 200mln CFU](https://allegro.pl/oferta/biogaia-gastrus-ibs-60-kapsulek-17595352392) 🚽 🦠
   - Lactobacillus reuteri DSM 17938 + Lactobacillus reuteri ATCC PTA 6475
+- 🥈 **M.4** [Fernblock® (Heliocare Ultra) 480mg](https://liki24.pl/p/suplement-diety-na-skore-heliocare-ultra-30-kapsulek-cantabria/) (high-UV days only) ☀️
 - 🥉 **M.5** [Iron (Ferrochel) 18mg](https://pl.iherb.com/pr/now-foods-iron-18-mg-120-veg-capsules/10481) 🩸 🔄
 - 🥉 **M.6** [CoQ10 (Ubiquinone) 100mg](https://gemini.pl/bio-quinon-active-q10-gold-100-mg-90-kapsulek-0085000) [[BJ-EC](https://blueprint.bryanjohnson.com/products/essentials-capsules)] ❤️ ⚡ ⏰ 🧠 🛡️
   - Ubiquinone 100mg; Riboflavin 1.4mg
@@ -1831,8 +1831,8 @@ Each row changes only the named choice from the default day. Tempeh and Egg days
 | Betaine (TMG) | 2.5g | M.0.3.2.1 MicroVitamin+ 500mg + M.14/L.12 standalone 1g each |
 | Free Taurine | 4g | M.0.3 MicroVitamin+ 1g + B.3-4 standalone 3g; Magnesium Taurate's ~1.29g Taurine moiety is separate |
 | Caffeine | 223mg supplemental; ~252–291mg with Matcha | B.0.2 EvoBomb 200mg + L.6-7 Cocoa Flavanols 23mg + Diet Matcha 2g (~29–68mg) |
-| Lycopene | 30mg supplemental (~32.6mg with Tomatoes), 31mg (~33.6mg) on Heliocare days | M.0.3 MicroVitamin+ 10mg + L.9 standalone 20mg + M.3 Heliocare 1mg + Diet Tomatoes 100g (~2.57mg) |
-| Lutein | 10mg supplemental, 12mg on Heliocare days | M.0.3 MicroVitamin+ 10mg + M.3 Heliocare 2mg |
+| Lycopene | 30mg supplemental (~32.6mg with Tomatoes), 31mg (~33.6mg) on Heliocare days | M.0.3 MicroVitamin+ 10mg + L.9 standalone 20mg + M.4 Heliocare 1mg + Diet Tomatoes 100g (~2.57mg) |
+| Lutein | 10mg supplemental, 12mg on Heliocare days | M.0.3 MicroVitamin+ 10mg + M.4 Heliocare 2mg |
 | Omega-3 | 2g EPA+DHA on non-Fatty-Fish days | L.2-3: EPA 1.38g + DHA 620mg; no capsules on the listed Salmon/Sardine/Mackerel days |
 
 Food adds unquantified Creatine, Taurine and other compounds. The Lycopene and Matcha figures use generic food estimates. [Matcha analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC10665233/) [Tomato composition](https://fdc.nal.usda.gov/food-details/170457/nutrients)
@@ -1846,8 +1846,8 @@ Food adds unquantified Creatine, Taurine and other compounds. The Lycopene and M
 | Vitamin B6 | 2.68mg supplemental; ~5.3–5.9mg with checked food | M.0.3.3.5 MicroVitamin+ 1.28mg + E.5 Melisen 1.4mg; natural WPI B6 remains unquantified |
 | Zinc | 11mg supplemental; ~20.5–22.5mg with checked food | M.0.3.7.1 MicroVitamin+; food rotation changes the estimate |
 | Vitamin B12 | 12mcg supplemental + 0.76mcg from Alpro | M.0.3.2.4 MicroVitamin+ + Diet Alpro 200ml, before other foods |
-| Vitamin C | 50mg supplemental, 70mg on Heliocare days | M.0.3 MicroVitamin+ 45mg + M.15 ErgoActive® product 5mg + M.3 Heliocare 20mg |
-| Vitamin E | +3mg on Heliocare days | M.3 Heliocare, excluding food and other unquantified sources |
+| Vitamin C | 50mg supplemental, 70mg on Heliocare days | M.0.3 MicroVitamin+ 45mg + M.15 ErgoActive® product 5mg + M.4 Heliocare 20mg |
+| Vitamin E | +3mg on Heliocare days | M.4 Heliocare, excluding food and other unquantified sources |
 | Iron | 18mg supplemental daily | M.5 NOW Foods Ferrochel™; dietary Iron additional |
 | Boron | 1mg supplemental | M.0.3.4.4 MicroVitamin+, before food |
 | Iodine | 75mcg supplemental | M.0.3 MicroVitamin+; Pollock 200g adds an estimated 112mcg when selected. Dairy, WPI and iodized Salt remain unquantified |
@@ -1992,7 +1992,7 @@ Keep gram targets when changing scoops; for Collagen, calibrate to four original
 
 #### Training, Skin & joints
 
-- **Heliocare Ultra / M.3:** [1capsule/day](https://www.cantabrialabs.com/products/heliocare-capsules-ultra/) before sun exposure on high-UV days only. Keep SPF50+, protective clothing, shade and your usual exposure limits. Stop if poorly tolerated.
+- **Heliocare Ultra / M.4:** [1capsule/day](https://www.cantabrialabs.com/products/heliocare-capsules-ultra/) before sun exposure on high-UV days only. Keep SPF50+, protective clothing, shade and your usual exposure limits. Stop if poorly tolerated.
 - **Creatine / B.0.1:** 10g is the chosen high-maintenance dose; extra benefit over lower maintenance doses depends on the setting. Split it if needed for GI tolerance; no further increase is established. [Training trial](https://pubmed.ncbi.nlm.nih.gov/27523919/) [10g/20g cognition trial](https://pubmed.ncbi.nlm.nih.gov/37759877/)
 - **Collagen / B.0.3:** the standalone 4scoop serving (13.33g) is intentionally retained for connective-tissue loading. The frequently cited pre-exercise study used 15g Gelatin with Vitamin C, not this exact product or the full 25.83g daily combination. [Study](https://pubmed.ncbi.nlm.nih.gov/27852613/)
 - **Lycopene / L.9:** Take with fat-containing meals. Supplemental intake is 30mg/day, 31mg on Heliocare days. [Dose](https://pubmed.ncbi.nlm.nih.gov/18689558/) and [skin](https://pubmed.ncbi.nlm.nih.gov/20854436/) studies leave any visible advantage over 20mg uncertain.
@@ -2005,8 +2005,8 @@ Keep gram targets when changing scoops; for Collagen, calibrate to four original
 #### Gut & metabolic support
 
 - **PHGG / A.0.3:** Doctor's Best Sunfiber® Unflavored 210g is pure PHGG. Mix in ≥250ml. Keep ≥2h from oral prescription medicines; use the 15:00 drink instead if needed. A trial using 6g/day improved bloating/gas, not overall IBS severity or quality of life; other probiotics/prebiotics were excluded. Added benefit with this stack is uncertain. Introduce separately, assess symptoms over 8–12 weeks and reduce if persistently worse. Timing is practical; spacing is precautionary. [Trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC4744437/) [Spacing](https://aor.ca/product/solufibre/)
-- **Probiotics / M.1/M.4/E.3:** B. longum 35624® is the former B. infantis 35624 name. Gastrus® provides 400mln CFU/day across its two strains combined, not that amount per strain. Keep each for a measurable symptom response; the Gastrus® trial showed improvement around week 6. [Strain identity](https://www.symbiosys.pl/symbiosys-alflorex-46225.html) [Gastrus® trial](https://pubmed.ncbi.nlm.nih.gov/41821785/)
-- **Kijimea IBS PRO / M.2:** ongoing daily use alongside 35624® (M.1) and Gastrus® (M.4/E.3). Both capsules supply 1bln heat-inactivated cells/day, not CFU. Take them together in the Morning routine (~10am), swallowed whole with a glass of Water; food is optional and no superior time of day is established. Review symptom control and tolerability during routine follow-up. The pivotal trial lasted eight weeks and excluded other probiotics and IBD; added benefit with this stack, long-term outcomes and treatment of bowel inflammation remain unestablished. [Polish directions](https://kijimea.pl/products/kijimea-ibs-pro) · [Trial](https://pubmed.ncbi.nlm.nih.gov/32277872/)
+- **Probiotics / M.1/M.3/E.3:** B. longum 35624® is the former B. infantis 35624 name. Gastrus® provides 400mln CFU/day across its two strains combined, not that amount per strain. Keep each for a measurable symptom response; the Gastrus® trial showed improvement around week 6. [Strain identity](https://www.symbiosys.pl/symbiosys-alflorex-46225.html) [Gastrus® trial](https://pubmed.ncbi.nlm.nih.gov/41821785/)
+- **Kijimea IBS PRO / M.2:** ongoing daily use alongside 35624® (M.1) and Gastrus® (M.3/E.3). Both capsules supply 1bln heat-inactivated cells/day, not CFU. Take them together in the Morning routine (~10am), swallowed whole with a glass of Water; food is optional and no superior time of day is established. Review symptom control and tolerability during routine follow-up. The pivotal trial lasted eight weeks and excluded other probiotics and IBD; added benefit with this stack, long-term outcomes and treatment of bowel inflammation remain unestablished. [Polish directions](https://kijimea.pl/products/kijimea-ibs-pro) · [Trial](https://pubmed.ncbi.nlm.nih.gov/32277872/)
 - **Butyrate / L.5/E.4:** 1g Sodium Butyrate supplies ~790mg Butyrate Ion (~800mg Butyric Acid equivalent). Debutir MAX's newer release system differs from the Forte used in the UC trial; clinical superiority is unproven. For IBD it remains an adjunct, with response assessed through symptoms and Calprotectin. [MAX label](https://polpharma.pl/produkty/debutir-max-500-mg-x-60-kaps/) [UC trial](https://pubmed.ncbi.nlm.nih.gov/41422374/)
 - **Berberine / L.14/E.11:** 500mg extract at 98% supplies 490mg HCl per capsule, 980mg/day. Published contaminant/microbiology reports do not verify potency. Assess the added value against the existing metabolic results. [Product and reports](https://bmpharma.pl/products/berberine) If GI intolerance develops, use the Lunch-only fallback; split dosing does not remove CYP interaction potential. [Interaction study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4898966/).
 - **Garlic / L.15:** Garlzac® supplies 2.5mg SAC. Its higher marker content is not a proportional benefit claim; the exact ingredient has limited trial evidence. [Label](https://www.lifeextension.com/vitamins-supplements/item02530/aged-black-garlic) [Aged-Garlic review](https://pubmed.ncbi.nlm.nih.gov/40628369/)

@@ -151,7 +151,7 @@ PAGES = [
         "title": "MORNING • BOX 1",
         "range": "M.1–M.9",
         "accent": "morning",
-        "callout": "M.2 holds both Kijimea capsules. Leave M.3 empty on lower-UV days.",
+        "callout": "M.2 holds both Kijimea capsules. Leave M.4 empty on lower-UV days.",
         "cells": [
             item("M.1", "Bifidobacterium longum 35624®", "1 bln CFU", icons="🚽 🦠 🛡️"),
             item(
@@ -163,18 +163,18 @@ PAGES = [
             ),
             item(
                 "M.3",
+                "Limosilactobacillus reuteri Gastrus®",
+                "200 mln CFU",
+                icons="🚽 🦠",
+                note="Lactobacillus reuteri DSM 17938 + Lactobacillus reuteri ATCC PTA 6475",
+            ),
+            item(
+                "M.4",
                 "Fernblock® (Heliocare Ultra)",
                 "480mg",
                 icons="☀️",
                 note="HIGH-UV DAYS ONLY • Before sun exposure",
                 kind="warning",
-            ),
-            item(
-                "M.4",
-                "Limosilactobacillus reuteri Gastrus®",
-                "200 mln CFU",
-                icons="🚽 🦠",
-                note="Lactobacillus reuteri DSM 17938 + Lactobacillus reuteri ATCC PTA 6475",
             ),
             item(
                 "M.5",
