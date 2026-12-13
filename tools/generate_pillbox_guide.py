@@ -53,7 +53,7 @@ COMPACT_QUANTITY_RE = re.compile(
 TIER_BY_CODE = {
     "M.1": "🥈",
     "M.2": "🥇",
-    "M.3": "🥇",
+    "M.3": "🥈",
     "M.4": "🥈",
     "M.5": "🥉",
     "M.6": "🥉",
@@ -151,7 +151,7 @@ PAGES = [
         "title": "MORNING • BOX 1",
         "range": "M.1–M.9",
         "accent": "morning",
-        "callout": "Breakfast pill organizer • Row-major placement: left to right, top to bottom.",
+        "callout": "M.2 holds both Kijimea capsules. Leave M.3 empty on lower-UV days.",
         "cells": [
             item("M.1", "Bifidobacterium longum 35624®", "1 bln CFU", icons="🚽 🦠 🛡️"),
             item(
@@ -159,12 +159,15 @@ PAGES = [
                 "Bifidobacterium bifidum HI-MIMBb75 (Kijimea IBS PRO)",
                 "500mln",
                 icons="🚽 🦠",
+                same_slot_count=2,
             ),
             item(
                 "M.3",
-                "Bifidobacterium bifidum HI-MIMBb75 (Kijimea IBS PRO)",
-                "500mln",
-                icons="🚽 🦠",
+                "Fernblock® (Heliocare Ultra)",
+                "480mg",
+                icons="☀️",
+                note="HIGH-UV DAYS ONLY • Before sun exposure",
+                kind="warning",
             ),
             item(
                 "M.4",
@@ -190,14 +193,14 @@ PAGES = [
             ),
             item("M.7", "Acetyl-L-Carnitine", "750 mg", icons="🧠 ⚡ 🔄"),
             item("M.8", "Acetyl-L-Carnitine", "750 mg", icons="🧠 ⚡ 🔄"),
-            item("M.9", "Astaxanthin (AstaReal®)", "12 mg", icons="👨‍🦳 💪 🥊 👁️ 🛡️ ⏰", note="Double Wood • oil softgel"),
+            item("M.9", "Astaxanthin (AstaReal®)", "12 mg", icons="👨‍🦳 💪 🥊 👁️ 🛡️ ⏰ 🔄", note="Double Wood • oil softgel"),
         ],
     },
     {
         "title": "MORNING • BOX 2",
         "range": "M.10–M.18",
         "accent": "morning",
-        "callout": "M.17 holds three NR capsules. Optional Heliocare stays in its pack: high-UV days only, before exposure, alongside SPF50+.",
+        "callout": "M.17 holds all three small NR capsules together.",
         "cells": [
             item("M.10", "Silicon", "14 mg", icons="💇‍♂️ 👨‍🦳 🦴"),
             item(
@@ -337,12 +340,12 @@ PAGES = [
                 "Silexan (Lavender Oil)",
                 "80mg",
                 qty="1softgel",
-                icons="😌 😴 💚",
+                icons="😌 😴 💚 🔄",
                 note="Review combination before starting • Swallow whole with food and water",
             ),
             item("E.15", "GABA", "250 mg", icons="😴 😌 🔄", note="Magnesium citrate 20 mg"),
-            item("E.16", "Inositol", "1g", icons="😌"),
-            item("E.17", "Inositol", "1g", icons="😌"),
+            item("E.16", "Inositol", "1g", icons="😌 🔄"),
+            item("E.17", "Inositol", "1g", icons="😌 🔄"),
             item("E.18", "Apigenin", "200 mg", icons="😴 😌"),
         ],
     },
@@ -388,7 +391,7 @@ PAGES = [
             item("A.4", "MSM (OptiMSM®)", "1.5g", icons="🦴 👨‍🦳 🔥 🔄"),
             empty("A.5"),
             empty("A.6"),
-            item("A.7", "Boswellia AprèsFlex®", "100mg (AKBA 20mg)", icons="🦴 🔥", note="1capsule daily • knee-OA symptom evidence • preventive benefit unproven"),
+            item("A.7", "Boswellia AprèsFlex®", "100mg (AKBA 20mg)", icons="🦴 🔥 🔄", note="1capsule daily • knee-OA symptom evidence • preventive benefit unproven"),
             item("A.8", "Glucosamine Sulfate", "750mg", icons="🦴 ⏰ 👨‍🦳 🔄"),
             item("A.9", "Glucosamine Sulfate", "750mg", icons="🦴 ⏰ 👨‍🦳 🔄"),
         ],
@@ -689,7 +692,7 @@ def build_document():
     p = header.paragraphs[0]
     p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
     compact_paragraph(p)
-    run = p.add_run("HEALTH PROTOCOL • PHYSICAL SLOT MAP • 12 DEC 2026")
+    run = p.add_run("HEALTH PROTOCOL • PHYSICAL SLOT MAP • 13 DEC 2026")
     set_repeatable_font(run, 6.5, bold=True, color=COLORS["muted"])
 
     footer = section.footer
