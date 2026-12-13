@@ -464,8 +464,6 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 
 #### 🍽️ Lunch (1pm — Lean Protein, Training Fuel & Colorful Plants)
 *613kcal · P47.5g · C58.7g · F17.9g · Fiber15.8g*
-
-*Weights: [raw, cooked or drained](#diet-food-forms).*
 - 🥩 **Lean Protein — CHOOSE ONE**
   - [x] 🥇 150g [organic pasture-raised Turkey tenderloins](https://allegro.pl/oferta/poledwiczka-z-indyka-eko-500-g-18514942496) 💪 🪶
     - `171kcal · P38g · C0g · F2.1g · Vitamin B3 · Vitamin B6 · Vitamin B12 · Carnosine · Anserine · Creatine · Taurine`
@@ -581,8 +579,6 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 
 #### 🍽️ Dinner (9pm; finish at least 2–3 hours before sleep — Recovery, Leafy Greens & Whole Fruit)
 *934kcal · P52.9g · C67.6g · F47.6g · Fiber13g*
-
-*Weights: [raw, cooked or drained](#diet-food-forms).*
 - 🐟 **Fatty Protein — CHOOSE ONE**
   - [x] 🥇 150g [Norwegian Salmon without skin](https://zakupy.auchan.pl/products/ryba-filet-z-łososia-bez-skóry-pewni-dobrego-na-wagę-ok-500-g/00754425) 💪 🍎 ❤️ 🧠 👁️ 🪶
     - `335kcal · P29.9g · C0g · F23.9g · EPA/DHA · Vitamin D3 · Vitamin B12 · Selenium · Astaxanthin · Anserine · Creatine · Taurine`
@@ -1873,20 +1869,18 @@ These are subtotals; food and unquantified minerals from Calcium Ascorbate, Gluc
 
 **Choices** · Rankings weigh evidence for Health, Longevity, Looksmaxxing and Sexual Health, GI tolerance and fit with the routine. Use each Spice or Herb at its listed portion. Recalculate Macros after swaps.
 
+- **Energy estimates:** WPI uses 116kcal per 30g serving; its 28g Protein is a dry-matter-based planning figure, and residual Lactose is unquantified. EAA 15g powder supplies 14.189g amino-acid bases and uses a 60kcal allowance, retaining the existing 4kcal/g powder model. The 4scoop Collagen target is modeled as 13.33g Protein/53kcal from KFD's 5g-per-1.5scoop ratio. MicroVitamin+ contributes modeled Collagen 50kcal; combined Psyllium contributes ~20kcal/8g Fiber. [WPI panel](https://www.hsnstore.at/en/brands/raw-series/100-whey-protein-isolate-2kg-unflavoured) [EAA panel](https://www.hsnstore.com/marcas/raw-series/aminoacidos-esenciales-eaa-s-en-polvo-1kg-sin-sabor) [Collagen directions](https://sklep.kfd.pl/kfd-ultra-pure-joint-collagen-300-g-p-8440.html) [Psyllium panel](https://gymbeam.pl/psyllium-husks-gymbeam.html)
+- **Fiber:** Morning 14.5g (including 8g from Psyllium) + Lunch 15.8g + Matcha 2g + After Workout 6g from PHGG + Dinner 13g = 51.3g.
+- **EvoBomb:** ~67kcal is modeled from free amino acids, Malate and estimated Maltodextrin; the plausible range is 61–73kcal pending a complete nutrition panel. Its free amino acids are kept outside dietary Protein. Other blend/carrier energy remains partly unquantified. [HSN formula](https://www.hsnstore.eu/brands/sport-series/evobomb) [EU energy factors](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32011R1169)
+- **PHGG / A.0.3:** Doctor's Best's 7g serving supplies 15kcal, 7g total Carbohydrate and 6g Fiber; available Carbohydrate is ~1g (total minus Fiber), estimated from rounded label values. Protein/Fat are unquantified. [Label](https://doctorsbest.com/products/doctor-s-best-prebiotic-powder-sunfiber-unflavored-7-4-oz-210-g-147283)
+- **Carbohydrate:** Fiber is separate. USDA proxies use total Carbohydrate minus Fiber; labels and Norwegian data already reporting available Carbohydrate are used directly. Portions, cooking losses and incomplete panels make the daily figures estimates.
+
 **Daily foundation**
 
 - 400g main Vegetables + 30–50g Microgreens. Rotate the four Mushrooms across purchases (75g per serving, 50g for King Oyster).
 - 150g Blueberries or Strawberries, or 100g other Berries. Add one Whole Fruit choice (default 150g Green Kiwifruit, ~2 fruits).
 - 25g dry Oats + 10g Oat Bran.
 - 14g Seeds (7g Morning + 7g Dinner), 20g Nuts and 27g EVOO. Extra Dinner fat is optional.
-
-**Macro estimates**
-
-- **Energy estimates:** WPI uses 116kcal per 30g serving; its 28g Protein is a dry-matter-based planning figure, and residual Lactose is unquantified. EAA 15g powder supplies 14.189g amino-acid bases and uses a 60kcal allowance, retaining the existing 4kcal/g powder model. The 4scoop Collagen target is modeled as 13.33g Protein/53kcal from KFD's 5g-per-1.5scoop ratio. MicroVitamin+ contributes modeled Collagen 50kcal; combined Psyllium contributes ~20kcal/8g Fiber. [WPI panel](https://www.hsnstore.at/en/brands/raw-series/100-whey-protein-isolate-2kg-unflavoured) [EAA panel](https://www.hsnstore.com/marcas/raw-series/aminoacidos-esenciales-eaa-s-en-polvo-1kg-sin-sabor) [Collagen directions](https://sklep.kfd.pl/kfd-ultra-pure-joint-collagen-300-g-p-8440.html) [Psyllium panel](https://gymbeam.pl/psyllium-husks-gymbeam.html)
-- **Fiber:** Morning 14.5g (including 8g from Psyllium) + Lunch 15.8g + Matcha 2g + After Workout 6g from PHGG + Dinner 13g = 51.3g.
-- **EvoBomb:** ~67kcal is modeled from free amino acids, Malate and estimated Maltodextrin; the plausible range is 61–73kcal pending a complete nutrition panel. Its free amino acids are kept outside dietary Protein. Other blend/carrier energy remains partly unquantified. [HSN formula](https://www.hsnstore.eu/brands/sport-series/evobomb) [EU energy factors](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32011R1169)
-- **PHGG / A.0.3:** Doctor's Best's 7g serving supplies 15kcal, 7g total Carbohydrate and 6g Fiber; available Carbohydrate is ~1g (total minus Fiber), estimated from rounded label values. Protein/Fat are unquantified. [Label](https://doctorsbest.com/products/doctor-s-best-prebiotic-powder-sunfiber-unflavored-7-4-oz-210-g-147283)
-- **Carbohydrate:** Fiber is separate. USDA proxies use total Carbohydrate minus Fiber; labels and Norwegian data already reporting available Carbohydrate are used directly. Portions, cooking losses and incomplete panels make the daily figures estimates.
 
 <a id="diet-food-preparation"></a>
 
