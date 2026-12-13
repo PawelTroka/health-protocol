@@ -151,7 +151,7 @@ PAGES = [
         "title": "MORNING • BOX 1",
         "range": "M.1–M.9",
         "accent": "morning",
-        "callout": "M.2 holds both Kijimea capsules. Leave M.4 empty on lower-UV days.",
+        "callout": "M.2 holds both Kijimea capsules.",
         "cells": [
             item("M.1", "Bifidobacterium longum 35624®", "1 bln CFU", icons="🚽 🦠 🛡️"),
             item(
@@ -173,7 +173,7 @@ PAGES = [
                 "Fernblock® (Heliocare Ultra)",
                 "480mg",
                 icons="☀️",
-                note="HIGH-UV DAYS ONLY • Before sun exposure",
+                note="HIGH-UV DAYS ONLY",
                 kind="warning",
             ),
             item(
