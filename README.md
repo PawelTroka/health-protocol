@@ -9,6 +9,7 @@
   - [Avoid](#avoid)
   - [Promote](#promote)
 - [1. Sleep](#1-sleep)
+- [Wellbeing](#wellbeing)
 - [2. Testing](#2-testing)
   - [Daily Tracking](#daily-tracking)
   - [Laboratory Analysis (Biomarkers)](#laboratory-analysis-biomarkers)
@@ -83,6 +84,7 @@
   - [Food & calculation notes](#food--calculation-notes)
   - [Timing & training](#timing--training)
   - [Supplement details](#supplement-details)
+  - [Wellbeing support](#wellbeing-support)
   - [Skin & teeth](#skin--teeth)
   - [Shopping](#shopping)
 - [TODOs / Things to consider](#todos--things-to-consider)
@@ -107,22 +109,21 @@
 - ❌️ [polluted/toxic environments](#clean-air)
 - ❌️ unprotected sex
 - ❌️ [PFAS/PFOA/PCB/dioxins "forever" chemicals](#7-cookware)
-- ✋️ low productivity activities, low value-adding activities that can be outsourced
-- ✋️ excessive social media usage
+- ✋️ busywork that can be automated or delegated
+- ✋️ [scrolling that cuts into sleep or time together](#wellbeing)
 - ✋️ [microplastics and artificial materials](#8-environment)
 - ⚠️ excessive gaming and TV
 - ⚠️ [excessive noise](#hearing-protection)
 - ⚠️ stimulants
 - ⚠️ [sleep schedule disruptions](#1-sleep)
-- ⚠️ overthinking and overanalyzing things out of your control
+- ⚠️ [dwelling on the same worry](#wellbeing)
 
 ### Promote
 - 🥇 Sauna (3 times a week, at least 31min in 93°C to reach body temperature of 39°C for Heat Shock Proteins (HSPs) release) 🌡️ ⏰ 🛡️
 - 🥇 [Physical activity & active/deep recovery](#3-exercise)
-- 🥇 Social connection & psychological wellbeing 🤝 💚
+- 🥇 [Social connection & psychological wellbeing](#wellbeing) 🤝 💚
 - 🥈 [Red Light Therapy](#home-procedures) 👨‍🦳 ❤️ 🛡️ ⏰
 - 🥈 Cold exposure	(4 times a week) ⚡ 🔥 🛡️
-- 🥈 Meditation / breathwork (daily) 😌 🧠
 - 🥈 Walks (daily) ❤️ 🫁
 - 🥈 Stretching (6 times a week) 🦴 💪
 - 🥉 Organic, certified, lab-tested, vegan, "cat0", ethically-sources consumables
@@ -147,6 +148,23 @@ Sleep is your number 1 priority. It is more important than diet, more important 
 - **Sleep problems:** Avoid extended frustrated wakefulness in bed; if you truly cannot fall asleep read a book or even go back to work; seek assessment for persistent insomnia, loud snoring, gasping or unexplained daytime sleepiness. 😴
 - **Sex & Sauna:*** Could make it easier to fall asleep if used strategically. Use Sauna 1-3h before sleep to relax, use good sex 0-1h before sleep to make it easier to fall asleep. 😴 😌
 - **Review:** Use [Sleep Tracking](#daily-tracking) and daytime functioning over 2–4-week trends; distinguish time in bed from sleep, and don't chase wearable sleep-stage estimates. 😴
+
+## Wellbeing
+
+| When | What to do |
+|---|---|
+| Most days | Spend 10min [talking with a partner, friend or family member](https://www.who.int/news-room/questions-and-answers/item/social-connection) without distractions. 🤝 |
+| Daily | Set aside 20min for music, a walk or a hobby. Start with 5min on hard days. 😌 |
+| End of work | Take 2min to [note what to do next, when and where](https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/joop.12137). Close work apps. Silence alerts and stop scrolling during [wind-down](#1-sleep). |
+| Weekly | Make one plan with friends or family, e.g. Sunday sport. Check mood, stress, enjoyment and connection. Change one thing if needed. |
+| Every 2 weeks | Complete the [Polish WHO-5](https://cdn.who.int/media/docs/default-source/mental-health/five-well-being-index-%28who-5%29/who-5_polish.pdf) for the past 2 weeks. Keep the [score](#wellbeing-support) and a short note on daily life private. 🧠 |
+
+- **Work spilling over** · Defer, delegate or drop tasks.
+- **Recurring worry** · Name it. [Schedule one action](https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/problem-solving/) if possible. Otherwise, [feel your feet on the ground](https://www.who.int/publications/i/item/9789240003927), look around and return to what you were doing. 🧠
+- 🥈 **Meditation or [breathwork](https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/)** (optional, 5–10min daily) · Start with 5min. Count 1–5 in and 1–5 out without holding or forcing. Stop if dizzy. For meditation, focus on sounds or breath. If uncomfortable, try eyes-open grounding or a walk. 😌 🧠
+- **[Intimacy](https://www.who.int/health-topics/sexual-health)** · Discuss consent, pleasure, boundaries, STI protection, pregnancy plans and contraception. See a [GP or urologist](https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction) for genital or pelvic pain or persistent unwanted changes in desire, erections or ejaculation.
+- **Before trying to conceive** · Review [Dutasteride (E.1.2)](#evening) and all other medicines and supplements with the prescriber. Discuss whether semen testing is needed and agree on [pregnancy precautions](#wellbeing-support).
+- **[Seek help](https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health)** for a low WHO-5 score or distress lasting 2 weeks. Seek help now if symptoms worsen or disrupt work, relationships or self-care, regardless of score.
 
 ## 2. Testing
 
@@ -2027,6 +2045,15 @@ Keep gram targets when changing scoops; for Collagen, calibrate to four original
 - **Pycnogenol / B.1:** 100mg is current. The discussed 150–200mg range remains a possible later trial after tolerance is established, not the active dose. Keep genuine Pycnogenol® rather than assuming all Pine Bark Extracts are equivalent. [Endothelial trial](https://pubmed.ncbi.nlm.nih.gov/22240497/)
 - **Fenugreek / B.6:** 600mg Testofen® matches the branded trial dose. Taking both capsules together consolidates the label's divided schedule; it does not establish a Testosterone or physique benefit. [Trial](https://pubmed.ncbi.nlm.nih.gov/26791805/)
 - **Maca / B.5; Tribulus / B.7:** Maca's 4.5g fresh-root equivalent is not 4.5g trial material. Tribulus lacks plant-part/marker standardization. Keep alternatives in TODOs rather than infer dose equivalence or proven Testosterone benefits. [Maca label](https://www.nowfoods.com/products/supplements/maca-750-mg-raw-veg-capsules) [Tribestan® trial](https://pubmed.ncbi.nlm.nih.gov/28364864/)
+
+### Wellbeing support
+
+- **[WHO-5](https://www.who.int/publications/m/item/who-ucn-msd-mhe-2024.01)** · [Sum the five ratings (0–5) and multiply by 4](https://cdn.who.int/media/docs/default-source/mental-health/who-5_english-original4da539d6ed4b49389e3afe47cda2326a.pdf). Higher is better. Seek assessment for **<50/100** (raw **<13/25**) or **0 or 1 on any item** on the [Polish form](https://cdn.who.int/media/docs/default-source/mental-health/five-well-being-index-%28who-5%29/who-5_polish.pdf). Screening alone cannot diagnose depression.
+- **Poland** · [NFZ](https://akademia.nfz.gov.pl/artykuly/jak-znalezc-pomoc-psychiatryczna/) psychologists and psychiatrists require no referral. Adults can walk into their [local CZP/PZK](https://pacjent.gov.pl/artykul/leczenie-ambulatoryjne-doroslych). [Check catchment and hours](https://www.gov.pl/web/zdrowie/centra-zdrowia-psychicznego).
+- **Urgent help in Poland** · Immediate danger → **112**. Emotional crisis → **116123** (24/7). [Official contacts](https://pacjent.gov.pl/aktualnosc/centra-zdrowia-psychicznego-zmiany).
+- **Therapy** · Agree on 1–2 goals, practice between sessions and a review date. Discuss CBT for [anxiety](https://www.nice.org.uk/guidance/cg113/chapter/recommendations) or [depression](https://www.nice.org.uk/guidance/NG222/chapter/recommendations), or behavioural activation for depression. [Review depression treatment within 2–4 weeks](https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909#page=65). If psychotherapy hasn’t helped after 4–6 weeks, discuss barriers and adjustments.
+- **Sexual health** · Review medicines, physical health, stress and relationship factors. Consider psychosexual support.
+- **Pregnancy precautions** · [Findarts §4.6](https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/42578/characteristic) recommends condoms while taking Dutasteride if your partner is or may be pregnant. Agree on any medication changes with the prescriber.
 
 ### Skin & teeth
 
