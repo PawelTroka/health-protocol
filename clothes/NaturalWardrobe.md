@@ -202,16 +202,15 @@ Unrated ✅ purchases stay without a medal.
   - Fits like S. Chest and hem each measure 42–45cm flat, length 68–70cm. The chest would need 17–25% stretch, yet the waist may still be loose. Try one first.
 - **[Moraj BMP650-002 tank](https://allegro.pl/produkt/moraj-podkoszulka-bmp650-002-okragly-bez-rekawow-czarny-rozmiar-l-b21bb9f2-e881-458b-99f8-d1ddae3a5375 "3 Dec 2026")** — 21.20 PLN · Black, L · 100% cotton
   - Smooth, fitted knit. Even L needs about 9% stretch from a 96cm chest. Compare with M before buying.
-- ✅🥈 **[Moraj BMP650-002 tank](https://allegro.pl/produkt/moraj-podkoszulka-bmp650-002-okragly-bez-rekawow-czarny-rozmiar-m-dcb002b7-be7d-4765-b55a-b2af84c63ee3?offerId=17725889956 "3 Dec 2026")** — 21.20 PLN · Black, M · **Ordered M × 3** · 100% cotton
+- ✅🥈 **[Moraj BMP650-002 tank](https://allegro.pl/oferta/podkoszulka-meska-100-bawelna-gladka-czarna-m-moraj-17725889956 "3 Dec 2026")** — 21.20 PLN · Black, M · **Ordered M × 3** · 100% cotton
   - Comfortable, good close fit, though it could be better. Allegro purchase: 3 × 21.20 PLN = 63.60 PLN. L remains unrated.
-- **[Fine-rib tanks, 3-pack](https://allegro.pl/produkt/podkoszulki-meskie-3-szt-bawelna-prazek-czarny-bialy-szary-m-a27da0d2-f5e8-4093-b97e-1351d36b275d?offerId=19135299877 "3 Dec 2026")** — 38.39 PLN · Black, white and grey marl, M · 100% cotton in all three colours
-  - Try M for a close fit. The body chart gives no garment widths or stretch range. EAN 5907986844244.
+- ✅ **[Fine-rib tanks, 3-pack](https://allegro.pl/produkt/podkoszulki-meskie-3-szt-bawelna-prazek-czarny-bialy-szary-m-a27da0d2-f5e8-4093-b97e-1351d36b275d?offerId=19135299877 "3 Dec 2026")** — 38.39 PLN · Black, white and grey marl, M · 100% cotton advertised for all three colours
+  - **Ordered [6-pack, M](https://allegro.pl/oferta/podkoszulki-meskie-6-szt-bawelna-prazek-czarny-bialy-szary-m-19167193059 "10 Dec 2026")** from the same empiretrade product family — **69.10 PLN paid** (six tanks: two of each colour). The linked 3-pack M is a catalogue alternative, not a second order.
+  - 🥈 **Grey** — nicest colour and feel in the set. Order size M; individual garment size not confirmed.
+  - 🥉 **Black and white** — thinner, more transparent and less flattering than grey.
+  - Confirm the exact fibre composition and trims before treating the whole garment as verified natural. EAN on the earlier 3-pack: 5907986844244.
 - **[Fine-rib tanks, 3-pack](https://allegro.pl/produkt/podkoszulki-meskie-3-szt-bawelna-prazek-czarny-bialy-szary-s-f03532b9-7d84-4205-9f1a-0cd165639f8f "3 Dec 2026")** — 38.39 PLN · Black, white and grey marl, S · 100% cotton in all three colours
   - M is already a size down. Check the length, stretch and armholes before trying S. EAN 5907986844237.
-- ✅ **Ribbed cotton tanks, 6-pack (Allegro empiretrade)** — **69.10 PLN paid** · Black, white and grey · **Ordered M, 6 pieces** · Cotton rib knit advertised
-  - 🥈 **Grey** — nicest colour and feel in the set. Size of this individual garment is unclear; the order says M.
-  - 🥉 **Black and white** — thinner, somewhat transparent, less flattering than grey. Order size M.
-  - ⚠️ Full fibre/trim label and exact product URL not verified; do not conflate with the listed 3-packs.
 - **[Gucio Prążek ribbed tank · 15879241130](https://allegro.pl/produkt/podkoszulek-meski-na-ramiaczkach-prazek-polski-produkt-gucio-xl-46368a7c-dce8-4588-9886-53c115980357 "3 Dec 2026")** — 25 PLN · White, XL · 100% cotton
   - Stretchy gym vest. XL measures 92cm around the chest, but the chart gives M, L and XL widths of 46, 44 and 46cm. Confirm the width before trying one.
 - **[Ribbed tank](https://allegro.pl/oferta/podkoszulka-meska-prazkowana-biala-xl-100-bawelna-9955628675 "4 Dec 2026")** — 9.49 PLN · White, XL · 100% cotton
@@ -233,11 +232,9 @@ Unrated ✅ purchases stay without a medal.
 
 - **[Brave Soul MUTANT ribbed mock neck](https://allegro.pl/oferta/granatowy-prazkowany-polgolf-slim-brave-soul-s-9786576502 "3–4 Dec 2026")** — 59 PLN · Midnight navy, S · 100% cotton
   - Very slim, stretchy rib. Try one and check sleeve length, body length and movement. Only S shown, four left.
-- ✅🥉 **[WXM East Shore roll neck](https://allegro.pl/produkt/wxm-sweter-east-shore-czarny-golf-rozmiar-m-dc98d1cc-4ac0-42d6-b118-0cc1d1aa2280 "4 Dec 2026")** — 77 PLN · Black, M · **Ordered M** · 100% cotton, 190g/m²
-  - Poor fit in M. The S version is acceptable but still below silver.
-
-- ✅🥉 **Black cotton roll neck, S (Allegro; WXM-style)** — **77 PLN paid** · Black · **Ordered S** · 100% cotton advertised
-  - Better than M and wearable, but still bronze. Screenshot does not name a brand; verify whether this is the same WXM model.
+- ✅🥉 **[WXM East Shore roll neck, M](https://allegro.pl/produkt/wxm-sweter-east-shore-czarny-golf-rozmiar-m-dc98d1cc-4ac0-42d6-b118-0cc1d1aa2280 "4 Dec 2026")** — 77 PLN each · Black · **Ordered S and M** · 100% cotton, 190g/m²
+  - 🥉 **M** — terrible fit.
+  - 🥉 **[S](https://allegro.pl/oferta/golf-meski-100-bawelna-produkt-polski-czarny-rozmiar-s-13162268814 "10 Dec 2026")** — acceptable, better than M but below silver. The Allegro page identifies the same WXM East Shore model; 77 PLN paid.
 
 ### Jeans <a name="allegro-jeans"></a>
 
@@ -246,7 +243,7 @@ Unrated ✅ purchases stay without a medal.
 
 ### Shorts <a name="allegro-shorts"></a>
 
-- ✅🥇 **[Sweat shorts (Noviti, per garment label)](https://allegro.pl/produkt/krotkie-spodenki-dresowe-100-bawelna-klasyczne-szorty-meskie-bawelniane-m-ca74246c-6b85-4d5a-8b4f-116a8c53490d "2 Dec 2026")** — 49.90 PLN · Black, M · **Ordered M** · 100% cotton fabric, elastic waist and drawcord
+- ✅🥇 **[Sweat shorts (Noviti, per garment label)](https://allegro.pl/oferta/krotkie-spodenki-dresowe-100-bawelna-czarne-szorty-meskie-bawelniane-m-17490574560 "2 Dec 2026")** — 49.90 PLN · Black, M · **Ordered M** · 100% cotton fabric, elastic waist and drawcord
   - Excellent fit; slightly snug but comfortable and looks very good. Allegro KORCZI-SHOP purchase: 49.90 PLN (10 Dec 2026).
   - Noviti is the reported garment brand, not stated in the Allegro listing. Check the waistband elastic to verify the whole garment is natural.
 - **[Bermuda sweat shorts KS04-02 / KS04-2](https://allegro.pl/oferta/krotkie-spodenki-sportowe-dresowe-meskie-bawelniane-szorty-ks04-2-m-15932683817 "3 Dec 2026")** — 29.99 PLN · M · 100% cotton knit, 190g/m²
