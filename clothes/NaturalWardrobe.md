@@ -1,12 +1,12 @@
 # Natural wardrobe
 
-[Health Protocol](../README.md#natural-wardrobe) · [Tried on](#tried-on) · [Shops and prices](#table-of-contents) · [Legend](../README.md#legend)
+[Health Protocol](../README.md#natural-wardrobe) · [Tried on](#tried-on) · [Style](#style-direction) · [Outfits](#outfits-from-my-orders) · [Next additions](#next-additions) · [Shops and prices](#table-of-contents) · [Legend](../README.md#legend)
 
 I want **100% natural materials** in what I wear, right down to the pockets. Synthetic fabrics can [shed microplastics during wear and washing](https://www.eea.europa.eu/en/analysis/publications/microplastics-from-textiles-towards-a-circular-economy-for-textiles-in-europe), so I’m starting with the things I wash most often — T-shirts, underwear and gym kit.
 
 - 🗿 **Fit** — With a [105cm chest and 80.5cm waist](../results.md#body-measurements), I look for tees that hug my arms and taper at the waist. I like straight or wide-leg trousers with room through the thighs.
-- ❌️ **What I skip** — Even 2% elastane rules a piece out for me. I also skip polyester, nylon, acrylic and regenerated fibres such as viscose and lyocell.
-- ⚠️ **What I check** — Even the colour matters. These [UNIQLO jeans](#uniqlo-pockets) have cotton pockets in Natural and a polyester blend in black and blue. [Fibre labels can omit some trims](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32011R1007#page=21). For shoes, I check the insole, sole and glue separately.
+- ❌️ **What I skip** — Even 2% elastane rules a piece out for me. I also skip polyester, nylon, acrylic and regenerated fibres such as viscose, modal and lyocell. Blends of natural fibres, such as cotton + linen, are fine.
+- ⚠️ **What I check** — Include pockets, lining, cuffs, elastic and trims. These [UNIQLO jeans](#uniqlo-pockets) have cotton pockets in Natural and a polyester blend in black and blue. [Fibre labels can omit trims](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32011R1007#page=21); resolve missing composition before buying. For shoes, check the insole, sole and glue too.
 
 **My fit medals:** 🥇 excellent fit/look · 🥈 good with a small compromise · 🥉 weaker fit/feel. ✅ means ordered. Medals apply to the **exact colour and size tried**, not proof that all trims are natural. No medal means not rated yet.
 
@@ -18,24 +18,65 @@ I want **100% natural materials** in what I wear, right down to the pockets. Syn
 
 Unrated ✅ purchases stay without a medal.
 
+## Style direction
+
+**Fitted top, relaxed trousers, a visible waist and one interesting texture or colour.** Keep black, charcoal and white as the base; add ecru, chocolate or camel, with burgundy or olive as an accent.
+
+*Style edit: 14 December 2026. Inspiration: [COS AW26](https://www.cos.com/en-ww/features/collections/men-s-autumn-winter-2026-collection), [GQ, 6 October](https://www.gq-magazine.co.uk/article/autumn-winter-2026-menswear-trends) and [Esquire, 9 September](https://www.esquireme.com/style/7-mens-fall-winter-2026-2027-trends-to-know). Featured fabrics need their own checks.*
+
+| Direction | How I would wear it |
+| --- | --- |
+| **Texture up top** | Fitted cotton knit polo, ribbed tank or henley + plain loose trousers. Open the collar to vary the neckline. |
+| **Short outer layer** | Hip-length cotton denim jacket or overshirt over a fitted tee, with room for the base layer. |
+| **Clean denim** | Black, dark indigo or ecru with a relaxed straight leg. Use the distressed baggy pair for casual outfits. |
+| **Relaxed tailoring** | Pleated cotton, linen or wool trousers + tucked fitted polo or roll neck. Fitted waistband, roomy thighs. |
+| **One expressive piece** | A camel cardigan, burgundy knit, checked cotton overshirt or striped cotton rugby. Keep the other pieces plain. |
+
+### Fit that makes it work
+
+- **Tops:** fit shoulders and chest first, then waist and sleeves. Choose a tapered cut or take in the waist; avoid pulling buttons and hems that ride up.
+- **Lengths:** finish untucked tops around the waistband or upper hip; tuck longer ones. Hem trousers with the intended shoes so they skim them without dragging.
+- **Use my [try-on results](#tried-on):** start with black S in Stedman and B&C; try unrated orders before buying missing shapes.
+
 ## Outfits from my orders
 
-- **Everyday · 59.58 PLN** — [black Stedman fitted tee](#stedman-black) + [black Cropp baggy jeans](#cropp-jeans-black)
-- **Gym · 134.98 PLN** — [black Tezenis ribbed tank](#tezenis-black) + [grey Reserved loose sweatpants](#reserved-grey)
-- **Date night · 159.98 PLN** — [black Reserved turtleneck](#reserved-black) + [black Cropp straight-leg trousers](#cropp-trousers-black)
+*Clothing subtotals at recorded listing prices, excluding shoes, extra layers and delivery. These are not purchase totals or material approvals.*
+
+| Occasion | Combination | Styling detail | Subtotal |
+| --- | --- | --- | ---: |
+| **Everyday** | [Black Stedman fitted tee, S](#stedman-black) + [black Cropp straight-leg trousers](#cropp-trousers-black) | Tuck the tee lightly to show the waist. | 99.58 PLN |
+| **Weekend** | [Black Stedman fitted tee, S](#stedman-black) + [black Cropp distressed baggy jeans](#cropp-jeans-black) | Keep the top plain; shorten the long jeans if needed. | 59.58 PLN |
+| **Date night** | [Black Reserved turtleneck](#reserved-black) + [black Cropp straight-leg trousers](#cropp-trousers-black) | Close upper body, fuller leg and a clean hem. | 159.98 PLN |
+| **Warm travel / indoors** | [Black Tezenis ribbed tank](#tezenis-black) + [blue-striped Cropp trousers](#cropp-trousers-blue-stripe) | The stripe supplies the detail; add an open linen shirt for coverage. | 104.98 PLN |
+| **Gym / home** | [Black Tezenis ribbed tank](#tezenis-black) + [grey Reserved loose sweatpants](#reserved-grey) | Check squat and overhead movement; keep hems clear of equipment. | 134.98 PLN |
+
+## Next additions
+
+**Start with one new neckline and one layer.** Targets: 15–40 PLN for tees, 40–80 PLN for fitted tops, 50–120 PLN for trousers. Higher prices are optional upgrades; resolve each candidate's remaining material checks before buying.
+
+| Addition | Candidate · listed price | How I would use it |
+| --- | --- | --- |
+| **Warm neutral layer** | [Ochnik camel cardigan](#ochnik-cardigan) · 79.90 PLN | Over the white tee and black trousers for a warmer palette. |
+| **Henley** | [Ombre white cotton henley](#ombre-henley) · 84.49 PLN | Tucked into dark straight jeans. Regular cut: compare measurements before sizing down. |
+| **Textured polo** | [H&M slim knit polo](#hm-textured-polo) · 147.99 PLN | With black Cropp trousers for dates. Simpler budget option: [Reserved Pima](#reserved-polos), 59.99–65.99 PLN. |
+| **Denim layer** | [Jack & Jones cotton jacket](#jack-jones-denim) · 188.95 PLN | Open over a fitted tee and black trousers. Check the hem: the shop calls it mid-length. |
+| **Lighter trousers** | [UNIQLO E482874 in colour 30 Natural](#uniqlo-pockets) | Ecru with an existing black top. Cotton body and pockets; check Polish price and size stock. |
+| **Smarter trousers** | [COS charcoal wool pleats](#cos-wool-pleats) · 650 PLN | With the black roll neck for dressier dinners. Prefer a sale or fully labelled second-hand equivalent at this budget. |
+
+**Hot weather:** cotton tank + open linen shirt + loose linen/cotton trousers. **Cool weather:** henley + cardigan or wool overshirt + dark denim; add a natural-fabric coat outdoors. Simple canvas shoes or leather derbies/loafers suit these shapes, subject to the same material checks.
 
 ## Table of contents
 
 [A–C](#ac) · [D–H](#dh) · [I–M](#im) · [N–R](#nr) · [S–Z](#sz)
 
-*Catalogue prices and stock from 2–10 December 2026, including Galeria Bałtycka on 6 December; try-on notes added 14 December. Listing prices are per item or pack before delivery and import fees; paid prices are noted separately. Outfit totals use one of each at listed prices. ~ marks an [estimate in PLN](https://static.nbp.pl/dane/kursy/xml/a238z261208.xml).*
+*Each product link carries its snapshot date, from 2–14 December 2026; older entries retain their original price and stock information. Galeria Bałtycka observations are from 6 December; try-on notes added 14 December. Listing prices are per item or pack before delivery and import fees; paid prices are noted separately. ~ marks an [estimate in PLN](https://static.nbp.pl/dane/kursy/xml/a238z261208.xml).*
 
 ### A–C
 
 - [ABA Sport](#aba-sport) — 39.99 PLN · merino wool · hats
 - [ABOUT YOU](#about-you) — 74.93–125.30 PLN · cotton · [jeans](#about-you-jeans), [shorts](#about-you-shorts)
 - [AliExpress](#aliexpress) — [T-shirts](#aliexpress-t-shirts), [underwear](#aliexpress-underwear)
-- [Allegro](#allegro) — 7.99–169.86 PLN · cotton, leather · [T-shirts](#allegro-t-shirts), [tanks](#allegro-tanks), [long sleeves](#allegro-long-sleeves), [turtlenecks](#allegro-turtlenecks), [jeans](#allegro-jeans), [shorts](#allegro-shorts), [underwear](#allegro-underwear), [socks](#allegro-socks), [belts](#allegro-belts)
+- [Allegro](#allegro) — 7.99–169.86 PLN · cotton, leather · [T-shirts](#allegro-t-shirts), [tanks](#allegro-tanks), [long sleeves](#allegro-long-sleeves), [turtlenecks](#allegro-turtlenecks), [cardigans](#allegro-cardigans), [jeans](#allegro-jeans), [shorts](#allegro-shorts), [underwear](#allegro-underwear), [socks](#allegro-socks), [belts](#allegro-belts)
 - [Answear / Novesta](#answear--novesta) — 159.99 PLN · cotton · shoes
 - [Artcoll](#artcoll) — 228.60–278.10 PLN · merino wool · [T-shirts](#artcoll-t-shirts), [long sleeves](#artcoll-long-sleeves)
 - [ASKET](#asket) — ~221.91–1,065.17 PLN · cotton, merino, recycled wool · [T-shirts](#asket-t-shirts), [turtlenecks](#asket-turtlenecks), [sweaters](#asket-sweaters), [overshirts](#asket-overshirts)
@@ -73,7 +114,7 @@ Unrated ✅ purchases stay without a medal.
 - [Giacomo Conti](#giacomo-conti) — 99 PLN · cotton · shirts
 - [Grafihaft](#grafihaft) — 182.90–199.90 PLN · merino wool · [T-shirts](#grafihaft-t-shirts), [long sleeves](#grafihaft-long-sleeves)
 - [Harris Wharf London](#harris-wharf-london) — ~3,062.36 PLN · wool · coats
-- [H&M online](#hm-online) — 139.99–350 PLN · cotton, linen · [jeans](#hm-online-jeans), [trousers](#hm-online-trousers), [shorts](#hm-online-shorts)
+- [H&M online](#hm-online) — 139.99–350 PLN · cotton, linen · [polos](#hm-online-polos), [jeans](#hm-online-jeans), [trousers](#hm-online-trousers), [shorts](#hm-online-shorts)
 - [House](#house) — 39.99–119.99 PLN · cotton, linen · [jeans](#house-jeans), [trousers](#house-trousers), [shorts](#house-shorts)
 
 ### I–M
@@ -235,6 +276,11 @@ Unrated ✅ purchases stay without a medal.
 - ✅🥉 **[WXM East Shore roll neck, M](https://allegro.pl/produkt/wxm-sweter-east-shore-czarny-golf-rozmiar-m-dc98d1cc-4ac0-42d6-b118-0cc1d1aa2280 "4 Dec 2026")** — 77 PLN each · Black · **Ordered S and M** · 100% cotton, 190g/m²
   - 🥉 **M** — terrible fit.
   - 🥉 **[S](https://allegro.pl/oferta/golf-meski-100-bawelna-produkt-polski-czarny-rozmiar-s-13162268814 "10 Dec 2026")** — acceptable, better than M but below silver. The Allegro page identifies the same WXM East Shore model; 77 PLN paid.
+
+### Cardigans <a name="allegro-cardigans"></a>
+
+- <a name="ochnik-cardigan"></a>⚠️ **[Ochnik cardigan KARMT-0003A-1D(Z26)](https://allegro.pl/produkt/ochnik-bawelniany-kardigan-meski-w-kolorze-camelu-karmt-0003a-1d-z26-m-25af5bf4-a07c-4890-8ce1-fb7939ad3e22 "14 Dec 2026")** — 79.90 PLN · Camel · 100% cotton
+  - Official Ochnik store. Regular cut, V-neck, buttons and no pockets. M listed, with L/XL variants. Check flat chest width, length and the ribbed cuff/hem and trim materials before buying.
 
 ### Jeans <a name="allegro-jeans"></a>
 
@@ -432,8 +478,8 @@ Unrated ✅ purchases stay without a medal.
 
 - **[COS Fluid wide-leg trousers 1262170001](https://www.cos.com/pl-pl/men/menswear/trousers/relaxed-fit/wideleg/product/fluid-linen-wide-leg-trousers-black-1262170001 "2 Dec 2026")** — 500 PLN · Black · 70% linen, 30% recycled linen, 100% cotton pockets
   - Relaxed, straight leg with a zip and metal hook. EU 42–54. EU 48 has a 75.7cm inseam. Machine washable. Check the price and size availability.
-- **[COS pleated trousers 1304258001](https://www.cos.com/pl-pl/men/menswear/suits/trousers/product/pleated-wool-trousers-charcoal-1304258001 "2 Dec 2026")** — 650 PLN · Charcoal · 100% RWS wool, 100% cotton pocket lining
-  - Relaxed with pressed creases, zip and metal hook. EU 44–54. EU 48 has a 78.9cm inseam. Dry clean. Check stock at the sale price.
+- <a name="cos-wool-pleats"></a>⚠️ **[COS pleated trousers 1304258001](https://www.cos.com/pl-pl/men/menswear/suits/trousers/product/pleated-wool-trousers-charcoal-1304258001 "14 Dec 2026")** — 650 PLN · Charcoal · 100% RWS wool, 100% cotton pocket lining, excluding trims
+  - Relaxed with pressed creases, zip and metal hook. EU 44–54. EU 48 has a 78.9cm inseam. Dry clean. Confirm the excluded trims and size stock; an optional tailoring upgrade.
 
 ## Cottonique
 
@@ -477,7 +523,7 @@ Unrated ✅ purchases stay without a medal.
 
 ### Trousers <a name="cropp-trousers"></a>
 
-- ✅ **[Cropp baggy drawstring trousers 433FN-50X](https://www.cropp.com/pl/pl/spodnie-baggy-w-niebieskie-paski-433fn-50x "4 Dec 2026")** — 59.99 PLN · Blue stripes · **Ordered M** · 100% cotton
+- <a name="cropp-trousers-blue-stripe"></a>✅ **[Cropp baggy drawstring trousers 433FN-50X](https://www.cropp.com/pl/pl/spodnie-baggy-w-niebieskie-paski-433fn-50x "4 Dec 2026")** — 59.99 PLN · Blue stripes · **Ordered M** · 100% cotton
   - Flat waist × hips × inseam in cm — M 42.5 × 57 × 77, S 40 × 55 × 75.
 - **[Cropp baggy drawstring trousers 433FN-80X](https://www.cropp.com/pl/pl/spodnie-baggy-w-bezowe-paski-433fn-80x "4 Dec 2026")** — 39.99 PLN · Beige stripes · 100% cotton
   - Elastic waist. Try S for about 14cm spare at the hips. Flat waist × hips × inseam in cm — S 40 × 55 × 75, M 42.5 × 57 × 77.
@@ -650,6 +696,11 @@ Unrated ✅ purchases stay without a medal.
   - Boxy, mid-length, three buttons, notched lapels, raw edges and a back vent. IT52/XL corresponds to a 42in chest (about 106.7cm) on the body chart. Check garment width and stock in IT44–58. Expensive, with no temperature rating.
 
 ## H&M online
+
+### Polos <a name="hm-online-polos"></a>
+
+- <a name="hm-textured-polo"></a>⚠️ **[H&M textured Slim Fit polo 1319696001](https://www2.hm.com/pl_pl/productpage.1319696001.html "14 Dec 2026")** — 147.99 PLN · White / black · 100% cotton
+  - Slim, short sleeves, three-button neck and a textured knit with contrast edging. Check the ribbed collar/cuffs, trims and size stock. Try the cut before sizing down; the 190cm model wears L.
 
 ### Jeans <a name="hm-online-jeans"></a>
 
@@ -986,6 +1037,8 @@ Unrated ✅ purchases stay without a medal.
 
 ### Long sleeves <a name="ombre-long-sleeves"></a>
 
+- <a name="ombre-henley"></a>⚠️ **[Ombre Henley OM-LSCL-0138 V10](https://ombre.com/pl/p/1001846-bawelniany-longsleeve-meski-henley-z-zapieciem-na-trzy-guziki-bialy "14 Dec 2026")** — 84.49 PLN · White · 100% cotton
+  - Regular cut, three-button neck, plain cuffs without ribbing. Flat chest × length in cm — S 49 × 70, M 52 × 72, L 54 × 74 (±2cm). Compare M/L with a well-fitting top. S–XXL listed. Confirm the decorative placket and button materials.
 - **[Ombre waffle long sleeve OM-LSCL-0109 V8](https://ombre.com/pl/p/133534-longsleeve-meski-bawelniany-o-waflowym-splocie-z-kieszonka-niebieski-denim "4 Dec 2026")** — 49.99 PLN · Denim blue · 100% cotton
   - Classic cut. S measures 52cm across the chest and 67cm long, M 53cm and 69cm. Check how the 76cm sleeve was measured. S and L–XXL selectable, M may be sold out.
 
@@ -1260,7 +1313,7 @@ Unrated ✅ purchases stay without a medal.
 
 ### Jeans <a name="uniqlo-jeans"></a>
 
-- <a name="uniqlo-pockets"></a>**[UNIQLO wide tapered jeans E482874](https://www.uniqlo.com/eu-pl/en/products/E482874-000/00 "2 Dec 2026")** — Natural 30 only · 100% cotton body and pockets
+- <a name="uniqlo-pockets"></a>**[UNIQLO wide tapered jeans E482874](https://www.uniqlo.com/eu-pl/en/products/E482874-000/00 "14 Dec 2026 · composition; price and stock not shown")** — Colour 30 Natural only · 100% cotton body and pockets
   - Wide curved leg tapering at the ankle, waists 28–40in. Skip Black 09 and Blue 67 with 65% polyester and 35% cotton pocket linings.
 
 ### Trousers <a name="uniqlo-trousers"></a>
@@ -1367,8 +1420,8 @@ Unrated ✅ purchases stay without a medal.
 
 - ⚠️ **[Bershka hooded denim jacket BEJ22T0RZ-Q11](https://www.zalando.pl/bershka-kurtka-jeansowa-black-bej22t0rz-q11.html "2 Dec 2026")** — 179 PLN · Black, white back print, S selected · 100% cotton shell and lining
   - Skip the loose cut. The waistband elastic, zip tape and print materials are unclear. Prefer the regular Jack & Jones jacket.
-- **[Jack & Jones denim jacket JA222T273-K11](https://www.zalando.pl/jack-and-jones-kurtka-jeansowa-blue-denim-ja222t273-k11.html "2 Dec 2026")** — 188.95 PLN · Blue denim · 100% cotton shell and lining
-  - Straight, mid-length, buttoned and uninsulated. Compare chest and shoulder measurements in M and L, allowing room for layers. Regular price 269.99 PLN, previous 30-day price 215.95 PLN.
+- <a name="jack-jones-denim"></a>**[Jack & Jones denim jacket JA222T273-K11](https://www.zalando.pl/jack-and-jones-kurtka-jeansowa-blue-denim-ja222t273-k11.html "14 Dec 2026")** — 188.95 PLN · Blue denim · 100% cotton shell and lining
+  - Straight, mid-length and buttoned. Compare chest, shoulder and hem measurements in M and L, allowing room for layers; confirm remaining trims. Regular price 269.99 PLN, previous 30-day price 215.95 PLN. Check size stock.
 
 ## Zara
 
