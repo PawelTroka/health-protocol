@@ -1,6 +1,6 @@
 # Natural wardrobe
 
-[Health Protocol](../README.md#natural-wardrobe) · [Tried on](#tried-on) · [Style](#style-direction) · [Outfits](#outfits-from-my-orders) · [Next additions](#next-additions) · [Shops and prices](#table-of-contents) · [Legend](../README.md#legend)
+[Health Protocol](../README.md#natural-wardrobe) · [Tried on](#tried-on) · [Style](#style-direction) · [Outfits](#outfits-from-my-orders) · [My shoes](#footwear-from-my-orders) · [Next additions](#next-additions) · [Shops and prices](#table-of-contents) · [Legend](../README.md#legend)
 
 I want **100% natural materials** in what I wear, right down to the pockets. Synthetic fabrics can [shed microplastics during wear and washing](https://www.eea.europa.eu/en/analysis/publications/microplastics-from-textiles-towards-a-circular-economy-for-textiles-in-europe), so I’m starting with the things I wash most often — T-shirts, underwear and gym kit.
 
@@ -49,6 +49,27 @@ Unrated ✅ purchases stay without a medal.
 | **Date night** | [Black Reserved turtleneck](#reserved-black) + [black Cropp straight-leg trousers](#cropp-trousers-black) | Close upper body, fuller leg and a clean hem. | 159.98 PLN |
 | **Warm travel / indoors** | [Black Tezenis ribbed tank](#tezenis-black) + [blue-striped Cropp trousers](#cropp-trousers-blue-stripe) | The stripe supplies the detail; add an open linen shirt for coverage. | 104.98 PLN |
 | **Gym / home** | [Black Tezenis ribbed tank](#tezenis-black) + [grey Reserved loose sweatpants](#reserved-grey) | Check squat and overhead movement; keep hems clear of equipment. | 134.98 PLN |
+
+## Footwear from my orders
+
+These are purchase records, with current availability stated separately. The photos are **official model photos**, not photos of my own worn pairs. Check an older pair's label and condition before packing it.
+
+**Material exceptions:** these shoes remain in my inventory even though none is verified as 100% natural throughout. Faretti lists leather uppers and rubber soles, but does not identify the rubber formulation, concealed lift, adhesives or every trim. Dante and Serafino also have an unspecified textile lining; Engelberto's patent coating is unspecified. The product pages below provide the component descriptions checked on 14 December 2026.
+
+| Photo | Confirmed model and size | Purchase record and availability | Components listed by Faretti | Where I would use it |
+| --- | --- | --- | --- | --- |
+| <a href="https://faretti.pl/products/buty-podwyzszajace-dante-7-cm"><img src="assets/wardrobe/faretti-dante.jpg" alt="Faretti Dante white lace-up sneaker with a thick sole" width="120"></a> | <a id="faretti-dante"></a>**[Dante +7 cm](https://faretti.pl/products/buty-podwyzszajace-dante-7-cm?variant=53212014772490)** · white · EU 42 | ✅ One pair ordered **20 November 2024**, another **29 November 2024**. Historical purchases; confirm which pair is still in use. | Cow-leather upper; **textile lining, fibre unspecified**; leather insole; rubber sole. | Paved city outings, cafés and casual dinners with fitted tees and loose trousers. Use for longer days only after a comparable comfort test. |
+| <a href="https://faretti.pl/products/buty-podwyzszajace-serafino-7-cm"><img src="assets/wardrobe/faretti-serafino.jpg" alt="Faretti Serafino white low-top leather sneaker" width="120"></a> | <a id="faretti-serafino"></a>**[Serafino +7 cm](https://faretti.pl/products/buty-podwyzszajace-serafino-7-cm?variant=53212021522698)** · white · EU 42 | ✅ **One pair ordered 14 December 2026; awaiting shipment.** Merchandise 494.10 PLN after discount, plus 15.00 PLN delivery. Add to usable fits after arrival and a try-on. | Cow-leather upper; **textile lining, fibre unspecified**; leather insole; rubber sole. | Clean white-sneaker option for the city, travel photos and casual dinners once received. |
+| <a href="https://faretti.pl/products/buty-podwyzszajace-engelberto-7-cm"><img src="assets/wardrobe/faretti-engelberto.jpg" alt="Faretti Engelberto black patent leather formal lace-up shoe" width="120"></a> | <a id="faretti-engelberto"></a>**[Engelberto +7 cm](https://faretti.pl/products/buty-podwyzszajace-engelberto-7-cm?variant=53211963130122)** · black patent · EU 42 | ✅ Ordered **5 October 2022**. Historical purchase; confirm current condition. | Cow-leather upper; leather lining and insole; rubber sole. Patent finish composition not specified. | Formal events and dressier dinners with a shirt or black roll neck and tailored-looking trousers. Shiny low dress shoe. |
+| <a href="https://faretti.pl/products/buty-podwyzszajace-arturo-8-cm"><img src="assets/wardrobe/faretti-arturo.jpg" alt="Faretti Arturo white textured leather sneaker with black sole trim" width="120"></a> | <a id="faretti-arturo"></a>**[Arturo +8 cm](https://faretti.pl/products/buty-podwyzszajace-arturo-8-cm?variant=53211988918538)** · white · EU 42 | ✅ Ordered **1 August 2022**. Historical purchase; confirm current condition and possession. | Calf-leather upper; leather lining and insole; rubber sole. | Casual city outfits: let the embossed texture and black sole trim supply the detail, with a plain black or white top. |
+| Exact model image still to verify. | <a id="faretti-nico"></a>**Nico +7 cm** · EU 42 | ✅ One pair ordered **29 November 2024**. The order confirms the model and size. Colour, components, current possession and matching photo still need confirmation. | Not verified. | Keep in the inventory; do not assign it to a colour-specific outfit until identified. |
+| <a href="https://faretti.pl/products/buty-podwyzszajace-enrico-7-cm"><img src="assets/wardrobe/faretti-enrico.jpg" alt="Faretti Enrico white perforated leather sneaker, retained here as a historical purchase" width="120"></a> | <a id="faretti-enrico"></a>**[Enrico +7 cm](https://faretti.pl/products/buty-podwyzszajace-enrico-7-cm?variant=53211987083530)** · white · EU 42 | ✅ Purchases on **1 and 16 August 2022**. The 16 August pair was reported **lost in October 2024**. Status of the earlier pair is unconfirmed. **Unavailable for packing until a pair is physically confirmed.** | Current model: cow-leather upper; leather lining and insole; rubber sole. | Purchase history only; excluded from the ready-to-wear fits. |
+
+**Other purchase history:** a black Adidas running pair was also reported lost in October 2024. The exact model and size are not verified, so it has no substitute image and is not counted as current sports equipment.
+
+**Travel shoe check:** the confirmed Faretti designs are city or formal styling options. Their appearance and “sportowe” shop category do not establish trail grip, wet-rock grip or running suitability. For long walking days, wear a pair already comfortable on a comparable walk. For hiking, slippery coastal paths, water activities and gym sessions, use footwear selected for that activity; a currently available pair for those roles still needs to be identified.
+
+**Allegro and other stores:** the accessible purchase records did not establish exact additional shoe models. Add those after matching the order name, size and photo; avoid filling this gap with a visually similar listing.
 
 ## Next additions
 
@@ -110,6 +131,7 @@ Unrated ✅ purchases stay without a medal.
 - [Eltom](#eltom) — 8.99–11.99 PLN · cotton · socks
 - [Ethletic](#ethletic) — ~332.42 PLN · cotton, rubber · shoes
 - [Ethletic outlet](#ethletic-outlet) — shoes
+- [Faretti](#footwear-from-my-orders) — my ordered shoes · EU 42 · leather, with material exceptions
 - [Foster Natur](#foster-natur) — ~975.96 PLN · merino wool · jackets
 - [Fruty.pl](#frutypl) — 23.90 PLN · V-necks
 - [GATE](#gate) — 76.49 PLN · cotton · jeans
