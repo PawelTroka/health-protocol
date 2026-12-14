@@ -24,3 +24,14 @@ Unedited manufacturer/retailer images, checked 14 December 2026. Copyright remai
 | [reserved-sweats-black.jpg](reserved-sweats-black.jpg) | [Reserved loose sweatpants 556HM-99X](https://www.reserved.com/pl/pl/spodnie-loose-fit-556hm-99x) | [Source image](https://static.reserved.com/media/catalog/product/cache/850/a4e40ebdc3e371adff845072e1c73f37/5/5/556HM-99X-002-1-1254664.jpg) |
 | [tezenis-black.jpg](tezenis-black.jpg) | [Tezenis ribbed tank 2MS22A](https://www.tezenis.com/pl/product/m%C4%99ski_podkoszulek_na_szerokich_rami%C4%85czkach_z_pr%C4%85%C5%BCkowanej_bawe%C5%82ny-2MS22A_color_019.html) | [Source image](https://www.tezenis.com/dw/image/v2/BCXQ_PRD/on/demandware.static/-/Sites-TEZ_EC_COM/default/dwa5ae3720/images/2MS22A019-M.jpg?sfrm=jpeg&sw=600) |
 | [wolczanka-white.webp](wolczanka-white.webp) | [Wólczanka Tacito diagonal slim shirt WS26WL6158](https://wolczanka.pl/biala-koszula-dlugi-rekaw-wolczanka-65936-1) | [Source image](https://wolczanka.pl/mis/b/biala-koszula-dlugi-rekaw-wolczanka-258672.webp) |
+
+## Footwear
+
+Current official model photographs; older purchases can differ in production details.
+
+| File | Product / retailer | Original photo |
+| --- | --- | --- |
+| [faretti-serafino.jpg](faretti-serafino.jpg) | [Faretti Serafino](https://faretti.pl/products/buty-podwyzszajace-serafino-7-cm) | [Source image](https://cdn.shopify.com/s/files/1/0951/6217/1658/files/3655.jpg?v=1781542738) |
+| [faretti-dante.jpg](faretti-dante.jpg) | [Faretti Dante](https://faretti.pl/products/buty-podwyzszajace-dante-7-cm) | [Source image](https://cdn.shopify.com/s/files/1/0951/6217/1658/files/3412.jpg?v=1781542681) |
+| [faretti-engelberto.jpg](faretti-engelberto.jpg) | [Faretti Engelberto](https://faretti.pl/products/buty-podwyzszajace-engelberto-7-cm) | [Source image](https://cdn.shopify.com/s/files/1/0951/6217/1658/files/237.jpg?v=1781542335) |
+| [faretti-arturo.jpg](faretti-arturo.jpg) | [Faretti Arturo](https://faretti.pl/products/buty-podwyzszajace-arturo-8-cm) | [Source image](https://cdn.shopify.com/s/files/1/0951/6217/1658/files/2091.jpg?v=1781542476) |
