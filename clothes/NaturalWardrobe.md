@@ -1,6 +1,6 @@
 # Natural wardrobe
 
-[Health Protocol](../README.md#natural-wardrobe) · [Tried on](#tried-on) · [Style](#style-direction) · [Outfits](#outfits-from-my-orders) · [My shoes](#footwear-from-my-orders) · [Next additions](#next-additions) · [Shops and prices](#table-of-contents) · [Legend](../README.md#legend)
+[Health Protocol](../README.md#natural-wardrobe) · [Tried on](#tried-on) · [Style](#style-direction) · [Outfits](#outfits-from-my-orders) · [My shoes](#footwear-from-my-orders) · [Underwear / socks](#underwear-and-sock-fit) · [Next additions](#next-additions) · [Shops and prices](#table-of-contents) · [Legend](../README.md#legend)
 
 I want **100% natural materials** in what I wear, right down to the pockets. Synthetic fabrics can [shed microplastics during wear and washing](https://www.eea.europa.eu/en/analysis/publications/microplastics-from-textiles-towards-a-circular-economy-for-textiles-in-europe), so I’m starting with the things I wash most often — T-shirts, underwear and gym kit.
 
@@ -71,6 +71,26 @@ These are purchase records, with current availability stated separately. The pho
 
 **Allegro and other stores:** the accessible purchase records did not establish exact additional shoe models. Add those after matching the order name, size and photo; avoid filling this gap with a visually similar listing.
 
+## Underwear and sock fit
+
+My Calvin Klein XL underwear is becoming loose. **L is the next size to try in the same model**, after checking its label and size chart. Other brands use different measurements: choose by the chart for that exact cut, then test one pair or the smallest pack before replacing the whole rotation. The waistband should stay put while sitting and walking, with enough room at the leg opening to move comfortably.
+
+For underwear, keep **fabric composition and component composition** separate: a 100% cotton body can still have a synthetic waistband or sewing thread. The closest new option with individually specified cotton components is the [Cottonique drawstring hipster](#cottonique-underwear). For socks, start with [Eltom](#eltom) for value, or [Grödo/Hirsch Natur](#werner-natur) when an explicitly elastic-free cuff is the priority. Pick a sock size by the shoe/foot chart, then check heel placement and available room in the actual shoes.
+
+### Size comparison
+
+This comparison uses the existing approximate **80.5 cm waist / 96 cm fullest hip** measurements as a starting point. Re-measure at the exact position required by each chart.
+
+| Product | Published measurement | Useful starting point |
+| --- | --- | --- |
+| Cottonique hipster | [Body waist](https://cottonique.com/pages/sizing-guide): M 81.3–86.4 cm; L 91.4–96.5 cm | Compare M near its lower boundary; L is considerably larger than the current waist measurement. |
+| Rawganique BRAHMS | [Body waist](https://rawganique.com/products/elastic-free-organic-prima-cotton-knit-boxers-brahms): S 71.1–81.3 cm; M 81.3–88.9 cm | S at the upper boundary, subject to hip/thigh room. Its cut remains loose. |
+| Rawganique BUXTON | [Garment dimensions](https://rawganique.com/products/elastic-free-100-organic-cotton-twill-drawstring-boxers-buxton): S waist 75.7 cm relaxed / 99.1 cm extended; hips 106.2 cm | S is the first loose-fit comparison. These are garment dimensions, not a body-size range. |
+| CEDR black boxer | [Hip-bone circumference where the waistband sits](https://cedrclothing.com/products/organic-cotton-black-boxer): S 79–83, M 83–87, L 87–91 cm | Measure this position first; neither natural waist nor fullest hip can be substituted. |
+| Atlantic classic briefs | [Body waist/hips](https://www.atlantic.pl/content/8-tabele-rozmiarow): S 78–81 / 94–97; M 82–85 / 98–101; L 86–89 / 102–105 cm | S matches the recorded measurements; a sale with only M/L is not a reason to buy L. |
+
+*New foreign-currency prices use [NBP rates for 14 December 2026](https://api.nbp.pl/api/exchangerates/tables/a/2026-12-14/?format=json): USD 4.1458 PLN; EUR 4.4621 PLN. Delivery and checkout adjustments are extra. Existing entries retain their original price dates.*
+
 ## Next additions
 
 **Start with one new neckline and one layer.** Targets: 15–40 PLN for tees, 40–80 PLN for fitted tops, 50–120 PLN for trousers. Higher prices are optional upgrades; resolve each candidate's remaining material checks before buying.
@@ -111,10 +131,11 @@ These are purchase records, with current availability stated separately. The pho
 - [Bytom](#bytom) — 79.99 PLN · cotton · shirts
 - [C&A](#ca) — 119.99 PLN · cotton · tanks
 - [Catherin.pl](#catherinpl) — 29.99–55.99 PLN · cotton · [T-shirts](#catherinpl-t-shirts), [tanks](#catherinpl-tanks), [long sleeves](#catherinpl-long-sleeves)
+- [CEDR](#cedr) — ~124.37 PLN · cotton, natural rubber · underwear
 - [Colorful Standard](#colorful-standard) — ~355.06 PLN · cotton · hoodies
 - [Cornette](#cornette) — from 47 PLN · cotton · underwear
 - [COS](#cos) — 500–650 PLN · wool, linen · trousers
-- [Cottonique](#cottonique) — ~94.10–143.20 PLN · cotton · [underwear](#cottonique-underwear), [socks](#cottonique-socks)
+- [Cottonique](#cottonique) — ~94.10–165.83 PLN · cotton · [underwear](#cottonique-underwear), [socks](#cottonique-socks)
 - [CottonMania](#cottonmania) — 36.85 PLN · cotton · polos
 - [Cropp](#cropp) — 29.99–99.99 PLN · cotton · [jeans](#cropp-jeans), [trousers](#cropp-trousers)
 - [CzystaBawełna](#czystabawełna) — 36.50 PLN · cotton · V-necks
@@ -176,7 +197,7 @@ These are purchase records, with current availability stated separately. The pho
 - [Primas](#primas) — 12.99 PLN · cotton · tanks
 - [Propom.pl](#propompl) — 20.20–58.60 PLN · cotton · [long sleeves](#propompl-long-sleeves), [polos](#propompl-polos)
 - [Protexor](#protexor) — 17.54 PLN · cotton · T-shirts
-- [Rawganique](#rawganique) — ~77.53–486.86 PLN · cotton, linen, merino, rubber · [hoodies](#rawganique-hoodies), [sweatpants](#rawganique-sweatpants), [shorts](#rawganique-shorts), [loungewear](#rawganique-loungewear), [socks](#rawganique-socks), [shoes](#rawganique-shoes)
+- [Rawganique](#rawganique) — ~77.53–486.86 PLN · cotton, linen, merino, rubber · [hoodies](#rawganique-hoodies), [sweatpants](#rawganique-sweatpants), [shorts](#rawganique-shorts), [loungewear](#rawganique-loungewear), [underwear](#rawganique-underwear), [socks](#rawganique-socks), [shoes](#rawganique-shoes)
 - [Reserved](#reserved) — 59.99–89.99 PLN · cotton · [polos](#reserved-polos), [turtlenecks](#reserved-turtlenecks), [sweatpants](#reserved-sweatpants)
 - [RockPoint](#rockpoint) — 299.95 PLN · merino wool · T-shirts
 - [Rovicky](#rovicky) — 33.99 PLN · leather · belts
@@ -193,6 +214,7 @@ These are purchase records, with current availability stated separately. The pho
 - [Vistula](#vistula) — 79.99–99.99 PLN · cotton · shirts
 - [Wadima](#wadima) — 42.99–68.99 PLN · cotton · [tanks](#wadima-tanks), [long sleeves](#wadima-long-sleeves)
 - [Wasserman](#wasserman) — 56.86 PLN · cotton · long sleeves
+- [Werner Natur](#werner-natur) — ~51.31–72.29 PLN · cotton, wool · socks
 - [Willsoor](#willsoor) — 99 PLN · linen · shirts
 - [Wojas](#wojas) — 99 PLN · leather · belts
 - [Wólczanka](#wólczanka) — 149.99–199.99 PLN · cotton · shirts
@@ -547,6 +569,14 @@ These are purchase records, with current availability stated separately. The pho
   <br><a href="https://catherin.pl/koszulka-szata-artur-dl-r-bialy-m-3xl"><img src="assets/wardrobe/catalog-65-54612584.jpg" height="90" alt="Szata Artur long sleeve — white"></a>
   - Fitted with no side seams. M–3XL. Low stock, dispatch within 24 hours.
 
+## CEDR
+
+### Underwear
+
+- ⚠️ **[CEDR Organic Cotton Black Boxer](https://cedrclothing.com/products/organic-cotton-black-boxer "14 Dec 2026 · 30 USD")** — ~124.37 PLN · Black · 100% organic-cotton body, 180 g/m²; cotton-covered natural-rubber waistband
+  <br><a href="https://cedrclothing.com/products/organic-cotton-black-boxer"><img src="assets/wardrobe/cedr-black-boxer.jpg" height="90" alt="CEDR Organic Cotton Black Boxer — Black"></a>
+  - Fitted trunk, SKU family **M-OC-BLACK-BOXER** with the size suffix. **Confirm seam thread and heat-printed label composition** before treating the whole garment as compliant; the cotton embroidery statement only describes the logo. S–XXL listed. The chart measures around the **hip bones where the waistband sits**: S 79–83 cm, M 83–87 cm, L 87–91 cm. Measure there before choosing a size. Europe delivery offered; checkout sets shipping.
+
 ## Colorful Standard
 
 ### Hoodies
@@ -577,6 +607,13 @@ These are purchase records, with current availability stated separately. The pho
 ## Cottonique
 
 ### Underwear <a name="cottonique-underwear"></a>
+
+- **[Cottonique drawstring hipster briefs, 2-pack](https://cottonique.com/products/mens-elastic-free-drawstring-hipster-brief-2-pack-colored?variant=47625292349682 "14 Dec 2026 · sale 32 USD / 2 pairs")** — ~132.67 PLN / pack, ~66.33 PLN each · Melange Black · 100% organic-cotton rib, 180 g/m²; cotton sewing thread, cotton drawstring and woven cotton label; no waist or leg elastic
+  <br><a href="https://cottonique.com/products/mens-elastic-free-drawstring-hipster-brief-2-pack-colored?variant=47625292349682"><img src="assets/wardrobe/cottonique-drawstring-hipster-melange-black.jpg" height="90" alt="Cottonique drawstring hipster briefs, 2-pack — Melange Black"></a>
+  - **First fitted cotton trial.** M SKU **M27742MBKM**, in stock; S–XL in stock when checked. Manufacturer waist chart: M 81.3–86.4 cm, L 91.4–96.5 cm. Check the waist position and try one pack. Sale price is lower than the regular 40 USD pack; international shipping/checkout costs apply.
+- **[Cottonique drawstring hipster briefs, 2-pack](https://cottonique.com/products/mens-drawstring-hipster-brief-2-pack "14 Dec 2026 · 40 USD / 2 pairs")** — ~165.83 PLN / pack, ~82.92 PLN each · Natural, undyed · Same elastic-free cotton construction, including thread, drawstring and label
+  <br><a href="https://cottonique.com/products/mens-drawstring-hipster-brief-2-pack"><img src="assets/wardrobe/cottonique-drawstring-hipster-natural.jpg" height="90" alt="Cottonique drawstring hipster briefs, 2-pack — Natural, undyed"></a>
+  - **Restock watch:** S, M and L were out of stock; only XL was available. M SKU **M27742NBCM** uses the same waist chart. Wait for the appropriate size rather than buying the remaining XL.
 
 - **[Cottonique woven drawstring boxers](https://cottonique.com/products/men-s-drawstring-woven-boxer-shorts "2 Dec 2026 · 30 USD")** — ~122.74 PLN · Natural, undyed · 100% organic cotton, 114g/m². Cotton thread, drawstring and label, wooden button
   <br><a href="https://cottonique.com/products/men-s-drawstring-woven-boxer-shorts"><img src="https://cottonique.com/cdn/shop/files/7749_Front.png?v=1795515918" height="90" alt="Cottonique woven drawstring boxers"></a>
@@ -751,12 +788,20 @@ These are purchase records, with current availability stated separately. The pho
 
 ### Socks
 
-- **[Eltom trainer socks 357](https://www.skarpety-eltom.pl/pl/p/Stopki-meskie-100-bawelny-czarne/357 "10 Dec 2026")** — 8.99 PLN · Black · 100% combed cotton
-  <br><a href="https://www.skarpety-eltom.pl/pl/p/Stopki-meskie-100-bawelny-czarne/357"><img src="https://www.skarpety-eltom.pl/environment/cache/images/productGfx_3596_500_500/miniaturaczarne.webp" height="90" alt="Eltom trainer socks 357"></a>
-  - Low cut. Dispatch within 24 hours.
-- **[Eltom soft-cuff socks 381](https://www.skarpety-eltom.pl/pl/p/Skarpety-meskie-100-bawelny-bezuciskowe-czarne/381 "10 Dec 2026")** — 11.99 PLN · Black · 100% combed cotton
-  <br><a href="https://www.skarpety-eltom.pl/pl/p/Skarpety-meskie-100-bawelny-bezuciskowe-czarne/381"><img src="https://www.skarpety-eltom.pl/environment/cache/images/productGfx_3316_500_500/czarny.webp" height="90" alt="Eltom soft-cuff socks 381"></a>
-  - Ribbed leg with a wide, gentle cuff. Dispatch within 24 hours.
+- **[Eltom trainer socks 357](https://www.skarpety-eltom.pl/pl/p/Stopki-meskie-100-bawelny-czarne/357 "14 Dec 2026")** — **8.99 PLN / pair** · Black · SKU **e39_czarny** · 100% combed cotton
+  <br><a href="https://www.skarpety-eltom.pl/pl/p/Stopki-meskie-100-bawelny-czarne/357"><img src="assets/wardrobe/eltom-trainer-black.jpg" height="90" alt="Eltom trainer socks357 — Black"></a>
+  - Low ankle cut, flat rosso toe seam and soft cuff; for sneakers and warm city days. Compare 42–44 if the shoe size is EU 42; confirm fit in the actual shoes before buying a batch.
+- **[Eltom soft-cuff socks 381](https://www.skarpety-eltom.pl/pl/p/Skarpety-meskie-100-bawelny-bezuciskowe-czarne/381 "14 Dec 2026")** — **11.99 PLN / pair** · Black · SKU **e13-czarny** · 100% combed cotton
+  <br><a href="https://www.skarpety-eltom.pl/pl/p/Skarpety-meskie-100-bawelny-bezuciskowe-czarne/381"><img src="assets/wardrobe/eltom-crew-black.webp" height="90" alt="Eltom soft-cuff socks381 — Black"></a>
+  - Longer ribbed cuff and flat rosso toe seam; useful with black shoes, boots and trousers. Compare 42–44 for EU 42.
+- **[Eltom cotton socks 379](https://www.skarpety-eltom.pl/pl/p/Skarpetki%2C-skarpety-meskie-100-bawelny-biale/379 "14 Dec 2026")** — **11.99 PLN / pair** · White · SKU **e12-biały** · 100% combed cotton
+  <br><a href="https://www.skarpety-eltom.pl/pl/p/Skarpetki%2C-skarpety-meskie-100-bawelny-biale/379"><img src="assets/wardrobe/eltom-crew-white.webp" height="90" alt="Eltom cotton socks379 — White"></a>
+  - Plain white crew for white sneakers and casual trousers. Flat rosso toe seam. Compare 42–44 for EU 42.
+- **[Eltom soft-cuff socks 382](https://www.skarpety-eltom.pl/pl/p/Skarpety-meskie-100-bawelny-bezuciskowe-grafitowe/382 "14 Dec 2026")** — **11.99 PLN / pair** · Graphite · SKU **e13-grafit** · 100% combed cotton
+  <br><a href="https://www.skarpety-eltom.pl/pl/p/Skarpety-meskie-100-bawelny-bezuciskowe-grafitowe/382"><img src="assets/wardrobe/eltom-crew-graphite.png" height="90" alt="Eltom soft-cuff socks382 — Graphite"></a>
+  - A softer colour transition between gray trousers and dark shoes. Longer ribbed cuff, flat rosso toe seam; compare 42–44 for EU 42.
+
+Eltom states that this [100% cotton collection excludes polyamide and elastane](https://www.skarpety-eltom.pl/pl/c/Skarpetki-100-bawelny/90). The pages do not separately itemize seam thread. Prices are per pair, with Polish delivery extra.
 
 ## Ethletic
 
@@ -1375,6 +1420,18 @@ These are purchase records, with current availability stated separately. The pho
   <br><a href="https://rawganique.com/collections/mens-organic-pants/products/organic-linen-lounge-pants-unisex"><img src="https://rawganique.com/cdn/shop/files/san-diego-brad-tank-20231027-DSCF3682-2bcombo_grande.jpg?v=1778526784" height="90" alt="Rawganique SAN DIEGO lounge trousers"></a>
   - Relaxed taper, drawstring and two side pockets. S measures about 78.2–95cm around the waist, 107.2cm around the hips and 71.4cm inside leg. Likely cropped at 180cm. S–XL listed. Contains latex. Avoid tumble drying to limit shrinkage.
 
+### Underwear <a name="rawganique-underwear"></a>
+
+- **[Rawganique BUXTON drawstring boxers](https://rawganique.com/products/elastic-free-100-organic-cotton-twill-drawstring-boxers-buxton?variant=36200426832039 "14 Dec 2026 · 38.95 USD")** — ~161.48 PLN · **Natural V2**, S SKU **RG808-OC-0001** · Organic-cotton twill, cotton thread and drawstring, tagua-nut button; no elastic
+  <br><a href="https://rawganique.com/products/elastic-free-100-organic-cotton-twill-drawstring-boxers-buxton?variant=36200426832039"><img src="assets/wardrobe/rawganique-buxton-natural-v2.jpg" height="90" alt="Rawganique BUXTON drawstring boxers, Natural V2 — Natural V2"></a>
+  - Loose, substantial sleep/lounge option. S–XXL listed; the quoted S–XL price rises for XXL. S garment waist is 75.7 cm relaxed / 99.1 cm extended, with 106.2 cm hips. Choose the stated **V2** version; the discounted Indigo V1 is a different construction. Import delivery and the shop's no-underwear-returns policy make a size check worthwhile.
+- ⚠️ **[Rawganique BRAHMS drawstring knit boxers](https://rawganique.com/products/elastic-free-organic-prima-cotton-knit-boxers-brahms "14 Dec 2026 · 38.95 USD")** — ~161.48 PLN · Natural, Regular leg · 100% organic-cotton jersey, 190 g/m², cotton tie and natural nut buttons
+  <br><a href="https://rawganique.com/products/elastic-free-organic-prima-cotton-knit-boxers-brahms"><img src="assets/wardrobe/rawganique-brahms-natural.jpg" height="90" alt="Rawganique BRAHMS drawstring knit boxers — Natural / Regular"></a>
+  - Loose knit alternative with a gusset. **Require current cotton-thread/cotton-label stock:** the page still warns that some colours can contain older cotton-covered polyester thread/labels. S body waist 71.1–81.3 cm; M 81.3–88.9 cm. The quoted Natural Regular S–XL price rises for XXL and longer legs.
+- **[Rawganique PICASSO light merino boxer briefs](https://rawganique.com/products/organic-merino-wool-boxers?variant=45274681868518 "14 Dec 2026 · 59.95 USD")** — ~248.54 PLN · Arctic Charcoal, S SKU **RG7593-AC-S** · Organic-merino body, cotton sewing thread, cotton/natural-rubber waistband and wool drawstring
+  <br><a href="https://rawganique.com/products/organic-merino-wool-boxers?variant=45274681868518"><img src="assets/wardrobe/rawganique-picasso-arctic-charcoal.jpg" height="90" alt="Rawganique PICASSO light merino boxer briefs — Arctic Charcoal"></a>
+  - Premium merino alternative; **contains natural latex**, rather than being elastic-free. Compare S laid-flat dimensions with a comfortable pair: relaxed waist 38.5 cm, extended waist 48 cm, hips 48 cm. S–XL listed. Gentle wash and dry flat; no tumble dryer. The page describes the label as cotton in one paragraph and cork in another, so confirm the current version.
+
 ### Socks <a name="rawganique-socks"></a>
 
 - **[Rawganique HARTFORD socks](https://rawganique.com/products/hartford-100-organic-merino-wool-socks-elastic-free-latex-free-no-polyester "2 Dec 2026 · 25.95 USD")** — ~106.17 PLN · Charcoal, Shadow Gray, Deep Blue, undyed Snow and more · 100% organic merino, two-ply, no elastic, synthetic reinforcement or superwash treatment
@@ -1620,6 +1677,19 @@ These are purchase records, with current availability stated separately. The pho
 - **[Key ribbed long sleeve MVD 012](https://www.wasserman.eu/pl/p/koszulka-key-mvd-012-kolor-czarny-rozmiar-m-1125703 "4 Dec 2026")** — 56.86 PLN · Black · 100% cotton, 1×1 rib knit
   <br><a href="https://www.wasserman.eu/pl/p/koszulka-key-mvd-012-kolor-czarny-rozmiar-m-1125703"><img src="https://cdn.wasserman.eu/generated/images/s960/2253380/koszulka-key-mvd-012-kolor-czarny-rozmiar-m" height="90" alt="Key ribbed long sleeve MVD 012"></a>
   - Close-fitting base layer with cuffs. Try L for 180cm height and a 105cm chest. Only M at this price, with plenty in stock. Sleeves and body may run short in M.
+
+## Werner Natur
+
+### Socks
+
+- **[Grödo organic-cotton socks without elastic](https://www.werner-natur.de/Fuer-Erwachsene/Bio-Socken-Strumpfhosen/Groedo-Socken-ohne-Gummi-100-Bio-Baumwolle-kbA-schwarz-ein-Paar::480.html "14 Dec 2026 · 11.50 EUR / pair")** — ~51.31 PLN / pair · Black · SKU **Gr-52064** · 100% organic cotton; no rubber/elastic or top cuff, handlinked toe
+  <br><a href="https://www.werner-natur.de/Fuer-Erwachsene/Bio-Socken-Strumpfhosen/Groedo-Socken-ohne-Gummi-100-Bio-Baumwolle-kbA-schwarz-ein-Paar::480.html"><img src="assets/wardrobe/grodo-black.jpg" height="90" alt="Grödo organic-cotton socks without elastic — Black"></a>
+  - Everyday elastic-free option. Sizes 37–38, 39–40, **41–42**, 43–44 and 45–46 listed. Start with 41–42 for EU 42 and check whether the cuff stays up in use. The retailer photo shows three colour options; the purchase is **one black pair**.
+- **[Hirsch Natur wool/cotton socks without elastic](https://www.werner-natur.de/Fuer-Erwachsene/Bio-Socken-Strumpfhosen/Hirsch-Natur-Venensocken-ohne-Gummi-50-Bio-Wolle-u-50-Bio-Baumwolle-GOTS-schwarz-ein-Paar::484.html "14 Dec 2026 · 16.20 EUR / pair")** — ~72.29 PLN / pair · Black · SKU **H-123** · 50% virgin wool, 50% organic cotton; no rubber/elastic, handlinked toe
+  <br><a href="https://www.werner-natur.de/Fuer-Erwachsene/Bio-Socken-Strumpfhosen/Hirsch-Natur-Venensocken-ohne-Gummi-50-Bio-Wolle-u-50-Bio-Baumwolle-GOTS-schwarz-ein-Paar::484.html"><img src="assets/wardrobe/hirsch-black.jpg" height="90" alt="Hirsch Natur wool/cotton socks without elastic — Black"></a>
+  - Cool-weather option for boots or roomier shoes. Sizes 40–41, **42–43**, 44–46 and 47–48 listed. Compare 42–43 for EU 42, then check shoe volume before a long walk. The photo includes a natural-colour pair too; the purchase is **one black pair**.
+
+The retailer specifies these two socks' natural-fibre composition and absence of elastic; seam components are not individually itemized. [International delivery](https://www.werner-natur.de/popup_content.php?coID=1) is listed as 7–14 days, with shipping cost calculated separately.
 
 ## Willsoor
 
