@@ -1,6 +1,6 @@
 # Natural wardrobe
 
-[Health Protocol](../README.md#natural-wardrobe) · [Shops and prices](#table-of-contents) · [Legend](../README.md#legend)
+[Health Protocol](../README.md#natural-wardrobe) · [Tried on](#tried-on) · [Shops and prices](#table-of-contents) · [Legend](../README.md#legend)
 
 I want **100% natural materials** in what I wear, right down to the pockets. Synthetic fabrics can [shed microplastics during wear and washing](https://www.eea.europa.eu/en/analysis/publications/microplastics-from-textiles-towards-a-circular-economy-for-textiles-in-europe), so I’m starting with the things I wash most often — T-shirts, underwear and gym kit.
 
@@ -8,9 +8,19 @@ I want **100% natural materials** in what I wear, right down to the pockets. Syn
 - ❌️ **What I skip** — Even 2% elastane rules a piece out for me. I also skip polyester, nylon, acrylic and regenerated fibres such as viscose and lyocell.
 - ⚠️ **What I check** — Even the colour matters. These [UNIQLO jeans](#uniqlo-pockets) have cotton pockets in Natural and a polyester blend in black and blue. [Fibre labels can omit some trims](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32011R1007#page=21). For shoes, I check the insole, sole and glue separately.
 
+**My fit medals:** 🥇 excellent fit/look · 🥈 good with a small compromise · 🥉 weaker fit/feel. ✅ means ordered. Medals apply to the **exact colour and size tried**, not proof that all trims are natural. No medal means not rated yet.
+
+## Tried on
+
+- 🥇 **Best:** Noviti black shorts M; B&C Inspire black long sleeve S; Stedman Classic-T black S; Wólczanka white shirt 164–170/40; Reserved grey loose sweatpants M.
+- 🥈 **Good:** Moraj black tank M; Reserved black roll neck M; grey Allegro ribbed tank (6-pack ordered M, garment size unclear); Stedman black M and white S; Reserved black loose sweatpants M; Tezenis black tank M.
+- 🥉 **Lower priority:** B&C Inspire black M; Allegro ribbed black/white tanks (6-pack M); Stedman white M (borderline silver); WXM black roll neck S and M (M much worse).
+
+Unrated ✅ purchases stay without a medal.
+
 ## Outfits from my orders
 
-- **Everyday · 55.98 PLN** — [white Stedman fitted tee](#stedman-white) + [black Cropp baggy jeans](#cropp-jeans-black)
+- **Everyday · 59.58 PLN** — [black Stedman fitted tee](#stedman-black) + [black Cropp baggy jeans](#cropp-jeans-black)
 - **Gym · 134.98 PLN** — [black Tezenis ribbed tank](#tezenis-black) + [grey Reserved loose sweatpants](#reserved-grey)
 - **Date night · 159.98 PLN** — [black Reserved turtleneck](#reserved-black) + [black Cropp straight-leg trousers](#cropp-trousers-black)
 
@@ -18,7 +28,7 @@ I want **100% natural materials** in what I wear, right down to the pockets. Syn
 
 [A–C](#ac) · [D–H](#dh) · [I–M](#im) · [N–R](#nr) · [S–Z](#sz)
 
-*Prices and stock from 2–10 December 2026, including Galeria Bałtycka on 6 December. Prices are per item or pack before delivery and import fees. Outfit totals use one of each at the listed prices. ~ marks an [estimate in PLN](https://static.nbp.pl/dane/kursy/xml/a238z261208.xml).*
+*Catalogue prices and stock from 2–10 December 2026, including Galeria Bałtycka on 6 December; try-on notes added 14 December. Listing prices are per item or pack before delivery and import fees; paid prices are noted separately. Outfit totals use one of each at listed prices. ~ marks an [estimate in PLN](https://static.nbp.pl/dane/kursy/xml/a238z261208.xml).*
 
 ### A–C
 
@@ -192,12 +202,16 @@ I want **100% natural materials** in what I wear, right down to the pockets. Syn
   - Fits like S. Chest and hem each measure 42–45cm flat, length 68–70cm. The chest would need 17–25% stretch, yet the waist may still be loose. Try one first.
 - **[Moraj BMP650-002 tank](https://allegro.pl/produkt/moraj-podkoszulka-bmp650-002-okragly-bez-rekawow-czarny-rozmiar-l-b21bb9f2-e881-458b-99f8-d1ddae3a5375 "3 Dec 2026")** — 21.20 PLN · Black, L · 100% cotton
   - Smooth, fitted knit. Even L needs about 9% stretch from a 96cm chest. Compare with M before buying.
-- **[Moraj BMP650-002 tank](https://allegro.pl/produkt/moraj-podkoszulka-bmp650-002-okragly-bez-rekawow-czarny-rozmiar-m-dcb002b7-be7d-4765-b55a-b2af84c63ee3?offerId=17725889956 "3 Dec 2026")** — 21.20 PLN · Black, M · 100% cotton
-  - Very tight. An 86cm chest needs about 22% stretch. Check how far the knit stretches or try L. Skip the short, narrow S. EAN 5902720465952.
+- ✅🥈 **[Moraj BMP650-002 tank](https://allegro.pl/produkt/moraj-podkoszulka-bmp650-002-okragly-bez-rekawow-czarny-rozmiar-m-dcb002b7-be7d-4765-b55a-b2af84c63ee3?offerId=17725889956 "3 Dec 2026")** — 21.20 PLN · Black, M · **Ordered M × 3** · 100% cotton
+  - Comfortable, good close fit, though it could be better. Allegro purchase: 3 × 21.20 PLN = 63.60 PLN. L remains unrated.
 - **[Fine-rib tanks, 3-pack](https://allegro.pl/produkt/podkoszulki-meskie-3-szt-bawelna-prazek-czarny-bialy-szary-m-a27da0d2-f5e8-4093-b97e-1351d36b275d?offerId=19135299877 "3 Dec 2026")** — 38.39 PLN · Black, white and grey marl, M · 100% cotton in all three colours
   - Try M for a close fit. The body chart gives no garment widths or stretch range. EAN 5907986844244.
 - **[Fine-rib tanks, 3-pack](https://allegro.pl/produkt/podkoszulki-meskie-3-szt-bawelna-prazek-czarny-bialy-szary-s-f03532b9-7d84-4205-9f1a-0cd165639f8f "3 Dec 2026")** — 38.39 PLN · Black, white and grey marl, S · 100% cotton in all three colours
   - M is already a size down. Check the length, stretch and armholes before trying S. EAN 5907986844237.
+- ✅ **Ribbed cotton tanks, 6-pack (Allegro empiretrade)** — **69.10 PLN paid** · Black, white and grey · **Ordered M, 6 pieces** · Cotton rib knit advertised
+  - 🥈 **Grey** — nicest colour and feel in the set. Size of this individual garment is unclear; the order says M.
+  - 🥉 **Black and white** — thinner, somewhat transparent, less flattering than grey. Order size M.
+  - ⚠️ Full fibre/trim label and exact product URL not verified; do not conflate with the listed 3-packs.
 - **[Gucio Prążek ribbed tank · 15879241130](https://allegro.pl/produkt/podkoszulek-meski-na-ramiaczkach-prazek-polski-produkt-gucio-xl-46368a7c-dce8-4588-9886-53c115980357 "3 Dec 2026")** — 25 PLN · White, XL · 100% cotton
   - Stretchy gym vest. XL measures 92cm around the chest, but the chart gives M, L and XL widths of 46, 44 and 46cm. Confirm the width before trying one.
 - **[Ribbed tank](https://allegro.pl/oferta/podkoszulka-meska-prazkowana-biala-xl-100-bawelna-9955628675 "4 Dec 2026")** — 9.49 PLN · White, XL · 100% cotton
@@ -219,8 +233,11 @@ I want **100% natural materials** in what I wear, right down to the pockets. Syn
 
 - **[Brave Soul MUTANT ribbed mock neck](https://allegro.pl/oferta/granatowy-prazkowany-polgolf-slim-brave-soul-s-9786576502 "3–4 Dec 2026")** — 59 PLN · Midnight navy, S · 100% cotton
   - Very slim, stretchy rib. Try one and check sleeve length, body length and movement. Only S shown, four left.
-- **[WXM East Shore roll neck](https://allegro.pl/produkt/wxm-sweter-east-shore-czarny-golf-rozmiar-m-dc98d1cc-4ac0-42d6-b118-0cc1d1aa2280 "4 Dec 2026")** — 77 PLN · Black, M · 100% cotton, 190g/m²
-  - M available. Check the separate S listing for a closer fit.
+- ✅🥉 **[WXM East Shore roll neck](https://allegro.pl/produkt/wxm-sweter-east-shore-czarny-golf-rozmiar-m-dc98d1cc-4ac0-42d6-b118-0cc1d1aa2280 "4 Dec 2026")** — 77 PLN · Black, M · **Ordered M** · 100% cotton, 190g/m²
+  - Poor fit in M. The S version is acceptable but still below silver.
+
+- ✅🥉 **Black cotton roll neck, S (Allegro; WXM-style)** — **77 PLN paid** · Black · **Ordered S** · 100% cotton advertised
+  - Better than M and wearable, but still bronze. Screenshot does not name a brand; verify whether this is the same WXM model.
 
 ### Jeans <a name="allegro-jeans"></a>
 
@@ -229,8 +246,9 @@ I want **100% natural materials** in what I wear, right down to the pockets. Syn
 
 ### Shorts <a name="allegro-shorts"></a>
 
-- **[Sweat shorts](https://allegro.pl/produkt/krotkie-spodenki-dresowe-100-bawelna-klasyczne-szorty-meskie-bawelniane-m-ca74246c-6b85-4d5a-8b4f-116a8c53490d "2 Dec 2026")** — 49.90 PLN · Black, M · 100% cotton fabric, elastic waist and drawcord
-  - Loose, knee length. M measures 49cm long with a 23cm inseam and 25cm leg width (±2cm). Check thigh room, elastic content and flat waist. The listing gives both 35–55cm and 38cm.
+- ✅🥇 **[Sweat shorts (Noviti, per garment label)](https://allegro.pl/produkt/krotkie-spodenki-dresowe-100-bawelna-klasyczne-szorty-meskie-bawelniane-m-ca74246c-6b85-4d5a-8b4f-116a8c53490d "2 Dec 2026")** — 49.90 PLN · Black, M · **Ordered M** · 100% cotton fabric, elastic waist and drawcord
+  - Excellent fit; slightly snug but comfortable and looks very good. Allegro KORCZI-SHOP purchase: 49.90 PLN (10 Dec 2026).
+  - Noviti is the reported garment brand, not stated in the Allegro listing. Check the waistband elastic to verify the whole garment is natural.
 - **[Bermuda sweat shorts KS04-02 / KS04-2](https://allegro.pl/oferta/krotkie-spodenki-sportowe-dresowe-meskie-bawelniane-szorty-ks04-2-m-15932683817 "3 Dec 2026")** — 29.99 PLN · M · 100% cotton knit, 190g/m²
   - Above the knee. Flat waist 32–46cm, hips 52cm, thigh 31cm and hem 27cm. Inseam 20cm, length 50cm. Just 3cm spare around the thigh. Check squat comfort, waistband elastic, drawcord and panels.
 
@@ -714,10 +732,12 @@ I want **100% natural materials** in what I wear, right down to the pockets. Syn
 - ❌️ **Mantis M68 Superstar T** — 15.19 PLN · 100% cotton, organic or in conversion
   - [Black](https://kolorybawelny.pl/pl/o/11587-meski-lekki-t-shirt-superstar-mens-superstar-t-m68 "3 Dec 2026") · [Swiss navy](https://kolorybawelny.pl/pl/o/11569-meski-lekki-t-shirt-superstar-mens-superstar-t-m68 "3 Dec 2026") · [White](https://kolorybawelny.pl/pl/o/11601-meski-lekki-t-shirt-superstar-mens-superstar-t-m68 "3 Dec 2026")
   - Too loose for me. S measures 49cm across the chest and 70cm long, M 53cm and 72cm. Skip Grey Marl too. It contains 10% viscose.
-- ✅ **[Stedman Classic-T Fitted ST2010](https://kolorybawelny.pl/pl/o/dopasowana-meska-koszulka-bawelniana-classic-t-fitted-st2010 "3 Dec 2026")** — 19.59 PLN · Black Opal · **Ordered S and M** · 100% ring-spun cotton jersey
-  - Fitted, with no side seams. Compare the waist on both sizes. Skip Grey Heather, which contains 15% viscose.
+- <a name="stedman-black"></a>✅ **[Stedman Classic-T Fitted ST2010](https://kolorybawelny.pl/pl/o/dopasowana-meska-koszulka-bawelniana-classic-t-fitted-st2010 "3 Dec 2026")** — 19.59 PLN · Black Opal · **Ordered S and M** · 100% ring-spun cotton jersey
+  - 🥇 **Black S** — excellent fitted look and feel; the favourite size.
+  - 🥈 **Black M** — very good, but not as flattering as S. Skip Grey Heather (15% viscose).
 - <a name="stedman-white"></a>✅ **[Stedman Classic-T Fitted ST2010](https://kolorybawelny.pl/pl/o/38320-dopasowana-meska-koszulka-bawelniana-classic-t-fitted-st2010 "3 Dec 2026")** — 15.99 PLN · White · **Ordered S and M** · 100% ring-spun cotton jersey
-  - Same tubular cut as Black Opal. Compare the fit through the waist.
+  - 🥈 **White S** — good fitted look, but slightly see-through.
+  - 🥉 **White M** — looser and still a little transparent; borderline silver but below S.
 - **[Stedman Morgan crew neck ST9020](https://kolorybawelny.pl/pl/o/meski-t-shirt-morgan-morgan-crew-neck-st9020 "3 Dec 2026")** — 31.79 PLN · Black Opal · 100% ring-spun cotton jersey
   - Stedman calls this regular fit despite some shops listing it as fitted. Side seams. Try L for a close fit at 102cm around the chest. Check waist and sleeves. S–XXL in stock. Skip Grey Heather, which contains 15% viscose.
 - **[SOL’S Crusader Men crew neck 03582](https://kolorybawelny.pl/pl/o/77878-lekka-dopasowana-koszulka-meska-crusader-mens-crusader-t-shirt-03582 "10 Dec 2026")** — 18.99 PLN · Deep black · 100% organic cotton jersey, 150g/m², 100% cotton ribbed collar
@@ -743,7 +763,8 @@ I want **100% natural materials** in what I wear, right down to the pockets. Syn
 ### Long sleeves <a name="kolorybawełnypl-long-sleeves"></a>
 
 - ✅ **[B&C Inspire long sleeve TM070](https://kolorybawelny.pl/pl/o/organiczny-meski-t-shirt-inspire-z-dlugimi-rekawami-organic-inspire-lsl-t-men_-tm070 "3–4 Dec 2026")** — 37.99 PLN · Black · **Ordered S and M** · 100% combed ring-spun cotton, organic or in conversion
-  - S is tighter. Close fit with side seams, a narrow ribbed collar and set-in sleeves.
+  - 🥇 **Black S** — excellent fit, look and feel.
+  - 🥉 **Black M** — noticeably less flattering than S.
 - **Gildan Softstyle long sleeve 64400** — 100% ring-spun cotton
   - [Black, S](https://kolorybawelny.pl/pl/o/9778-meski-lekki-t-shirt-softstyle-z-dlugimi-rekawami- "3 Dec 2026") 29.39 PLN · [White, S](https://kolorybawelny.pl/pl/o/9788-meski-lekki-t-shirt-softstyle-z-dlugimi-rekawami- "3 Dec 2026") 21.29 PLN
   - S measures 92cm around the chest and would need to stretch by about 14% to fit me. M measures 102cm. Check the waist and sleeve openings.
@@ -1103,17 +1124,17 @@ I want **100% natural materials** in what I wear, right down to the pockets. Syn
 - **Reserved roll neck 144LA** — 79.99 PLN · 100% cotton, 190g/m²
   - [Carmine 144LA-92X](https://www.reserved.com/pl/pl/bawelniany-golf-144la-92x "6 Dec 2026") · [Olive 144LA-91X](https://www.reserved.com/pl/pl/bawelniany-golf-144la-91x "6 Dec 2026")
   - Flat chest, waist and length are 44.5/43/68.5cm in S and 47.5/46/71cm in M. Galeria Bałtycka showed neither size.
-- <a name="reserved-black"></a>✅ **[Reserved slim roll neck 144LA-99X](https://www.reserved.com/pl/pl/bawelniany-golf-144la-99x "6 Dec 2026")** — 79.99 PLN · Black · **Ordered M** · 100% cotton, 190g/m²
-  - Expect a snug chest at 95cm with room at the 92cm waist. Light enough under a jacket. Galeria Bałtycka showed no trial sizes.
+- <a name="reserved-black"></a>✅🥈 **[Reserved slim roll neck 144LA-99X](https://www.reserved.com/pl/pl/bawelniany-golf-144la-99x "6 Dec 2026")** — 79.99 PLN · Black · **Ordered M** · 100% cotton, 190g/m²
+  - Good fit, but the waist could be tighter. Tried only black M.
 
 ### Sweatpants <a name="reserved-sweatpants"></a>
 
-- <a name="reserved-grey"></a>✅ **[Reserved loose sweatpants 556HM-09M](https://www.reserved.com/pl/pl/spodnie-loose-fit-556hm-09m "6 Dec 2026")** — 89.99 PLN · Grey · **Ordered M** · 100% cotton body and lining
-  - Straight legs with open hems. Hip width is 56cm in S and 61cm in M. S sold out. Check the waist in M. Galeria Bałtycka had M.
+- <a name="reserved-grey"></a>✅🥇 **[Reserved loose sweatpants 556HM-09M](https://www.reserved.com/pl/pl/spodnie-loose-fit-556hm-09m "6 Dec 2026")** — 89.99 PLN · Grey · **Ordered M** · 100% cotton body and lining
+  - Excellent length, fit and look. Grey M is better on me than black M.
 - **[Reserved loose sweatpants 556HM-89X](https://www.reserved.com/pl/pl/spodnie-loose-fit-556hm-89x "6 Dec 2026")** — 69.99 PLN · Brown · 100% cotton body and lining
   - Try S first. Long, loose legs with open hems. Hip width is 56cm in S and 61cm in M. Check the waist and inside leg. Galeria Bałtycka showed no trial sizes.
-- ✅ **[Reserved loose sweatpants 556HM-99X](https://www.reserved.com/pl/pl/spodnie-loose-fit-556hm-99x "6 Dec 2026")** — 89.99 PLN · Black · **Ordered M** · 100% cotton body and lining
-  - Straight legs with open hems. Hip width is 56cm in S and 61cm in M. Galeria Bałtycka showed no trial sizes.
+- ✅🥈 **[Reserved loose sweatpants 556HM-99X](https://www.reserved.com/pl/pl/spodnie-loose-fit-556hm-99x "6 Dec 2026")** — 89.99 PLN · Black · **Ordered M** · 100% cotton body and lining
+  - Good length and relaxed legs; a little too loose at the waist.
 
 ## RockPoint
 
@@ -1202,8 +1223,8 @@ I want **100% natural materials** in what I wear, right down to the pockets. Syn
   - Compare a tight M with L. Galeria Bałtycka had limited M and no L listed. Two for 59.99 PLN online.
 - **[Tezenis ribbed tank 2MS22A](https://www.tezenis.com/pl/product/m%C4%99ski_podkoszulek_na_szerokich_rami%C4%85czkach_z_pr%C4%85%C5%BCkowanej_bawe%C5%82ny-2MS22A_color_001.html "6 Dec 2026")** — 44.99 PLN · White 001 · 100% cotton
   - Compare a tight M with L. Galeria Bałtycka had both. Two for 59.99 PLN online.
-- <a name="tezenis-black"></a>✅ **[Tezenis ribbed tank 2MS22A](https://www.tezenis.com/pl/product/m%C4%99ski_podkoszulek_na_szerokich_rami%C4%85czkach_z_pr%C4%85%C5%BCkowanej_bawe%C5%82ny-2MS22A_color_019.html "6 Dec 2026")** — 44.99 PLN · Black 019 · **Ordered M × 2** · 100% cotton
-  - Wide straps, close rib knit. M is one size below the chest chart recommendation. Galeria Bałtycka had limited M and L. Two for 59.99 PLN online.
+- <a name="tezenis-black"></a>✅🥈 **[Tezenis ribbed tank 2MS22A](https://www.tezenis.com/pl/product/m%C4%99ski_podkoszulek_na_szerokich_rami%C4%85czkach_z_pr%C4%85%C5%BCkowanej_bawe%C5%82ny-2MS22A_color_019.html "6 Dec 2026")** — 44.99 PLN · Black 019 · **Ordered M × 2** · 100% cotton
+  - Very nice in black M, but could be tighter. Receipt confirms two pieces for 59.99 PLN (29.99 PLN each).
 - **[Tezenis ribbed tank 2MS22A](https://www.tezenis.com/pl/product/m%C4%99ski_podkoszulek_na_szerokich_rami%C4%85czkach_z_pr%C4%85%C5%BCkowanej_bawe%C5%82ny-2MS22A.html?dwvar_2MS22A_Z_COL_TEZU=4712 "4 Dec 2026")** — 44.99 PLN · Dark grey · 100% cotton
   - Try M for a snug waist and L for the chest. Check measurements before going down to S. S–L listed, some low on stock.
 
@@ -1308,7 +1329,9 @@ I want **100% natural materials** in what I wear, right down to the pockets. Syn
 - **[Wólczanka dress shirt W876WLX007](https://wolczanka.pl/biala-koszula-dlugi-rekaw-wolczanka-69059-1 "2 Dec 2026")** — 199.99 PLN · White · 100% two-ply cotton poplin
   - Only for black tie. Wing collar, double cuffs and concealed placket. Compare 176–182/40 and 176–182/41 and check the classic waist. Cufflinks sold separately.
 - ✅ **[Wólczanka Tacito diagonal slim shirt WS26WL6158](https://wolczanka.pl/biala-koszula-dlugi-rekaw-wolczanka-65936-1 "2 Dec 2026")** — 149.99 PLN · White · **Ordered 164–170/40 and 176–182/42** · 100% cotton, easy-care finish
-  - Both length and collar size differ. Consider waist darts if the chest fits but the waist hangs loose.
+  - 🥇 **164–170/40** — excellent fit and look; a little more waist shaping might work, but not necessary. Paid 149.99 PLN.
+  - **176–182/42** — not yet tried (for a suit); no medal. Paid 104.99 PLN.
+  - Smaller shirt code reported as `WL26-KDM0401-00X`, whereas the receipt lists `WS26WL6158`; confirm the garment tag before assuming they are the same SKU.
 
 ## Woolona
 
