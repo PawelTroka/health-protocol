@@ -4,7 +4,7 @@
 
 I want **100% natural materials** in what I wear, right down to the pockets. Synthetic fabrics can [shed microplastics during wear and washing](https://www.eea.europa.eu/en/analysis/publications/microplastics-from-textiles-towards-a-circular-economy-for-textiles-in-europe), so I’m starting with the things I wash most often — T-shirts, underwear and gym kit.
 
-- 🗿 **Fit** — With a [105cm chest and 80.5cm waist](../results.md#body-measurements), I look for tees that hug my arms and taper at the waist. I like straight or wide-leg trousers with room through the thighs.
+- 🗿 **Fit** — With a [105cm chest and 80.5cm waist](../results.md#body-measurements), I look for tees that hug my arms and taper closely at the waist; waist definition matters slightly more than chest tightness. I like straight or wide-leg trousers with room through the thighs.
 - ❌️ **What I skip** — Even 2% elastane rules a piece out for me. I also skip polyester, nylon, acrylic and regenerated fibres such as viscose, modal and lyocell. Blends of natural fibres, such as cotton + linen, are fine.
 - ⚠️ **What I check** — Include pockets, lining, cuffs, elastic and trims. These [UNIQLO jeans](#uniqlo-pockets) have cotton pockets in Natural and a polyester blend in black and blue. [Fibre labels can omit trims](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32011R1007#page=21); resolve missing composition before buying. For shoes, check the insole, sole and glue too.
 
@@ -20,7 +20,7 @@ Unrated ✅ purchases stay without a medal.
 
 ## Style direction
 
-**Fitted top, relaxed trousers, a visible waist and one interesting texture or colour.** Keep black, charcoal and white as the base; add ecru, chocolate or camel, with burgundy or olive as an accent.
+**A close, tapered waist, comfortable room across the chest, relaxed trousers and one interesting texture or colour.** Keep black, charcoal and white as the base; add ecru, chocolate or camel, with burgundy or olive as an accent.
 
 *Style edit: 14 December 2026. Inspiration: [COS AW26](https://www.cos.com/en-ww/features/collections/men-s-autumn-winter-2026-collection), [GQ, 6 October](https://www.gq-magazine.co.uk/article/autumn-winter-2026-menswear-trends) and [Esquire, 9 September](https://www.esquireme.com/style/7-mens-fall-winter-2026-2027-trends-to-know). Featured fabrics need their own checks.*
 
@@ -34,11 +34,13 @@ Unrated ✅ purchases stay without a medal.
 
 ### Fit that makes it work
 
-- **Tops:** fit shoulders and chest first, then waist and sleeves. Choose a tapered cut or take in the waist; avoid pulling buttons and hems that ride up.
+- **Tops:** prioritize a close, tapered waist over chest tightness, while keeping the shoulders and chest comfortable. Choose a shaped cut or take in the waist instead of sizing down until the chest pulls; keep hems from riding up.
 - **Lengths:** finish untucked tops around the waistband or upper hip; tuck longer ones. Hem trousers with the intended shoes so they skim them without dragging.
 - **Use my [try-on results](#tried-on):** start with black S in Stedman and B&C; try unrated orders before buying missing shapes.
 
 ## Outfits from my orders
+
+**[Open the illustrated fit guide](Outfits.md)** — eight combinations, original product photos and outfits for the selected travel experiences, from Galle and Yala to Sri Pada and the alternative destinations.
 
 *Clothing subtotals at recorded listing prices, excluding shoes, extra layers and delivery. These are not purchase totals or material approvals.*
 
@@ -46,8 +48,8 @@ Unrated ✅ purchases stay without a medal.
 | --- | --- | --- | ---: |
 | **Everyday** | [Black Stedman fitted tee, S](#stedman-black) + [black Cropp straight-leg trousers](#cropp-trousers-black) | Tuck the tee lightly to show the waist. | 99.58 PLN |
 | **Weekend** | [Black Stedman fitted tee, S](#stedman-black) + [black Cropp distressed baggy jeans](#cropp-jeans-black) | Keep the top plain; shorten the long jeans if needed. | 59.58 PLN |
-| **Date night** | [Black Reserved turtleneck](#reserved-black) + [black Cropp straight-leg trousers](#cropp-trousers-black) | Close upper body, fuller leg and a clean hem. | 159.98 PLN |
-| **Warm travel / indoors** | [Black Tezenis ribbed tank](#tezenis-black) + [blue-striped Cropp trousers](#cropp-trousers-blue-stripe) | The stripe supplies the detail; add an open linen shirt for coverage. | 104.98 PLN |
+| **Date night** | [Black Reserved turtleneck](#reserved-black) + [black Cropp straight-leg trousers](#cropp-trousers-black) | Close waist, comfortable chest, fuller leg and a clean hem. | 159.98 PLN |
+| **Warm travel / indoors** | [Black Tezenis ribbed tank](#tezenis-black) + [blue-striped Cropp trousers](#cropp-trousers-blue-stripe) | The stripe supplies the detail; add the ordered white shirt for coverage. | 104.98 PLN |
 | **Gym / home** | [Black Tezenis ribbed tank](#tezenis-black) + [grey Reserved loose sweatpants](#reserved-grey) | Check squat and overhead movement; keep hems clear of equipment. | 134.98 PLN |
 
 ## Footwear from my orders
@@ -304,7 +306,7 @@ This comparison uses the existing approximate **80.5 cm waist / 96 cm fullest hi
 - **[Moraj BMP650-002 tank](https://allegro.pl/produkt/moraj-podkoszulka-bmp650-002-okragly-bez-rekawow-czarny-rozmiar-l-b21bb9f2-e881-458b-99f8-d1ddae3a5375 "3 Dec 2026")** — 21.20 PLN · Black, L · 100% cotton
   <br><a href="https://allegro.pl/produkt/moraj-podkoszulka-bmp650-002-okragly-bez-rekawow-czarny-rozmiar-l-b21bb9f2-e881-458b-99f8-d1ddae3a5375"><img src="https://a.allegroimg.com/original/114f07/d3f8e1584587b706276d978c375c/PODKOSZULKA-MESKA-100-BAWELNA-GLADKA-CZARNA-L-Moraj" height="90" alt="Black L"></a>
   - Smooth, fitted knit. Even L needs about 9% stretch from a 96cm chest. Compare with M before buying.
-- ✅🥈 **[Moraj BMP650-002 tank](https://allegro.pl/oferta/podkoszulka-meska-100-bawelna-gladka-czarna-m-moraj-17725889956 "3 Dec 2026")** — 21.20 PLN · Black, M · **Ordered M × 3** · 100% cotton
+- <a name="moraj-black"></a>✅🥈 **[Moraj BMP650-002 tank](https://allegro.pl/oferta/podkoszulka-meska-100-bawelna-gladka-czarna-m-moraj-17725889956 "3 Dec 2026")** — 21.20 PLN · Black, M · **Ordered M × 3** · 100% cotton
   <br><a href="https://allegro.pl/oferta/podkoszulka-meska-100-bawelna-gladka-czarna-m-moraj-17725889956"><img src="assets/wardrobe/moraj-black.jpg" height="90" alt="Black M"></a>
   - Comfortable, good close fit, though it could be better. Allegro purchase: 3 × 21.20 PLN = 63.60 PLN. L remains unrated.
 - ✅ **[Fine-rib tanks, 3-pack](https://allegro.pl/produkt/podkoszulki-meskie-3-szt-bawelna-prazek-czarny-bialy-szary-m-a27da0d2-f5e8-4093-b97e-1351d36b275d?offerId=19135299877 "3 Dec 2026")** — 38.39 PLN · Black, white and grey marl, M · 100% cotton advertised for all three colours
@@ -365,7 +367,7 @@ This comparison uses the existing approximate **80.5 cm waist / 96 cm fullest hi
 
 ### Shorts <a name="allegro-shorts"></a>
 
-- ✅🥇 **[Sweat shorts (Noviti, per garment label)](https://allegro.pl/oferta/krotkie-spodenki-dresowe-100-bawelna-czarne-szorty-meskie-bawelniane-m-17490574560 "2 Dec 2026")** — 49.90 PLN · Black, M · **Ordered M** · 100% cotton fabric, elastic waist and drawcord
+- <a name="noviti-shorts-black"></a>✅🥇 **[Sweat shorts (Noviti, per garment label)](https://allegro.pl/oferta/krotkie-spodenki-dresowe-100-bawelna-czarne-szorty-meskie-bawelniane-m-17490574560 "2 Dec 2026")** — 49.90 PLN · Black, M · **Ordered M** · 100% cotton fabric, elastic waist and drawcord
   <br><a href="https://allegro.pl/oferta/krotkie-spodenki-dresowe-100-bawelna-czarne-szorty-meskie-bawelniane-m-17490574560"><img src="assets/wardrobe/noviti-shorts-black.jpg" height="90" alt="Noviti black cotton shorts"></a>
   - Excellent fit; slightly snug but comfortable and looks very good. Allegro KORCZI-SHOP purchase: 49.90 PLN (10 Dec 2026).
   - Noviti is the reported garment brand, not stated in the Allegro listing. Check the waistband elastic to verify the whole garment is natural.
@@ -1018,7 +1020,7 @@ Eltom states that this [100% cotton collection excludes polyamide and elastane](
 
 ### Long sleeves <a name="kolorybawełnypl-long-sleeves"></a>
 
-- ✅ **[B&C Inspire long sleeve TM070](https://kolorybawelny.pl/pl/o/organiczny-meski-t-shirt-inspire-z-dlugimi-rekawami-organic-inspire-lsl-t-men_-tm070 "3–4 Dec 2026")** — 37.99 PLN · Black · **Ordered S and M** · 100% combed ring-spun cotton, organic or in conversion
+- <a name="bc-inspire-black"></a>✅ **[B&C Inspire long sleeve TM070](https://kolorybawelny.pl/pl/o/organiczny-meski-t-shirt-inspire-z-dlugimi-rekawami-organic-inspire-lsl-t-men_-tm070 "3–4 Dec 2026")** — 37.99 PLN · Black · **Ordered S and M** · 100% combed ring-spun cotton, organic or in conversion
   <br><a href="https://kolorybawelny.pl/pl/o/organiczny-meski-t-shirt-inspire-z-dlugimi-rekawami-organic-inspire-lsl-t-men_-tm070"><img src="assets/wardrobe/bc-inspire-black.jpg" height="90" alt="B&amp;C Inspire long sleeve TM070"></a>
   - 🥇 **Black S** — excellent fit, look and feel.
   - 🥉 **Black M** — noticeably less flattering than S.
@@ -1714,7 +1716,7 @@ The retailer specifies these two socks' natural-fibre composition and absence of
 - **[Wólczanka dress shirt W876WLX007](https://wolczanka.pl/biala-koszula-dlugi-rekaw-wolczanka-69059-1 "2 Dec 2026")** — 199.99 PLN · White · 100% two-ply cotton poplin
   <br><a href="https://wolczanka.pl/biala-koszula-dlugi-rekaw-wolczanka-69059-1"><img src="https://wolczanka.pl/mis/b/biala-koszula-dlugi-rekaw-wolczanka-283955.webp" height="90" alt="Wólczanka dress shirt W876WLX007"></a>
   - Only for black tie. Wing collar, double cuffs and concealed placket. Compare 176–182/40 and 176–182/41 and check the classic waist. Cufflinks sold separately.
-- ✅ **[Wólczanka Tacito diagonal slim shirt WS26WL6158](https://wolczanka.pl/biala-koszula-dlugi-rekaw-wolczanka-65936-1 "2 Dec 2026")** — 149.99 PLN · White · **Ordered 164–170/40 and 176–182/42** · 100% cotton, easy-care finish
+- <a name="wolczanka-white"></a>✅ **[Wólczanka Tacito diagonal slim shirt WS26WL6158](https://wolczanka.pl/biala-koszula-dlugi-rekaw-wolczanka-65936-1 "2 Dec 2026")** — 149.99 PLN · White · **Ordered 164–170/40 and 176–182/42** · 100% cotton, easy-care finish
   <br><a href="https://wolczanka.pl/biala-koszula-dlugi-rekaw-wolczanka-65936-1"><img src="assets/wardrobe/wolczanka-white.webp" height="90" alt="Wólczanka Tacito diagonal slim shirt WS26WL6158"></a>
   - 🥇 **164–170/40** — excellent fit and look; a little more waist shaping might work, but not necessary. Paid 149.99 PLN.
   - **176–182/42** — not yet tried (for a suit); no medal. Paid 104.99 PLN.

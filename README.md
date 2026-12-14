@@ -1066,6 +1066,7 @@ Even if you do everything right you can be exposed to harmful environment, so it
 
 - Choose **100% natural fibres** for everyday clothes and gym kit to reduce microplastic shedding. Check the pockets, lining and cuffs too.
 - [My natural wardrobe](clothes/NaturalWardrobe.md) — fitted tops, loose trousers, outfit ideas, current style picks, prices in PLN and the sizes I ordered.
+- [Outfit lookbook and travel fits](clothes/Outfits.md) — eight illustrated combinations with real product photos and experience-specific choices.
 
 ### Hygiene
 - For face drying, use single-use **100% organic cotton** towels to prevent acne and bacterial transfer:
