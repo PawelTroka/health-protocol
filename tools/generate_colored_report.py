@@ -2490,6 +2490,12 @@ VITALS_DETAILS_INTRO = (
 )
 
 
+SUNGLASSES_FIT = (
+    "55□18–145 (55 mm lens width, 18 mm bridge, 145 mm temples). "
+    "The matte black rectangular pair marked 4603 fit perfectly."
+)
+
+
 def render_vitals_html(rows):
     category = "Vitals & Functional Health"
     groups = layout(visible_vitals_rows(rows))
@@ -2505,6 +2511,8 @@ def render_vitals_html(rows):
             html += f"<details><summary>Detailed device measurements · {totals['details']} metrics</summary>"
         for group in selected:
             html += f"<section class='metric-group' id='{result_anchor(group['title'], 'vitals')}'><h3>{escape(group['title'])}</h3>"
+            if group['title'] == "Body measurements":
+                html += f"<p><strong>Sunglasses fit</strong> · {escape(SUNGLASSES_FIT)}</p>"
             html += "<div class='table-scroll'>"
             html += render_result_table_html(category, group['rows'], compact=True,
                                              notes_in_header=group['title'] == "Body measurements")
@@ -2530,6 +2538,8 @@ def render_vitals_md(rows):
             md += f"<details>\n<summary id='results-vitals-details'>Detailed device measurements · {totals['details']} metrics</summary>\n\n"
         for group in selected:
             md += f"### {group['title']}\n\n"
+            if group['title'] == "Body measurements":
+                md += f"**Sunglasses fit** · {SUNGLASSES_FIT}\n\n"
             md += render_result_table_md(category, group['rows'], compact=True,
                                          notes_in_header=group['title'] == "Body measurements") + "\n"
         if detailed:

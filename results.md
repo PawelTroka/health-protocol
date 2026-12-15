@@ -37,6 +37,8 @@ Monthly device summaries<sup>6</sup> and classification counts<sup>7</sup> use r
 
 ### Body measurements
 
+**Sunglasses fit** · 55□18–145 (55 mm lens width, 18 mm bridge, 145 mm temples). The matte black rectangular pair marked 4603 fit perfectly.
+
 | Metric | Trend | 2026-11<sup>8</sup> | 2026-09<sup>5</sup> | Unit |
 | :--- | :--- | :--- | :--- | :--- |
 | **Waist Circumference (Narrowest Point)** | 🟢 | 80.5 | 85 | cm |
