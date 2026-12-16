@@ -1,10 +1,38 @@
 # Historical laboratory sources
 
-**13 results from three samples.** The November 2026 filenames record the download dates.
+**381 entries across 12 collection dates.** [Results](../../results.md) uses the protocol’s comparison ranges, colours and display precision. The sources below retain the laboratories’ own ranges and reporting limits.
 
-The tables below use the original lab units and ranges. [Results](../../results.md) uses the protocol’s colour scale and display precision. The labs supplied no high or low flags.
+## ALAB
 
-## Collection dates
+[ALAB.csv](ALAB.csv) contains **368 entries from nine collections**, including the blood group confirmation field. Each row links a Polish test label and source value to its report category and marker. Page numbers count from the start of the 32-page PDF. The original report contains personal identifiers and is kept out of this change.
+
+| Collection date | Time | PDF pages | Entries | Tests |
+| :--- | :--- | ---: | ---: | :--- |
+| 2023-03-15 | 11:03 | 1–5 | 58 | Blood count, chemistry, lipids, hormones and serology |
+| 2022-05-20 | 12:07 | 6–11 | 68 | Blood count, chemistry, lipids, hormones, ESR, blood group and inhalant IgE |
+| 2019-10-07 | 11:58 | 12–14 | 34 | Blood count, malaria rapid test, chemistry and D-dimer |
+| 2019-09-24 | 12:24 | 15–18 | 48 | Manual smear, automated count, malaria rapid test, chemistry and coagulation |
+| 2019-09-22 | 00:43:53 | 19 | 2 | Stool toxins A and B |
+| 2019-09-21 | 21:30:09 | 20–22 | 38 | Blood count, malaria rapid test and microscopy, chemistry and coagulation |
+| 2019-09-04 | 09:49 | 23–26 | 49 | Blood count, urinalysis, chemistry, lipids and ESR |
+| 2017-09-14 | 09:55 | 27–29 | 36 | Blood count, urinalysis, glucose and ESR |
+| 2015-09-03 | 08:56:52 | 30–32 | 35 | Blood count, urinalysis, glucose, total cholesterol and ESR |
+
+**Reading the transcription.** The date and time come from the collection field. The PDF was printed on 2026-12-14. The CSV separates units and flags from values, removes duplicate print fields and abbreviates reference text in English. A blank source unit or range means ALAB printed none. The 36 source flags (26 ↑, 7 ↓, 3 ↑↑↑) are independent of the protocol’s colours and arrows. Values retain the original decimal precision and inequalities.
+
+- Blood counts use numerically equivalent units. G/l equals 10⁹/L or 10³/µL and T/l equals 10⁶/µL. RDW in percent maps to RDW-CV. The 2015 panel has no immature granulocyte results. The manual smear on page 15 has separate rows from the automated counts on page 16.
+- The urine strips include qualitative findings. The unit column in [Results](../../results.md) belongs to the shared row. ALAB printed no units on these urinalyses. The five MDRD estimates are all `>60.0` with no printed unit.
+- The glucose range is for fasting samples. Fasting status is unknown. The two cortisol collections fall between the lab’s morning and afternoon reference windows. ALAB explicitly labels the LDL results on pages 8 and 25 as calculated.
+- Page 9 lists group A, Rh D negative, no red cell immune antibodies detected and `POTW: Nie` (confirmation field marked no). Page 10 gives 19 results below 0.15kU/l and flags D. farinae at 0.27kU/l ↑. The printed Polycheck boundaries for classes 1–6 are 0.35, 0.7, 3.5, 17.5, 50 and 100kU/l. Class 0 is below 0.35kU/l. Both the flag and the printed scale are preserved.
+- **D-dimer on 2019-10-07** has `190` in the result column and `<190ng/ml FEU` alongside it on page 13. One unscored cell retains both readings. The FEU series stays separate from results with unspecified calibration.
+- Page 19 reports two negative C. difficile stool toxin tests by immunochromatography. The lab notes that a negative test cannot exclude concentrations below the detection limit. The malaria microscopy on page 22 found no Plasmodium. ALAB noted that the very thin thick film reduced diagnostic quality.
+- The Waaler-Rose assay, quantitative syphilis index and conventional CRP have their own rows. ALAB used NovaTec ELISA for free testosterone on 2022-05-20. The HIV and HCV results are the HIV Ag/Ab combination screen and anti-HCV II. HBsAg and anti-HBs remain separate.
+
+**Verification.** Two independent PDF text extractions agreed on the collection dates, labels, values, units and flags. The PDF’s SHA-256 is `0d3c2c4f26359920d08b4fe26ab094482a1b58d6d9359b7a372a118906d89595`.
+
+## Other collections
+
+The 11 files listed in the [source inventory](#source-inventory) cover 13 results from three samples. Their November 2026 filenames record the download dates. These reports supplied no high or low flags.
 
 | Collection date | Unique results | Source reconciliation |
 | :--- | ---: | :--- |

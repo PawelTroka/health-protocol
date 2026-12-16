@@ -13,6 +13,45 @@ ANA_ENA_MARKERS = (
 )
 
 
+POLYCHECK_MARKERS = (
+    "Mugwort Pollen (w06)", "Dog Dander (e2/e5)", "Cat Dander (e01)",
+    "D. pteronyssinus (d1)", "D. farinae (d02)", "Hazel Pollen (t04)",
+    "Birch Pollen (t03)", "A. fumigatus (m03)", "A. alternata (m06)",
+    "C. herbarum (m02)", "Timothy Grass (g06)", "Horse Dander (e03)",
+    "Grey Alder Pollen (t02)", "Oak Pollen (t07)", "Rye Pollen (g12)",
+    "P. lanceolata Pollen (w09)", "Guinea Pig Dander (e06)",
+    "Hamster Dander (e84)", "Rabbit Dander (e82)", "P. notatum (m01)",
+)
+
+
+# Keep method-specific panels out of the wider longitudinal tables.
+_SEPARATE_PANELS = {
+    "Morphology": (
+        ("Peripheral Blood Smear (Manual)", {
+            "Platelet Morphology", "Erythrocyte Morphology", "Leukocyte Morphology",
+            "Metamyelocytes", "Band Neutrophils", "Segmented Neutrophils",
+            "Lymphocytes (Manual)", "Monocytes (Manual)", "Eosinophils (Manual)",
+            "Reactive Lymphocytes", "Granular Lymphocytes",
+        }),
+        ("Blood Group & Antibody Screen", {
+            "ABO Group", "Rh D", "Red Cell Antibody Screen", "Confirmation (POTW)",
+        }),
+    ),
+    "Immunology & Inflammation": (
+        ("ANA/ENA Immunoblot", ANA_ENA_MARKERS),
+        ("Conventional CRP & ESR", {"CRP (Conventional)", "ESR"}),
+        ("Waaler-Rose & Total IgE", {"Waaler-Rose", "IgE (Total)"}),
+        ("Inhalant Specific IgE (Polycheck)", POLYCHECK_MARKERS),
+    ),
+    "Infectious Diseases": (
+        ("Malaria", {"Malaria Rapid Test", "Malaria Microscopy"}),
+    ),
+    "Stool Analysis": (
+        ("C. difficile Toxins", {"C. difficile Toxin A", "C. difficile Toxin B"}),
+    ),
+}
+
+
 _FOLLOWUP_GROUPS = {
     "Cardiac Health & Coagulation": (
         "Creatine Kinase (CK)", frozenset({"Creatine Kinase (CK)"}),
@@ -33,7 +72,7 @@ _FOLLOWUP_GROUPS = {
     "Immunology & Inflammation": (
         "Immune Markers & Antibodies",
         frozenset({
-            "CRP (Conventional)", "Anti-TPO", "Anti-TG", "ASO", "IgA (Serum)",
+            "Anti-TPO", "Anti-TG", "ASO", "IgA (Serum)",
             "tTG IgA", "DGP IgG",
             "Exocrine Pancreatic Cell Antibodies IgG", "ASCA IgG",
             "Intestinal Goblet Cell Antibodies IgG", "Atypical ANCA (aANCA) IgG",
@@ -72,7 +111,7 @@ _MAIN_GROUPS = {
         ("Liver Function", frozenset({
             "ALT", "AST", "GGTP", "Bilirubin Total", "Bilirubin Direct", "ALP", "Albumin",
         })),
-        ("Kidney Function", frozenset({"Creatinine", "Cystatin C", "eGFR"})),
+        ("Kidney Function", frozenset({"Creatinine", "Cystatin C", "eGFR", "eGFR (MDRD)", "Urea"})),
     )),
     "Cardiac Health & Coagulation": ("Additional Cardiac Markers", (
         ("Lipids & Apolipoproteins", frozenset({
@@ -81,7 +120,7 @@ _MAIN_GROUPS = {
         })),
         ("Cardiac Markers", frozenset({"Homocysteine", "NT-proBNP", "Myoglobin"})),
         ("Coagulation", frozenset({
-            "D-dimer", "Fibrinogen", "INR", "APTT", "PT", "Prothrombin Index",
+            "D-dimer", "D-dimer (FEU)", "Fibrinogen", "INR", "APTT", "PT", "Prothrombin Index",
         })),
     )),
     "Micronutrients": ("Additional Micronutrient Markers", (
@@ -91,7 +130,7 @@ _MAIN_GROUPS = {
         })),
         ("Iron Status", frozenset({"Ferritin", "Iron", "Transferrin"})),
         ("Major Minerals & Electrolytes", frozenset({
-            "Magnesium", "Potassium", "Sodium", "Calcium (Total)", "Fosfor",
+            "Magnesium", "Potassium", "Sodium", "Chloride", "Calcium (Total)", "Fosfor",
         })),
         ("Trace-Element Markers", frozenset({
             "Ceruloplasmin", "Iodine (Serum)", "Zinc", "Copper (Serum)",
@@ -131,14 +170,15 @@ def lab_groups(category, rows):
     rows = list(rows)
     if not rows:
         return []
-    if category == "Immunology & Inflammation":
-        immunoblot = [row for row in rows if row[0] in ANA_ENA_MARKERS]
-        if immunoblot:
-            remaining = [row for row in rows if row[0] not in ANA_ENA_MARKERS]
-            return lab_groups(category, remaining) + [{"title": "ANA/ENA Immunoblot", "rows": immunoblot}]
+    panels = []
+    for title, names in _SEPARATE_PANELS.get(category, ()):
+        selected = [row for row in rows if row[0] in names]
+        if selected:
+            panels.append({"title": title, "rows": selected})
+            rows = [row for row in rows if row[0] not in names]
     specification = _FOLLOWUP_GROUPS.get(category)
     if specification is None:
-        return _main_groups(category, rows)
+        return _main_groups(category, rows) + panels
 
     followup_title, followup_names = specification
     main_rows = []
@@ -149,4 +189,4 @@ def lab_groups(category, rows):
     groups = _main_groups(category, main_rows)
     if followup_rows:
         groups.append({"title": followup_title, "rows": followup_rows})
-    return groups
+    return groups + panels

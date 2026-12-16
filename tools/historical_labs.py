@@ -3,13 +3,16 @@
 Values and source units/ranges preserve the original reports. Display units are
 numerically equivalent aliases of the existing rows. The ordinary report's
 shared targets remain the comparison scale; source ranges are documented in
-results/Historical-Labs/Sources.md alongside the unchanged original exports.
+results/Historical-Labs/Sources.md. The ALAB CSV omits patient identifiers.
 """
+
+import csv
+from pathlib import Path
 
 
 HISTORICAL_LABS_SOURCE = "results/Historical-Labs/Sources.md"
 
-HISTORICAL_LABS = (
+PREVIOUS_LABS = (
     {"date": "2023-10-02", "category": "Cardiac Health & Coagulation", "marker": "Cholesterol Total",
      "value": "125", "unit": "mg/dL", "source_unit": "mg/dl", "source_reference": "115 - 190"},
     {"date": "2023-10-02", "category": "Cardiac Health & Coagulation", "marker": "Cholesterol HDL",
@@ -43,3 +46,31 @@ HISTORICAL_LABS = (
      "value": "18.40", "unit": "ng/ml", "source_unit": "ng/ml",
      "source_reference": "<10 deficient; 10-30 insufficient; 30-100 sufficient; >100 toxic"},
 )
+
+# Read as strings to keep trailing zeros, reporting limits and source flags.
+# The same CSV serves as the page-by-page transcription linked from Sources.md.
+_ALAB_LABELS = {
+    "UJEMNY": "Negative", "UJEMNY (-)": "Negative", "Ujemny": "Negative",
+    "Niereaktywny": "Non-reactive", "W NORMIE": "normal",
+    "ŻÓŁTY": "yellow", "PRZEJRZYSTY": "clear",
+    "morfologia krwinek prawidłowa.": "Normal",
+    "- (ujemny)": "D negative", "Nie": "No",
+    "przeciwciał odpornościowych do antygenów krwinek czerwonych nie wykryto": "Not detected",
+}
+
+
+def _alab_results():
+    source = (Path(__file__).resolve().parents[1] / HISTORICAL_LABS_SOURCE).with_name("ALAB.csv")
+    with source.open(encoding="utf-8", newline="") as stream:
+        for record in csv.DictReader(stream):
+            raw = record["source_value"]
+            if not raw or None in record or None in record.values():
+                raise ValueError(f"Incomplete ALAB observation on page {record.get('page')}")
+            record["value"] = _ALAB_LABELS.get(raw, raw)
+            record["calculated"] = record["source_marker"] in {"LDL wyliczony", "GFR wg MDRD"}
+            record["source"] = "ALAB"
+            yield record
+
+
+ALAB_LABS = tuple(_alab_results())
+HISTORICAL_LABS = PREVIOUS_LABS + ALAB_LABS

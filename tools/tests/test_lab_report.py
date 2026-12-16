@@ -617,17 +617,23 @@ class SeptemberLabReportTests(unittest.TestCase):
                         self.assertEqual(literal_result(rendered_rows[marker]["2026-09"]), compact_measurement(value))
 
     def test_sparse_followups_do_not_add_empty_september_columns_to_main_tables(self):
-        cases = (("Metabolic Health", 3, 1), ("Cardiac Health & Coagulation", 3, 1),
-                 ("Micronutrients", 5, 1), ("Immunology & Inflammation", 1, 2))
-        for category, main_group_count, followup_count in cases:
+        cases = (
+            ("Metabolic Health", 5, {"LDH & Uric Acid"}),
+            ("Cardiac Health & Coagulation", 4, {"Creatine Kinase (CK)"}),
+            ("Micronutrients", 6, {"Selenium"}),
+            ("Immunology & Inflammation", 6,
+             {"Immune Markers & Antibodies", "ANA/ENA Immunoblot", "Conventional CRP & ESR"}),
+        )
+        for category, count, september_groups in cases:
             groups = self.report["lab_groups"](category, self.report["data"][category])
-            self.assertEqual(len(groups), main_group_count + followup_count)
+            self.assertEqual(len(groups), count)
+            self.assertTrue(september_groups.issubset({group["title"] for group in groups}))
             for output_format in ("html", "md"):
-                for index, group in enumerate(groups):
+                for group in groups:
                     with self.subTest(category=category, group=group["title"], output_format=output_format):
                         rendered = self.report[f"render_result_table_{output_format}"](category, group["rows"])
                         header = rendered_table_rows(rendered, output_format)[0]
-                        self.assertEqual("2026-09" in header, index >= main_group_count)
+                        self.assertEqual("2026-09" in header, group["title"] in september_groups)
                         self.assertIn("Unit", header)
                         self.assertIn("Reference", header)
 

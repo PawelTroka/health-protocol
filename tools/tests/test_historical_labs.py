@@ -12,6 +12,8 @@ import unittest
 from unittest.mock import patch
 
 from tools import historical_labs
+from tools.health_sync.number_display import compact_measurement
+from tools.tests.test_lab_report import literal_result
 from tools.tests.test_report_layout import rendered_table_rows
 
 
@@ -74,7 +76,7 @@ class HistoricalLabTests(unittest.TestCase):
             ("2023-10-02", "Cardiac Health & Coagulation", "Cholesterol LDL"): ("73", "mg/dl"),
             ("2023-10-02", "Cardiac Health & Coagulation", "Triglycerides"): ("54", "mg/dL"),
         }
-        records = historical_labs.HISTORICAL_LABS
+        records = historical_labs.PREVIOUS_LABS
         self.assertEqual(len(records), len(expected))
         self.assertEqual({(row["date"], row["category"], row["marker"]): (row["value"], row["unit"])
                           for row in records}, expected)
@@ -88,7 +90,11 @@ class HistoricalLabTests(unittest.TestCase):
     def test_exact_dates_are_chronological_without_reinterpreting_legacy_tuples(self):
         dates = self.report["date_columns"]
         self.assertEqual(dates, sorted(set(dates), reverse=True))
-        self.assertEqual(dates[-3:], ["2023-10-02", "2022-03-17", "2015-01-14"])
+        self.assertEqual(dates[-12:], [
+            "2023-10-02", "2023-03-15", "2022-05-20", "2022-03-17", "2019-10-07",
+            "2019-09-24", "2019-09-22", "2019-09-21", "2019-09-04", "2017-09-14",
+            "2015-09-03", "2015-01-14",
+        ])
         self.assertEqual(self.report["historical_date_columns"],
                          ["2026-07", "2026-01", "2025-05", "2025-01"])
         self.assertEqual(self.observations("Metabolic Health", "Insulin")["2026-07"], "8.6")
@@ -104,29 +110,36 @@ class HistoricalLabTests(unittest.TestCase):
                 self.assertNotIn("Historical Laboratory Results", complete)
                 self.assertNotIn("results-historical-laboratory-results", complete)
                 self.assertNotIn("History", [title for title, _ in self.report["report_contents"]()])
-                for result in historical_labs.HISTORICAL_LABS:
-                    category, marker, date = result["category"], result["marker"], result["date"]
-                    with self.subTest(format=output_format, date=date, marker=marker):
-                        rows = self.report["data"][category]
-                        self.assertEqual(sum(row[0] == marker for row in rows), 1)
-                        section = self.report[f"render_lab_{output_format}"](category, rows)
-                        self.assertEqual(complete.count(section), 1)
-                        group = next(group for group in self.report["lab_groups"](category, rows)
-                                     if any(row[0] == marker for row in group["rows"]))
-                        rendered = self.report[f"render_result_table_{output_format}"](category, group["rows"])
-                        header, *table = rendered_table_rows(rendered, output_format)
-                        cells = next(row for row in table if row[0] == marker)
-                        self.assertIn(result["value"], cells[header.index(date)])
-                        self.assertEqual(cells[header.index("Unit")], result["unit"])
+                records = historical_labs.HISTORICAL_LABS
+                dates = {r["date"] for r in records}
+                actual = {}
+                for category in {r["category"] for r in records}:
+                    rows = self.report["data"][category]
+                    section = self.report[f"render_lab_{output_format}"](category, rows)
+                    self.assertEqual(complete.count(section), 1)
+                    for header, *table in self.rendered_tables(category, output_format):
+                        for cells in table:
+                            self.assertEqual(len(cells), len(header))
+                            for index, date in enumerate(header):
+                                if date not in dates or cells[index] == "-":
+                                    continue
+                                key = date, category, cells[0]
+                                self.assertNotIn(key, actual)
+                                actual[key] = literal_result(cells[index]), cells[header.index("Unit")]
+                expected = {
+                    (r["date"], r["category"], r["marker"]): (compact_measurement(r["value"]), r["unit"])
+                    for r in records
+                }
+                self.assertEqual(len(expected), len(records))
+                self.assertEqual(actual, expected)
 
-    def test_existing_observations_units_references_and_trends_are_unchanged(self):
-        with patch.object(historical_labs, "HISTORICAL_LABS", ()):
+    def test_existing_observations_units_references_and_established_trends_are_unchanged(self):
+        with patch.object(historical_labs, "HISTORICAL_LABS", historical_labs.PREVIOUS_LABS):
             baseline = self.load_report()
+        new_trends = {}
         for category, rows in baseline["data"].items():
             for old_row in rows:
                 marker, old_values, unit, ref = baseline["split_result_row"](old_row)
-                if marker == "SARS-CoV-2 RT-PCR":
-                    continue  # This is the sole new marker, with one old specimen.
                 with self.subTest(category=category, marker=marker):
                     new_row = self.row(category, marker)
                     self.assertEqual(new_row[-2:], (unit, ref))
@@ -138,14 +151,25 @@ class HistoricalLabTests(unittest.TestCase):
                     self.assertEqual(new_ref, old_ref)
                     old_trend = baseline["format_trend_md"](old_values, old_ref, category, marker)
                     new_trend = self.report["format_trend_md"](list(actual.values()), new_ref, category, marker)
-                    self.assertEqual(new_trend, old_trend)
+                    if all(value == "-" for value in old_values):
+                        continue  # New marker with no earlier report history.
+                    if new_trend != old_trend:
+                        self.assertEqual(old_trend, "-")
+                        new_trends[(category, marker)] = new_trend
+        self.assertEqual(new_trends, {
+            ("Cardiac Health & Coagulation", "Prothrombin Index"): "⚪",
+            ("Proteinogram", "Total Protein"): "⚪",
+            ("Hormonal Panel", "Testosterone (Free)"): "🟢",
+        })
 
     def test_sparse_panels_render_marker_families_with_only_relevant_dates(self):
         cases = (
-            ("Metabolic Health", ("Insulin", "ALT", "Creatinine"), (
+            ("Metabolic Health", ("Insulin", "ALT", "Creatinine", "Amylase"), (
                 ("Insulin", "2015-01-14", True),
                 ("ALT", "2015-01-14", False),
                 ("Creatinine", "2025-01", False),
+                ("Amylase", "2019-09-04", True),
+                ("Amylase", "2023-03-15", False),
             )),
             ("Cardiac Health & Coagulation", ("Cholesterol LDL", "Homocysteine", "INR"), (
                 ("Cholesterol LDL", "2023-10-02", True),
@@ -199,9 +223,8 @@ class HistoricalLabTests(unittest.TestCase):
                     format_observations.append(observations(tables))
             self.assertEqual(*format_observations)
 
-    def test_refined_groups_reduce_historical_empty_cells_from_22_to_13(self):
+    def test_refined_groups_reduce_historical_empty_cells(self):
         dates = {result["date"] for result in historical_labs.HISTORICAL_LABS}
-        categories = {result["category"] for result in historical_labs.HISTORICAL_LABS}
         groups = self.report["lab_groups"]("Micronutrients", self.report["data"]["Micronutrients"])
         # Recombine only the two refined families to measure the previous layout.
         previous_rows = [groups[0]["rows"] + groups[1]["rows"], groups[2]["rows"],
@@ -213,13 +236,11 @@ class HistoricalLabTests(unittest.TestCase):
 
         for output_format in ("html", "md"):
             with self.subTest(format=output_format):
-                other = [table for category in categories - {"Micronutrients"}
-                         for table in self.rendered_tables(category, output_format)]
                 current = self.rendered_tables("Micronutrients", output_format)
                 previous = [rendered_table_rows(self.report[f"render_result_table_{output_format}"](
                     "Micronutrients", rows), output_format) for rows in previous_rows]
-                self.assertEqual(empty_cells(other + previous), 22)
-                self.assertEqual(empty_cells(other + current), 13)
+                self.assertEqual(empty_cells(previous), 67)
+                self.assertEqual(empty_cells(current), 29)
 
     def test_missing_historical_assays_are_not_carried_forward_or_backfilled(self):
         expected = {(row["date"], row["category"], row["marker"]): row["value"]
@@ -283,7 +304,7 @@ class HistoricalLabTests(unittest.TestCase):
                     rendered = self.report[f"render_result_table_{output_format}"](category, rows)
                     header, sodium, potassium = self.raw_table_rows(rendered, output_format)
                     column = header.index(f"{date}<sup>2</sup>")
-                    self.assertEqual(re.findall(r"<sup>.*?</sup>", sodium[column]), ["<sup>3</sup>"])
+                    self.assertEqual(re.findall(r"<sup>.*?</sup>", sodium[column]), [f"<sup>{len(notes)}</sup>"])
                     self.assertNotIn("<sup>", potassium[column])
 
     def test_mixed_sources_stay_on_cells_and_empty_dates_have_no_header_source(self):
@@ -305,7 +326,7 @@ class HistoricalLabTests(unittest.TestCase):
                 self.assertNotIn(f"{date}<sup>", " ".join(header))
 
     def test_original_ranges_units_calculated_status_and_ldl_precision_remain_traceable(self):
-        records = {row["marker"]: row for row in historical_labs.HISTORICAL_LABS}
+        records = {row["marker"]: row for row in historical_labs.PREVIOUS_LABS}
         self.assertEqual(records["Calcium (Total)"]["source_reference"], "8.4 - 10.2")
         self.assertEqual(records["Homocysteine"]["source_reference"], "0.00 - 12.00")
         self.assertEqual(records["Insulin"]["source_unit"], "µIU/ml")
@@ -325,7 +346,7 @@ class HistoricalLabTests(unittest.TestCase):
 
     def test_calculation_note_follows_assay_metadata_instead_of_collection_date(self):
         records = tuple(
-            dict(row, date="2023-10-03") if row.get("calculated") else row
+            dict(row, date="2023-10-03") if row.get("calculated") and row["date"] == "2023-10-02" else row
             for row in historical_labs.HISTORICAL_LABS
         )
         with patch.object(historical_labs, "HISTORICAL_LABS", records):
@@ -350,7 +371,9 @@ class HistoricalLabTests(unittest.TestCase):
     def test_pcr_has_its_own_rendered_table_without_empty_serology_dates(self):
         for output_format in ("html", "md"):
             with self.subTest(format=output_format):
-                serology, pcr = self.rendered_tables("Infectious Diseases", output_format)
+                serology, pcr, malaria = self.rendered_tables("Infectious Diseases", output_format)
+                self.assertEqual([row[0] for row in malaria[1:]], ["Malaria Rapid Test", "Malaria Microscopy"])
+                self.assertNotIn("2022-03-17", malaria[0])
                 self.assertNotIn("2022-03-17", serology[0])
                 self.assertNotIn("SARS-CoV-2 RT-PCR", [row[0] for row in serology[1:]])
                 header, result = pcr
@@ -359,6 +382,68 @@ class HistoricalLabTests(unittest.TestCase):
                                  ["2022-03-17"])
                 self.assertEqual(result[header.index("2022-03-17")], "🔵 Negative")
                 self.assertNotIn("Trend", header)
+
+    def test_alab_page_counts_dates_and_flags(self):
+        rows = historical_labs.ALAB_LABS
+        self.assertEqual(len(rows), 368)
+        self.assertEqual(Counter(r["date"] for r in rows), {
+            "2023-03-15": 58, "2022-05-20": 68, "2019-10-07": 34, "2019-09-24": 48,
+            "2019-09-22": 2, "2019-09-21": 38, "2019-09-04": 49, "2017-09-14": 36,
+            "2015-09-03": 35,
+        })
+        pages = Counter(int(r["page"]) for r in rows)
+        self.assertEqual([pages[i] for i in range(1, 33)], [
+            23, 13, 12, 8, 2, 24, 13, 7, 4, 20, 0, 23, 11, 0, 11, 23,
+            13, 1, 2, 23, 10, 5, 22, 19, 8, 0, 22, 14, 0, 20, 15, 0,
+        ])
+        self.assertEqual(Counter(r["flag"] for r in rows), {"": 332, "↑": 26, "↓": 7, "↑↑↑": 3})
+        self.assertEqual({(r["date"], r["marker"], r["value"]) for r in rows if r["flag"] == "↑↑↑"}, {
+            ("2019-09-24", "Immature Granulocytes", "0.26"),
+            ("2019-09-24", "Immature Granulocytes %", "3.5"),
+            ("2019-09-21", "CRP (Conventional)", "122.30"),
+        })
+        self.assertEqual({r["date"] for r in rows if r["calculated"] and r["marker"] == "Cholesterol LDL"},
+                         {"2019-09-04", "2022-05-20"})
+
+    def test_alab_method_specific_values_and_limits(self):
+        rows = historical_labs.ALAB_LABS
+        self.assertEqual(Counter(r["value"] for r in rows if r["page"] == "10"), {"< 0.15": 19, "0.27": 1})
+        self.assertEqual([r["marker"] for r in rows if r["page"] == "10" and r["flag"]], ["D. farinae (d02)"])
+        self.assertEqual({r["marker"]: r["value"] for r in rows if r["page"] == "9"}, {
+            "ABO Group": "A", "Rh D": "D negative", "Red Cell Antibody Screen": "Not detected",
+            "Confirmation (POTW)": "No",
+        })
+        cases = (
+            ("Morphology", "Lymphocytes (Manual)", "2019-09-24", "40.0"),
+            ("Morphology", "Lymphocytes %", "2019-09-24", "40.8"),
+            ("Morphology", "Immature Granulocytes", "2015-09-03", "-"),
+            ("Immunology & Inflammation", "CRP (Conventional)", "2023-03-15", "<1.00"),
+            ("Immunology & Inflammation", "CRP (hs)", "2023-03-15", "-"),
+            ("Metabolic Health", "eGFR (MDRD)", "2019-10-07", ">60.0"),
+            ("Urinalysis (General)", "Specific Gravity", "2015-09-03", "1.020"),
+            ("Infectious Diseases", "Malaria Rapid Test", "2019-09-21", "Negative"),
+            ("Infectious Diseases", "Malaria Microscopy", "2019-09-21", "Negative"),
+            ("Infectious Diseases", "Syphilis (WR Index)", "2023-03-15", "0.07"),
+            ("Stool Analysis", "C. difficile Toxin A", "2019-09-22", "Negative"),
+            ("Stool Analysis", "C. difficile Toxin B", "2019-09-22", "Negative"),
+        )
+        for category, marker, date, expected in cases:
+            self.assertEqual(self.observations(category, marker)[date], expected, (category, marker, date))
+        category, marker = "Cardiac Health & Coagulation", "D-dimer (FEU)"
+        values = self.observations(category, marker)
+        self.assertEqual([v for v in values.values() if v != "-"], ["190 / <190", "374", "693"])
+        self.assertIsNone(self.report["calculate_score"](values["2019-10-07"], "< 500", category, marker))
+        self.assertIsNone(self.report["classify_trend"](list(values.values()), "< 500", category, marker))
+
+    def test_alab_shared_notes_cover_only_the_reported_cells(self):
+        for result in historical_labs.ALAB_LABS:
+            category, marker, date = result["category"], result["marker"], result["date"]
+            notes = self.report["result_notes"][category]
+            numbers = self.report["note_numbers"](category, marker, "value", date)
+            source = [n for n in numbers if "Sources.md#alab" in notes[n - 1]["text"]]
+            self.assertEqual(len(source), 1, (category, marker, date))
+            self.assertEqual(notes[source[0] - 1]["placement"], "date_header")
+            self.assertNotIn(source[0], self.report["note_numbers"](category, marker, "value", "2026-07"))
 
     def test_provenance_links_all_11_unchanged_raw_originals(self):
         root = Path(__file__).parents[2]
