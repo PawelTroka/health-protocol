@@ -1,0 +1,369 @@
+date,page,source_marker,source_value,source_unit,flag,source_reference,category,marker,unit
+2023-03-15,1,LEUKOCYTY [C30],6.22,G/l,,4.0-11.0,Morphology,Leukocytes,10^3/ul
+2023-03-15,1,ERYTROCYTY [C02],5.41,T/l,,4.5-6.5,Morphology,Erythrocytes,10^6/ul
+2023-03-15,1,HEMOGLOBINA,16.4,g/dl,,13.0-18.0,Morphology,Hemoglobin,g/dL
+2023-03-15,1,HEMATOKRYT,46.8,%,,40-52,Morphology,Hematocrit,%
+2023-03-15,1,MCV,86.5,fl,,77-95,Morphology,MCV,fL
+2023-03-15,1,MCH,30.3,pg,,27-32,Morphology,MCH,pg
+2023-03-15,1,MCHC,35.0,g/dl,,32 - 36,Morphology,MCHC,g/dL
+2023-03-15,1,RDW,14.0,%,,11.5-14.5,Morphology,RDW-CV,%
+2023-03-15,1,PŁYTKI KRWI [C66],286,G/l,,150-400,Morphology,Platelets,10^3/ul
+2023-03-15,1,MPV,10.6,fl,,9.4-12.6,Morphology,MPV,fL
+2023-03-15,1,NEUTROCYTY,2.50,G/l,,2.0-7.5,Morphology,Neutrophils,10^9/L
+2023-03-15,1,LIMFOCYTY,2.58,G/l,,1.5-4.5,Morphology,Lymphocytes,10^9/L
+2023-03-15,1,MONOCYTY,0.65,G/l,,0.2-0.8,Morphology,Monocytes,10^9/L
+2023-03-15,1,EOZYNOCYTY,0.42,G/l,↑,0.04-0.40,Morphology,Eosinophils,10^9/L
+2023-03-15,1,BAZOCYTY,0.06,G/l,,<0.10,Morphology,Basophils,10^9/L
+2023-03-15,1,% NEUTROCYTÓW,40.0,%,,37.0-75.0,Morphology,Neutrophils %,%
+2023-03-15,1,% LIMFOCYTÓW,41.5,%,,12.0-50.0,Morphology,Lymphocytes %,%
+2023-03-15,1,% MONOCYTÓW,10.5,%,,<12,Morphology,Monocytes %,%
+2023-03-15,1,% EOZYNOCYTÓW,6.8,%,,<7.0,Morphology,Eosinophils %,%
+2023-03-15,1,% BAZOCYTÓW,1.0,%,,<2.0,Morphology,Basophils %,%
+2023-03-15,1,IG,0.01,G/l,,< 0.04,Morphology,Immature Granulocytes,10^9/L
+2023-03-15,1,% IG,0.2,%,,< 0.6,Morphology,Immature Granulocytes %,%
+2023-03-15,1,GLUKOZA W OSOCZU,82,mg/dl,,70-99 (FPG),Metabolic Health,Glucose,mg/dl
+2023-03-15,2,TRIGLICERYDY,40,mg/dl,,<150,Cardiac Health & Coagulation,Triglycerides,mg/dL
+2023-03-15,2,CHOLESTEROL CAŁK.,117,mg/dl,,115 - 190,Cardiac Health & Coagulation,Cholesterol Total,mg/dL
+2023-03-15,2,HDL CHOLESTEROL,28,mg/dl,↓,M >=40 / F >=45,Cardiac Health & Coagulation,Cholesterol HDL,mg/dL
+2023-03-15,2,LDL CHOLESTEROL,81,mg/dl,,<116 low / <100 moderate / <70 high / <55 very high risk,Cardiac Health & Coagulation,Cholesterol LDL,mg/dl
+2023-03-15,2,CHOLESTEROL NIE-HDL,89,mg/dl,,<145 low / <130 moderate / <100 high / <85 very high risk,Cardiac Health & Coagulation,Cholesterol Non-HDL,mg/dL
+2023-03-15,2,MOCZNIK,44,mg/dl,,19-44,Metabolic Health,Urea,mg/dL
+2023-03-15,2,KREATYNINA,0.96,mg/dl,,0.72-1.25,Metabolic Health,Creatinine,mg/dl
+2023-03-15,2,GFR wg MDRD,>60.0,,,>60 (age >18),Metabolic Health,eGFR (MDRD),
+2023-03-15,2,KWAS MOCZOWY,4.1,mg/dl,,3.5-7.2 / <6.0 gout treatment / <5.0 high CV risk,Metabolic Health,Uric Acid,mg/dl
+2023-03-15,2,BIAŁKO,77,g/l,,64 - 83,Proteinogram,Total Protein,g/L
+2023-03-15,2,WAPŃ W SUROWICY,9.5,mg/dl,,8.4 - 10.2,Micronutrients,Calcium (Total),mg/dL
+2023-03-15,2,MAGNEZ,2.04,mg/dl,,1.58-2.55,Micronutrients,Magnesium,mg/dl
+2023-03-15,2,ALAT,22,U/l,,<45,Metabolic Health,ALT,U/L
+2023-03-15,3,ASPAT,33,U/l,,<35,Metabolic Health,AST,U/L
+2023-03-15,3,GGTP,14,U/l,,11-59,Metabolic Health,GGTP,U/L
+2023-03-15,3,KINAZA KREATYNOWA,304,U/l,↑,30-200,Cardiac Health & Coagulation,Creatine Kinase (CK),U/L
+2023-03-15,3,CRP,<1.00,mg/l,,<5.0,Immunology & Inflammation,CRP (Conventional),mg/L
+2023-03-15,3,POTAS,4.1,mmol/l,,3.5-5.1,Micronutrients,Potassium,mmol/l
+2023-03-15,3,SÓD,137,mmol/l,,136-145,Micronutrients,Sodium,mmol/l
+2023-03-15,3,TSH,1.629,mIU/l,,0.42-3.8,Hormonal Panel,TSH,mIU/L
+2023-03-15,3,LH,2.9,mIU/ml,,0.57-12.07,Hormonal Panel,LH,mIU/mL
+2023-03-15,3,FSH,1.45,mIU/ml,,0.95 - 11.95,Hormonal Panel,FSH,mIU/mL
+2023-03-15,3,E2,149.0,pmol/l,,40 - 161,Hormonal Panel,Estradiol (E2),pmol/l
+2023-03-15,3,PRL,8.42,ng/ml,,3.46-19.4,Hormonal Panel,Prolactin,ng/mL
+2023-03-15,3,TST,13.51,nmol/l,,8.33-30.19,Hormonal Panel,Testosterone (Total),nmol/l
+2023-03-15,4,KORTYZOL W SUR.,10.1,ug/dl,,08-10 h 3.7-19.4 / 14-19 h 2.9-17.3,Hormonal Panel,Cortisol,ug/dl
+2023-03-15,4,FERRYTYNA,106.4,ng/ml,,22 - 275,Micronutrients,Ferritin,ng/ml
+2023-03-15,4,INSULINA,4.50,uIU/ml,,2.6-24.9,Metabolic Health,Insulin,uU/mL
+2023-03-15,4,CHLORKI,100,mmol/l,,98-107,Micronutrients,Chloride,mmol/l
+2023-03-15,4,HBs- antygen,Ujemny,,,negative,Infectious Diseases,HBsAg,Status
+2023-03-15,4,ANTY-HBS II,253.8,IU/l,,<10 negative / >=10 positive,Infectious Diseases,Anti-HBs,IU/l
+2023-03-15,4,ANTY-HCV II,Niereaktywny,,,non-reactive,Infectious Diseases,HCV,Status
+2023-03-15,4,O.WAALER ROSEGO,<8,IU/ml,,<8,Immunology & Inflammation,Waaler-Rose,IU/mL
+2023-03-15,5,TEST KIŁOWY PRZESIEW,0.07,S/CO,,<1 non-reactive / >=1 reactive,Infectious Diseases,Syphilis (WR Index),S/CO
+2023-03-15,5,HIV Ag/Ab Combo,Ujemny,,,negative,Infectious Diseases,HIV,Status
+2022-05-20,6,LEUKOCYTY [C30],5.22,G/l,,4.0-11.0,Morphology,Leukocytes,10^3/ul
+2022-05-20,6,ERYTROCYTY [C02],5.27,T/l,,4.5-6.5,Morphology,Erythrocytes,10^6/ul
+2022-05-20,6,HEMOGLOBINA,15.6,g/dl,,13.0-18.0,Morphology,Hemoglobin,g/dL
+2022-05-20,6,HEMATOKRYT,44.3,%,,40-52,Morphology,Hematocrit,%
+2022-05-20,6,MCV,84.1,fl,,77-95,Morphology,MCV,fL
+2022-05-20,6,MCH,29.6,pg,,27-32,Morphology,MCH,pg
+2022-05-20,6,MCHC,35.2,g/dl,,32 - 36,Morphology,MCHC,g/dL
+2022-05-20,6,RDW,12.7,%,,11.5-14.5,Morphology,RDW-CV,%
+2022-05-20,6,PŁYTKI KRWI [C66],290,G/l,,150-400,Morphology,Platelets,10^3/ul
+2022-05-20,6,MPV,10.6,fl,,9.4-12.6,Morphology,MPV,fL
+2022-05-20,6,NEUTROCYTY,1.75,G/l,↓,2.0-7.5,Morphology,Neutrophils,10^9/L
+2022-05-20,6,LIMFOCYTY,2.39,G/l,,1.5-4.5,Morphology,Lymphocytes,10^9/L
+2022-05-20,6,MONOCYTY,0.66,G/l,,0.2-0.8,Morphology,Monocytes,10^9/L
+2022-05-20,6,EOZYNOCYTY,0.36,G/l,,0.04-0.40,Morphology,Eosinophils,10^9/L
+2022-05-20,6,BAZOCYTY,0.05,G/l,,<0.10,Morphology,Basophils,10^9/L
+2022-05-20,6,% NEUTROCYTÓW,33.5,%,↓,37.0-75.0,Morphology,Neutrophils %,%
+2022-05-20,6,% LIMFOCYTÓW,45.8,%,,12.0-50.0,Morphology,Lymphocytes %,%
+2022-05-20,6,% MONOCYTÓW,12.6,%,↑,<12,Morphology,Monocytes %,%
+2022-05-20,6,% EOZYNOCYTÓW,6.9,%,,<7.0,Morphology,Eosinophils %,%
+2022-05-20,6,% BAZOCYTÓW,1.0,%,,<2.0,Morphology,Basophils %,%
+2022-05-20,6,IG,0.01,G/l,,< 0.04,Morphology,Immature Granulocytes,10^9/L
+2022-05-20,6,% IG,0.2,%,,< 0.6,Morphology,Immature Granulocytes %,%
+2022-05-20,6,GLUKOZA W OSOCZU,83,mg/dl,,70-99 (FPG),Metabolic Health,Glucose,mg/dl
+2022-05-20,6,CHOLESTEROL CAŁK.,130,mg/dl,,115 - 190,Cardiac Health & Coagulation,Cholesterol Total,mg/dL
+2022-05-20,7,TRIGLICERYDY,36,mg/dl,,<150,Cardiac Health & Coagulation,Triglycerides,mg/dL
+2022-05-20,7,HDL-CHOL.,41,mg/dl,,M >=40 / F >=45,Cardiac Health & Coagulation,Cholesterol HDL,mg/dL
+2022-05-20,7,BIAŁKO,77,g/l,,64 - 83,Proteinogram,Total Protein,g/L
+2022-05-20,7,MAGNEZ,1.96,mg/dl,,1.58-2.55,Micronutrients,Magnesium,mg/dl
+2022-05-20,7,ALAT,17,U/l,,<45,Metabolic Health,ALT,U/L
+2022-05-20,7,ASPAT,27,U/l,,<35,Metabolic Health,AST,U/L
+2022-05-20,7,KINAZA KREATYNOWA,443,U/l,↑,30-200,Cardiac Health & Coagulation,Creatine Kinase (CK),U/L
+2022-05-20,7,POTAS,4.2,mmol/l,,3.5-5.1,Micronutrients,Potassium,mmol/l
+2022-05-20,7,SÓD,141,mmol/l,,136-145,Micronutrients,Sodium,mmol/l
+2022-05-20,7,TSH,1.381,mIU/l,,0.42-3.8,Hormonal Panel,TSH,mIU/L
+2022-05-20,7,TST,25.20,nmol/l,,8.33-30.19,Hormonal Panel,Testosterone (Total),nmol/l
+2022-05-20,7,KORTYZOL W SUR.,9.5,ug/dl,,08-10 h 3.7-19.4 / 14-19 h 2.9-17.3,Hormonal Panel,Cortisol,ug/dl
+2022-05-20,7,IgE,17,IU/ml,,<100,Immunology & Inflammation,IgE (Total),IU/mL
+2022-05-20,8,FERRYTYNA,176.4,ng/ml,,22 - 275,Micronutrients,Ferritin,ng/ml
+2022-05-20,8,INSULINA,4.30,uIU/ml,,2.6-24.9,Metabolic Health,Insulin,uU/mL
+2022-05-20,8,25(OH)D,54.20,ng/ml,,30 - 100,Micronutrients,Vitamin D3,ng/ml
+2022-05-20,8,LDL wyliczony,82,mg/dl,,<115 low or moderate / <100 high / <70 very high risk,Cardiac Health & Coagulation,Cholesterol LDL,mg/dl
+2022-05-20,8,O.WAALER ROSEGO,<8,IU/ml,,<8,Immunology & Inflammation,Waaler-Rose,IU/mL
+2022-05-20,8,WOLNY TESTOSTERON,12.72,pg/ml,,1.0 - 28.28,Hormonal Panel,Testosterone (Free),pg/ml
+2022-05-20,8,OB,2,mm/godz.,,<=15,Immunology & Inflammation,ESR,mm/h
+2022-05-20,9,GRUPA,A,,,,Morphology,ABO Group,Status
+2022-05-20,9,Rh D,- (ujemny),,,,Morphology,Rh D,Status
+2022-05-20,9,PRZECIWCIAŁA,przeciwciał odpornościowych do antygenów krwinek czerwonych nie wykryto,,,,Morphology,Red Cell Antibody Screen,Status
+2022-05-20,9,POTW,Nie,,,,Morphology,Confirmation (POTW),Status
+2022-05-20,10,Pyłek bylicy (w06),< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,Mugwort Pollen (w06),kU/l
+2022-05-20,10,Naskórek psa (e2/e5),< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,Dog Dander (e2/e5),kU/l
+2022-05-20,10,Naskórek kota (e01),< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,Cat Dander (e01),kU/l
+2022-05-20,10,D. pteronyssinus d1,< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,D. pteronyssinus (d1),kU/l
+2022-05-20,10,D.farinae (d02),0.27,kU/l,↑,Class 0 <0.35,Immunology & Inflammation,D. farinae (d02),kU/l
+2022-05-20,10,Pyłek leszczyny (t04),< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,Hazel Pollen (t04),kU/l
+2022-05-20,10,Pyłek brzozy (t03),< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,Birch Pollen (t03),kU/l
+2022-05-20,10,Asp. fumigatus (m03),< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,A. fumigatus (m03),kU/l
+2022-05-20,10,Alt. alternata (m06),< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,A. alternata (m06),kU/l
+2022-05-20,10,Cladosp. herbarum (m02),< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,C. herbarum (m02),kU/l
+2022-05-20,10,Tymotka łąkowa (g06),< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,Timothy Grass (g06),kU/l
+2022-05-20,10,Naskórek konia (e03),< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,Horse Dander (e03),kU/l
+2022-05-20,10,Pyłek olszyny szarej (t02),< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,Grey Alder Pollen (t02),kU/l
+2022-05-20,10,Pyłek dębu (t07),< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,Oak Pollen (t07),kU/l
+2022-05-20,10,Pyłek żyta (g12),< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,Rye Pollen (g12),kU/l
+2022-05-20,10,Pyłek P.lanceolata (w09),< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,P. lanceolata Pollen (w09),kU/l
+2022-05-20,10,Naskórek ś. morskiej (e06),< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,Guinea Pig Dander (e06),kU/l
+2022-05-20,10,Naskórek chomika e84,< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,Hamster Dander (e84),kU/l
+2022-05-20,10,Naskórek królika e82,< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,Rabbit Dander (e82),kU/l
+2022-05-20,10,Pen. notatum (m01),< 0.15,kU/l,,Class 0 <0.35,Immunology & Inflammation,P. notatum (m01),kU/l
+2019-10-07,12,LEUKOCYTY [C30],7.50,G/l,,4.0-11.0,Morphology,Leukocytes,10^3/ul
+2019-10-07,12,ERYTROCYTY [C02],5.02,T/l,,4.5-6.5,Morphology,Erythrocytes,10^6/ul
+2019-10-07,12,HEMOGLOBINA,14.9,g/dl,,13.0-18.0,Morphology,Hemoglobin,g/dL
+2019-10-07,12,HEMATOKRYT,43.3,%,,40-52,Morphology,Hematocrit,%
+2019-10-07,12,MCV,86.3,fl,,77-95,Morphology,MCV,fL
+2019-10-07,12,MCH,29.7,pg,,27-32,Morphology,MCH,pg
+2019-10-07,12,MCHC,34.4,g/dl,,32 - 36,Morphology,MCHC,g/dL
+2019-10-07,12,RDW,13.2,%,,11.5-14.5,Morphology,RDW-CV,%
+2019-10-07,12,PŁYTKI KRWI [C66],306,G/l,,150-400,Morphology,Platelets,10^3/ul
+2019-10-07,12,MPV,10.4,fl,,9.4-12.6,Morphology,MPV,fL
+2019-10-07,12,NEUTROCYTY,3.08,G/l,,2.0-7.5,Morphology,Neutrophils,10^9/L
+2019-10-07,12,LIMFOCYTY,2.83,G/l,,1.5-4.5,Morphology,Lymphocytes,10^9/L
+2019-10-07,12,MONOCYTY,1.06,G/l,↑,0.2-0.8,Morphology,Monocytes,10^9/L
+2019-10-07,12,EOZYNOCYTY,0.41,G/l,↑,0.04-0.40,Morphology,Eosinophils,10^9/L
+2019-10-07,12,BAZOCYTY,0.09,G/l,,<0.10,Morphology,Basophils,10^9/L
+2019-10-07,12,% NEUTROCYTÓW,41.1,%,,37.0-75.0,Morphology,Neutrophils %,%
+2019-10-07,12,% LIMFOCYTÓW,37.7,%,,12.0-50.0,Morphology,Lymphocytes %,%
+2019-10-07,12,% MONOCYTÓW,14.1,%,↑,<12,Morphology,Monocytes %,%
+2019-10-07,12,% EOZYNOCYTÓW,5.5,%,,<7.0,Morphology,Eosinophils %,%
+2019-10-07,12,% BAZOCYTÓW,1.2,%,,<2.0,Morphology,Basophils %,%
+2019-10-07,12,IG,0.03,G/l,,< 0.04,Morphology,Immature Granulocytes,10^9/L
+2019-10-07,12,% IG,0.4,%,,< 0.6,Morphology,Immature Granulocytes %,%
+2019-10-07,12,TEST NA MALARIĘ,UJEMNY,,,negative,Infectious Diseases,Malaria Rapid Test,Status
+2019-10-07,13,GLUKOZA W OSOCZU,90,mg/dl,,70-99 (FPG),Metabolic Health,Glucose,mg/dl
+2019-10-07,13,KREATYNINA,1.19,mg/dl,,0.72-1.25,Metabolic Health,Creatinine,mg/dl
+2019-10-07,13,GFR wg MDRD,>60.0,,,>60 (age >18),Metabolic Health,eGFR (MDRD),
+2019-10-07,13,BILIRUBINA,0.64,mg/dl,,0.3-1.2,Metabolic Health,Bilirubin Total,mg/dL
+2019-10-07,13,SÓD,137,mmol/l,,136-145,Micronutrients,Sodium,mmol/l
+2019-10-07,13,POTAS,4.1,mmol/l,,3.5-5.1,Micronutrients,Potassium,mmol/l
+2019-10-07,13,CHLORKI,98,mmol/l,,98-107,Micronutrients,Chloride,mmol/l
+2019-10-07,13,ALAT,14,U/l,,<45,Metabolic Health,ALT,U/L
+2019-10-07,13,GGTP,19,U/l,,11-59,Metabolic Health,GGTP,U/L
+2019-10-07,13,CRP,2.20,mg/l,,<5.0,Immunology & Inflammation,CRP (Conventional),mg/L
+2019-10-07,13,D-DIMER,190 / <190,ng/ml FEU,,< 500 ng/ml FEU,Cardiac Health & Coagulation,D-dimer (FEU),ng/ml FEU
+2019-09-24,15,PŁYTKI KRWI,morfologia krwinek prawidłowa.,,,,Morphology,Platelet Morphology,Status
+2019-09-24,15,ERYTROCYTY,morfologia krwinek prawidłowa.,,,,Morphology,Erythrocyte Morphology,Status
+2019-09-24,15,LEUKOCYTY,morfologia krwinek prawidłowa.,,,,Morphology,Leukocyte Morphology,Status
+2019-09-24,15,METAMIELOCYTY,2.0,%,,,Morphology,Metamyelocytes,%
+2019-09-24,15,NEUTR. PAŁ.,4.0,%,,1-5 (adult),Morphology,Band Neutrophils,%
+2019-09-24,15,NEUTR. SEG.,35.0,%,,45-70,Morphology,Segmented Neutrophils,%
+2019-09-24,15,LIMFOCYTY,40.0,%,,20-45,Morphology,Lymphocytes (Manual),%
+2019-09-24,15,MONOCYTY,10.0,%,,3-8,Morphology,Monocytes (Manual),%
+2019-09-24,15,EOZYNOCYTY,5.0,%,,1-5,Morphology,Eosinophils (Manual),%
+2019-09-24,15,LIMF. REAKTYWNE,3.0,%,,,Morphology,Reactive Lymphocytes,%
+2019-09-24,15,LIMF. ZIARNISTE,1.0,%,↑,,Morphology,Granular Lymphocytes,%
+2019-09-24,16,LEUKOCYTY [C30],7.47,G/l,,4.0-11.0,Morphology,Leukocytes,10^3/ul
+2019-09-24,16,ERYTROCYTY [C02],5.19,T/l,,4.5-6.5,Morphology,Erythrocytes,10^6/ul
+2019-09-24,16,HEMOGLOBINA,15.4,g/dl,,13.0-18.0,Morphology,Hemoglobin,g/dL
+2019-09-24,16,HEMATOKRYT,44.7,%,,40-52,Morphology,Hematocrit,%
+2019-09-24,16,MCV,86.1,fl,,77-95,Morphology,MCV,fL
+2019-09-24,16,MCH,29.7,pg,,27-32,Morphology,MCH,pg
+2019-09-24,16,MCHC,34.5,g/dl,,32 - 36,Morphology,MCHC,g/dL
+2019-09-24,16,RDW,12.6,%,,11.5-14.5,Morphology,RDW-CV,%
+2019-09-24,16,PŁYTKI KRWI [C66],270,G/l,,150-400,Morphology,Platelets,10^3/ul
+2019-09-24,16,MPV,10.5,fl,,9.4-12.6,Morphology,MPV,fL
+2019-09-24,16,NEUTROCYTY,2.79,G/l,,2.0-7.5,Morphology,Neutrophils,10^9/L
+2019-09-24,16,LIMFOCYTY,3.05,G/l,,1.5-4.5,Morphology,Lymphocytes,10^9/L
+2019-09-24,16,MONOCYTY,0.65,G/l,,0.2-0.8,Morphology,Monocytes,10^9/L
+2019-09-24,16,EOZYNOCYTY,0.54,G/l,↑,0.04-0.40,Morphology,Eosinophils,10^9/L
+2019-09-24,16,BAZOCYTY,0.18,G/l,↑,<0.10,Morphology,Basophils,10^9/L
+2019-09-24,16,% NEUTROCYTÓW,37.4,%,,37.0-75.0,Morphology,Neutrophils %,%
+2019-09-24,16,% LIMFOCYTÓW,40.8,%,,12.0-50.0,Morphology,Lymphocytes %,%
+2019-09-24,16,% MONOCYTÓW,8.7,%,,<12,Morphology,Monocytes %,%
+2019-09-24,16,% EOZYNOCYTÓW,7.2,%,↑,<7.0,Morphology,Eosinophils %,%
+2019-09-24,16,% BAZOCYTÓW,2.4,%,↑,<2.0,Morphology,Basophils %,%
+2019-09-24,16,IG,0.26,G/l,↑↑↑,< 0.04,Morphology,Immature Granulocytes,10^9/L
+2019-09-24,16,% IG,3.5,%,↑↑↑,< 0.6,Morphology,Immature Granulocytes %,%
+2019-09-24,16,TEST NA MALARIĘ,UJEMNY (-),,,negative,Infectious Diseases,Malaria Rapid Test,Status
+2019-09-24,17,GLUKOZA W OSOCZU,95,mg/dl,,70-99 (FPG),Metabolic Health,Glucose,mg/dl
+2019-09-24,17,KREATYNINA,0.97,mg/dl,,0.72-1.25,Metabolic Health,Creatinine,mg/dl
+2019-09-24,17,GFR wg MDRD,>60.0,,,>60 (age >18),Metabolic Health,eGFR (MDRD),
+2019-09-24,17,BILIRUBINA,0.41,mg/dl,,0.3-1.2,Metabolic Health,Bilirubin Total,mg/dL
+2019-09-24,17,SÓD,140,mmol/l,,136-145,Micronutrients,Sodium,mmol/l
+2019-09-24,17,POTAS,3.7,mmol/l,,3.5-5.1,Micronutrients,Potassium,mmol/l
+2019-09-24,17,CHLORKI,101,mmol/l,,98-107,Micronutrients,Chloride,mmol/l
+2019-09-24,17,ALAT,10,U/l,,<45,Metabolic Health,ALT,U/L
+2019-09-24,17,GGTP,20,U/l,,11-59,Metabolic Health,GGTP,U/L
+2019-09-24,17,CRP,34.70,mg/l,↑,<5.0,Immunology & Inflammation,CRP (Conventional),mg/L
+2019-09-24,17,INR,1.03,,,0.8 -1.2,Cardiac Health & Coagulation,INR,
+2019-09-24,17,WSK. PROTROMB.,96.8,%,,80-120,Cardiac Health & Coagulation,Prothrombin Index,%
+2019-09-24,17,PT,12.5,sek.,,10-15,Cardiac Health & Coagulation,PT,sec
+2019-09-24,18,D-DIMER,374,ng/ml FEU,,< 500 ng/ml FEU,Cardiac Health & Coagulation,D-dimer (FEU),ng/ml FEU
+2019-09-22,19,Toksyna A,UJEMNY (-),,,negative,Stool Analysis,C. difficile Toxin A,Status
+2019-09-22,19,Toksyna B,UJEMNY (-),,,negative,Stool Analysis,C. difficile Toxin B,Status
+2019-09-21,20,LEUKOCYTY [C30],11.69,G/l,↑,4.0-11.0,Morphology,Leukocytes,10^3/ul
+2019-09-21,20,ERYTROCYTY [C02],4.91,T/l,,4.5-6.5,Morphology,Erythrocytes,10^6/ul
+2019-09-21,20,HEMOGLOBINA,14.4,g/dl,,13.0-18.0,Morphology,Hemoglobin,g/dL
+2019-09-21,20,HEMATOKRYT,41.7,%,,40-52,Morphology,Hematocrit,%
+2019-09-21,20,MCV,84.9,fl,,77-95,Morphology,MCV,fL
+2019-09-21,20,MCH,29.3,pg,,27-32,Morphology,MCH,pg
+2019-09-21,20,MCHC,34.5,g/dl,,32 - 36,Morphology,MCHC,g/dL
+2019-09-21,20,RDW,12.4,%,,11.5-14.5,Morphology,RDW-CV,%
+2019-09-21,20,PŁYTKI KRWI [C66],198,G/l,,150-400,Morphology,Platelets,10^3/ul
+2019-09-21,20,MPV,10.3,fl,,9.4-12.6,Morphology,MPV,fL
+2019-09-21,20,NEUTROCYTY,7.31,G/l,,2.0-7.5,Morphology,Neutrophils,10^9/L
+2019-09-21,20,LIMFOCYTY,2.05,G/l,,1.5-4.5,Morphology,Lymphocytes,10^9/L
+2019-09-21,20,MONOCYTY,1.99,G/l,↑,0.2-0.8,Morphology,Monocytes,10^9/L
+2019-09-21,20,EOZYNOCYTY,0.23,G/l,,0.04-0.40,Morphology,Eosinophils,10^9/L
+2019-09-21,20,BAZOCYTY,0.06,G/l,,<0.10,Morphology,Basophils,10^9/L
+2019-09-21,20,% NEUTROCYTÓW,62.6,%,,37.0-75.0,Morphology,Neutrophils %,%
+2019-09-21,20,% LIMFOCYTÓW,17.5,%,,12.0-50.0,Morphology,Lymphocytes %,%
+2019-09-21,20,% MONOCYTÓW,17.0,%,↑,<12,Morphology,Monocytes %,%
+2019-09-21,20,% EOZYNOCYTÓW,2.0,%,,<7.0,Morphology,Eosinophils %,%
+2019-09-21,20,% BAZOCYTÓW,0.5,%,,<2.0,Morphology,Basophils %,%
+2019-09-21,20,IG,0.05,G/l,↑,< 0.04,Morphology,Immature Granulocytes,10^9/L
+2019-09-21,20,% IG,0.4,%,,< 0.6,Morphology,Immature Granulocytes %,%
+2019-09-21,20,TEST NA MALARIĘ,UJEMNY (-),,,negative,Infectious Diseases,Malaria Rapid Test,Status
+2019-09-21,21,GLUKOZA W OSOCZU,108,mg/dl,↑,70-99 (FPG),Metabolic Health,Glucose,mg/dl
+2019-09-21,21,KREATYNINA,1.16,mg/dl,,0.72-1.25,Metabolic Health,Creatinine,mg/dl
+2019-09-21,21,GFR wg MDRD,>60.0,,,>60 (age >18),Metabolic Health,eGFR (MDRD),
+2019-09-21,21,BILIRUBINA,0.57,mg/dl,,0.3-1.2,Metabolic Health,Bilirubin Total,mg/dL
+2019-09-21,21,SÓD,138,mmol/l,,136-145,Micronutrients,Sodium,mmol/l
+2019-09-21,21,POTAS,3.6,mmol/l,,3.5-5.1,Micronutrients,Potassium,mmol/l
+2019-09-21,21,CHLORKI,100,mmol/l,,98-107,Micronutrients,Chloride,mmol/l
+2019-09-21,21,ALAT,10,U/l,,<45,Metabolic Health,ALT,U/L
+2019-09-21,21,GGTP,19,U/l,,11-59,Metabolic Health,GGTP,U/L
+2019-09-21,21,CRP,122.30,mg/l,↑↑↑,<5.0,Immunology & Inflammation,CRP (Conventional),mg/L
+2019-09-21,22,INR,1.16,,,0.8 -1.2,Cardiac Health & Coagulation,INR,
+2019-09-21,22,WSK. PROTROMB.,87.1,%,,80-120,Cardiac Health & Coagulation,Prothrombin Index,%
+2019-09-21,22,PT,13.9,sek.,,10-15,Cardiac Health & Coagulation,PT,sec
+2019-09-21,22,D-DIMER,693,ng/ml FEU,↑,< 500 ng/ml FEU,Cardiac Health & Coagulation,D-dimer (FEU),ng/ml FEU
+2019-09-21,22,MALARIA-PREPARATY,UJEMNY,,,negative,Infectious Diseases,Malaria Microscopy,Status
+2019-09-04,23,LEUKOCYTY [C30],7.53,G/l,,4.0-11.0,Morphology,Leukocytes,10^3/ul
+2019-09-04,23,ERYTROCYTY [C02],5.33,T/l,,4.5-6.5,Morphology,Erythrocytes,10^6/ul
+2019-09-04,23,HEMOGLOBINA,15.9,g/dl,,13.0-18.0,Morphology,Hemoglobin,g/dL
+2019-09-04,23,HEMATOKRYT,45.3,%,,40-52,Morphology,Hematocrit,%
+2019-09-04,23,MCV,85.0,fl,,77-95,Morphology,MCV,fL
+2019-09-04,23,MCH,29.8,pg,,27-32,Morphology,MCH,pg
+2019-09-04,23,MCHC,35.1,g/dl,,32 - 36,Morphology,MCHC,g/dL
+2019-09-04,23,RDW,12.7,%,,11.5-14.5,Morphology,RDW-CV,%
+2019-09-04,23,PŁYTKI KRWI [C66],246,G/l,,150-400,Morphology,Platelets,10^3/ul
+2019-09-04,23,MPV,10.3,fl,,9.4-12.6,Morphology,MPV,fL
+2019-09-04,23,NEUTROCYTY,2.36,G/l,,2.0-7.5,Morphology,Neutrophils,10^9/L
+2019-09-04,23,LIMFOCYTY,3.41,G/l,,1.5-4.5,Morphology,Lymphocytes,10^9/L
+2019-09-04,23,MONOCYTY,0.85,G/l,↑,0.2-0.8,Morphology,Monocytes,10^9/L
+2019-09-04,23,EOZYNOCYTY,0.82,G/l,↑,0.04-0.40,Morphology,Eosinophils,10^9/L
+2019-09-04,23,BAZOCYTY,0.07,G/l,,<0.10,Morphology,Basophils,10^9/L
+2019-09-04,23,% NEUTROCYTÓW,31.3,%,↓,37.0-75.0,Morphology,Neutrophils %,%
+2019-09-04,23,% LIMFOCYTÓW,45.3,%,,12.0-50.0,Morphology,Lymphocytes %,%
+2019-09-04,23,% MONOCYTÓW,11.3,%,,<12,Morphology,Monocytes %,%
+2019-09-04,23,% EOZYNOCYTÓW,10.9,%,↑,<7.0,Morphology,Eosinophils %,%
+2019-09-04,23,% BAZOCYTÓW,0.9,%,,<2.0,Morphology,Basophils %,%
+2019-09-04,23,IG,0.02,G/l,,< 0.04,Morphology,Immature Granulocytes,10^9/L
+2019-09-04,23,% IG,0.3,%,,< 0.6,Morphology,Immature Granulocytes %,%
+2019-09-04,24,GLUKOZA,UJEMNY,,,ujemny,Urinalysis (General),Glucose,mg/dL
+2019-09-04,24,BILIRUBINA,UJEMNY,,,ujemny,Urinalysis (General),Bilirubin,
+2019-09-04,24,CIAŁA KETONOWE [A11],UJEMNY,,,ujemny,Urinalysis (General),Ketones,mg/dL
+2019-09-04,24,CIĘŻAR WŁAŚCIWY,1.015,,,1.005-1.030,Urinalysis (General),Specific Gravity,g/ml
+2019-09-04,24,ERYTROCYTY [A13],UJEMNY,,,ujemny,Urinalysis (General),Erythrocytes (Strip),ery/uL
+2019-09-04,24,PH,5,,,5.0-8.0,Urinalysis (General),pH,
+2019-09-04,24,BIAŁKO,UJEMNY,,,ujemny,Urinalysis (General),Protein,mg/dL
+2019-09-04,24,UROBILINOGEN,W NORMIE,,,w normie,Urinalysis (General),Urobilinogen,mg/dL
+2019-09-04,24,AZOTYNY,UJEMNY,,,ujemny,Urinalysis (General),Nitrites,
+2019-09-04,24,LEUKOCYTY [A14],UJEMNY,,,ujemny,Urinalysis (General),Leukocytes (Strip),leu/uL
+2019-09-04,24,KOLOR,ŻÓŁTY,,,,Urinalysis (General),Color,
+2019-09-04,24,PRZEJRZYSTOŚĆ,PRZEJRZYSTY,,,,Urinalysis (General),Transparency,
+2019-09-04,24,GLUKOZA W OSOCZU,86,mg/dl,,70-99 (FPG),Metabolic Health,Glucose,mg/dl
+2019-09-04,24,CHOLESTEROL CAŁK.,153,mg/dl,,115 - 190,Cardiac Health & Coagulation,Cholesterol Total,mg/dL
+2019-09-04,24,TRIGLICERYDY,56,mg/dl,,<150,Cardiac Health & Coagulation,Triglycerides,mg/dL
+2019-09-04,24,HDL-CHOL.,36,mg/dl,↓,M >=40 / F >=45,Cardiac Health & Coagulation,Cholesterol HDL,mg/dL
+2019-09-04,24,MOCZNIK,34,mg/dl,,19-44,Metabolic Health,Urea,mg/dL
+2019-09-04,24,KREATYNINA,1.00,mg/dl,,0.72-1.25,Metabolic Health,Creatinine,mg/dl
+2019-09-04,24,GFR wg MDRD,>60.0,,,>60 (age >18),Metabolic Health,eGFR (MDRD),
+2019-09-04,25,ALAT,18,U/l,,<45,Metabolic Health,ALT,U/L
+2019-09-04,25,ASPAT,30,U/l,,<35,Metabolic Health,AST,U/L
+2019-09-04,25,AMYLAZA,49,U/l,,23 - 96,Metabolic Health,Amylase,U/L
+2019-09-04,25,POTAS,4.2,mmol/l,,3.5-5.1,Micronutrients,Potassium,mmol/l
+2019-09-04,25,SÓD,138,mmol/l,,136-145,Micronutrients,Sodium,mmol/l
+2019-09-04,25,CHLORKI,100,mmol/l,,98-107,Micronutrients,Chloride,mmol/l
+2019-09-04,25,LDL wyliczony,106,mg/dl,,<115 low or moderate / <100 high / <70 very high risk,Cardiac Health & Coagulation,Cholesterol LDL,mg/dl
+2019-09-04,25,OB,2,mm/godz.,,<=15,Immunology & Inflammation,ESR,mm/h
+2017-09-14,27,LEUKOCYTY [C30],5.96,G/l,,4.0-11.0,Morphology,Leukocytes,10^3/ul
+2017-09-14,27,ERYTROCYTY [C02],5.43,T/l,,4.5-6.5,Morphology,Erythrocytes,10^6/ul
+2017-09-14,27,HEMOGLOBINA,16.1,g/dl,,13.0-18.0,Morphology,Hemoglobin,g/dL
+2017-09-14,27,HEMATOKRYT,47.2,%,,40-52,Morphology,Hematocrit,%
+2017-09-14,27,MCV,86.9,fl,,77-95,Morphology,MCV,fL
+2017-09-14,27,MCH,29.7,pg,,27-32,Morphology,MCH,pg
+2017-09-14,27,MCHC,34.1,g/dl,,32 - 36,Morphology,MCHC,g/dL
+2017-09-14,27,RDW,12.7,%,,11.5-14.5,Morphology,RDW-CV,%
+2017-09-14,27,PŁYTKI KRWI [C66],258,G/l,,150-400,Morphology,Platelets,10^3/ul
+2017-09-14,27,MPV,10.4,fl,,9.4-12.6,Morphology,MPV,fL
+2017-09-14,27,NEUTROCYTY,2.17,G/l,,2.0-7.5,Morphology,Neutrophils,10^9/L
+2017-09-14,27,LIMFOCYTY,2.63,G/l,,1.5-4.5,Morphology,Lymphocytes,10^9/L
+2017-09-14,27,MONOCYTY,0.73,G/l,,0.2-0.8,Morphology,Monocytes,10^9/L
+2017-09-14,27,EOZYNOCYTY,0.35,G/l,,0.04-0.40,Morphology,Eosinophils,10^9/L
+2017-09-14,27,BAZOCYTY,0.06,G/l,,<0.10,Morphology,Basophils,10^9/L
+2017-09-14,27,% NEUTROCYTÓW,36.5,%,↓,37.0-75.0,Morphology,Neutrophils %,%
+2017-09-14,27,% LIMFOCYTÓW,44.1,%,,12.0-50.0,Morphology,Lymphocytes %,%
+2017-09-14,27,% MONOCYTÓW,12.2,%,↑,<12,Morphology,Monocytes %,%
+2017-09-14,27,% EOZYNOCYTÓW,5.9,%,,<7.0,Morphology,Eosinophils %,%
+2017-09-14,27,% BAZOCYTÓW,1.0,%,,<2.0,Morphology,Basophils %,%
+2017-09-14,27,IG,0.02,G/l,,< 0.04,Morphology,Immature Granulocytes,10^9/L
+2017-09-14,27,% IG,0.3,%,,< 0.6,Morphology,Immature Granulocytes %,%
+2017-09-14,28,GLUKOZA,UJEMNY,,,ujemny,Urinalysis (General),Glucose,mg/dL
+2017-09-14,28,BILIRUBINA,UJEMNY,,,ujemny,Urinalysis (General),Bilirubin,
+2017-09-14,28,CIAŁA KETONOWE [A11],UJEMNY,,,ujemny,Urinalysis (General),Ketones,mg/dL
+2017-09-14,28,CIĘŻAR WŁAŚCIWY,1.020,,,1.005-1.030,Urinalysis (General),Specific Gravity,g/ml
+2017-09-14,28,ERYTROCYTY [A13],UJEMNY,,,ujemny,Urinalysis (General),Erythrocytes (Strip),ery/uL
+2017-09-14,28,PH,5,,,5.0-8.0,Urinalysis (General),pH,
+2017-09-14,28,BIAŁKO,UJEMNY,,,ujemny,Urinalysis (General),Protein,mg/dL
+2017-09-14,28,UROBILINOGEN,W NORMIE,,,w normie,Urinalysis (General),Urobilinogen,mg/dL
+2017-09-14,28,AZOTYNY,UJEMNY,,,ujemny,Urinalysis (General),Nitrites,
+2017-09-14,28,LEUKOCYTY [A14],UJEMNY,,,ujemny,Urinalysis (General),Leukocytes (Strip),leu/uL
+2017-09-14,28,KOLOR,ŻÓŁTY,,,,Urinalysis (General),Color,
+2017-09-14,28,PRZEJRZYSTOŚĆ,PRZEJRZYSTY,,,,Urinalysis (General),Transparency,
+2017-09-14,28,GLUKOZA W OSOCZU,93,mg/dl,,70-99 (FPG),Metabolic Health,Glucose,mg/dl
+2017-09-14,28,OB,2,mm/godz.,,<=15,Immunology & Inflammation,ESR,mm/h
+2015-09-03,30,LEUKOCYTY [C30],7.85,G/l,,4.0-11.0,Morphology,Leukocytes,10^3/ul
+2015-09-03,30,ERYTROCYTY [C02],5.51,T/l,,4.5-6.5,Morphology,Erythrocytes,10^6/ul
+2015-09-03,30,HEMOGLOBINA,16.8,g/dl,,13.0-18.0,Morphology,Hemoglobin,g/dL
+2015-09-03,30,HEMATOKRYT,48.2,%,,40-52,Morphology,Hematocrit,%
+2015-09-03,30,MCV,87.5,fl,,77-95,Morphology,MCV,fL
+2015-09-03,30,MCH,30.5,pg,,27-32,Morphology,MCH,pg
+2015-09-03,30,MCHC,34.9,g/dl,,32 - 36,Morphology,MCHC,g/dL
+2015-09-03,30,RDW,13.3,%,,11.5-14.5,Morphology,RDW-CV,%
+2015-09-03,30,PŁYTKI KRWI [C66],229,G/l,,150-400,Morphology,Platelets,10^3/ul
+2015-09-03,30,MPV,11.4,fl,↑,8.0-11.0,Morphology,MPV,fL
+2015-09-03,30,NEUTROCYTY,2.88,G/l,,2.0-7.5,Morphology,Neutrophils,10^9/L
+2015-09-03,30,LIMFOCYTY,3.76,G/l,,1.5-4.5,Morphology,Lymphocytes,10^9/L
+2015-09-03,30,MONOCYTY,0.82,G/l,↑,0.2-0.8,Morphology,Monocytes,10^9/L
+2015-09-03,30,EOZYNOCYTY,0.36,G/l,,0.04-0.40,Morphology,Eosinophils,10^9/L
+2015-09-03,30,BAZOCYTY,0.03,G/l,,<0.10,Morphology,Basophils,10^9/L
+2015-09-03,30,% NEUTROCYTÓW,36.7,%,↓,37.0-75.0,Morphology,Neutrophils %,%
+2015-09-03,30,% LIMFOCYTÓW,47.9,%,,12.0-50.0,Morphology,Lymphocytes %,%
+2015-09-03,30,% MONOCYTÓW,10.4,%,,<12,Morphology,Monocytes %,%
+2015-09-03,30,% EOZYNOCYTÓW,4.6,%,,<7.0,Morphology,Eosinophils %,%
+2015-09-03,30,% BAZOCYTÓW,0.4,%,,<2.0,Morphology,Basophils %,%
+2015-09-03,31,GLUKOZA,UJEMNY,,,ujemny,Urinalysis (General),Glucose,mg/dL
+2015-09-03,31,BILIRUBINA,UJEMNY,,,ujemny,Urinalysis (General),Bilirubin,
+2015-09-03,31,CIAŁA KETONOWE [A11],UJEMNY,,,ujemny,Urinalysis (General),Ketones,mg/dL
+2015-09-03,31,CIĘŻAR WŁAŚCIWY,1.020,,,1.005-1.030,Urinalysis (General),Specific Gravity,g/ml
+2015-09-03,31,ERYTROCYTY [A13],UJEMNY,,,ujemny,Urinalysis (General),Erythrocytes (Strip),ery/uL
+2015-09-03,31,PH,5,,,5.0-8.0,Urinalysis (General),pH,
+2015-09-03,31,BIAŁKO,UJEMNY,,,ujemny,Urinalysis (General),Protein,mg/dL
+2015-09-03,31,UROBILINOGEN,W NORMIE,,,w normie,Urinalysis (General),Urobilinogen,mg/dL
+2015-09-03,31,AZOTYNY,UJEMNY,,,ujemny,Urinalysis (General),Nitrites,
+2015-09-03,31,LEUKOCYTY [A14],UJEMNY,,,ujemny,Urinalysis (General),Leukocytes (Strip),leu/uL
+2015-09-03,31,KOLOR,ŻÓŁTY,,,,Urinalysis (General),Color,
+2015-09-03,31,PRZEJRZYSTOŚĆ,PRZEJRZYSTY,,,,Urinalysis (General),Transparency,
+2015-09-03,31,GLUKOZA W OSOCZU,83,mg/dl,,70-99 (FPG),Metabolic Health,Glucose,mg/dl
+2015-09-03,31,CHOLESTEROL CAŁK.,145,mg/dl,,115 - 190,Cardiac Health & Coagulation,Cholesterol Total,mg/dL
+2015-09-03,31,OB,2,mm/godz.,,<=15,Immunology & Inflammation,ESR,mm/h

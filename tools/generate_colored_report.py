@@ -12,7 +12,7 @@ from tools.health_sync.monthly import CATEGORICAL_METRICS, METRICS, apply_report
 from tools.health_sync.report_layout import layout, counts
 from tools.health_sync.report_colors import PAGE_BACKGROUND, ALTERNATE_ROW_BACKGROUND, readable_text_color
 from tools.health_sync.ecg_records import render_ecg_html, render_ecg_md
-from tools.health_sync.lab_layout import ANA_ENA_MARKERS, lab_groups
+from tools.health_sync.lab_layout import ANA_ENA_MARKERS, POLYCHECK_MARKERS, lab_groups
 from tools.health_sync.result_bounds import bound_within_reference, bounded_comparison, is_bounded
 from tools.health_sync.number_display import compact_measurement, compact_reference
 from tools.health_sync.result_numbers import parse_reference, parse_result
@@ -2086,6 +2086,54 @@ result_notes = {
     ],
 }
 
+# Separate rows for methods, specimen types or units that cannot be pooled.
+# The shared comparison scale for existing rows is unchanged.
+additional_lab_rows = {
+    "Morphology": [
+        ("Platelet Morphology", "Status", "-"),
+        ("Erythrocyte Morphology", "Status", "-"),
+        ("Leukocyte Morphology", "Status", "-"),
+        ("Metamyelocytes", "%", "-"),
+        ("Band Neutrophils", "%", "1 - 5"),
+        ("Segmented Neutrophils", "%", "45 - 70"),
+        ("Lymphocytes (Manual)", "%", "20 - 45"),
+        ("Monocytes (Manual)", "%", "3 - 8"),
+        ("Eosinophils (Manual)", "%", "1 - 5"),
+        ("Reactive Lymphocytes", "%", "-"),
+        ("Granular Lymphocytes", "%", "-"),
+        ("ABO Group", "Status", "-"),
+        ("Rh D", "Status", "-"),
+        ("Red Cell Antibody Screen", "Status", "-"),
+        ("Confirmation (POTW)", "Status", "-"),
+    ],
+    "Metabolic Health": [
+        ("eGFR (MDRD)", "", "> 60"),
+        ("Urea", "mg/dL", "19 - 44"),
+        ("Amylase", "U/L", "23 - 96"),
+    ],
+    "Cardiac Health & Coagulation": [("D-dimer (FEU)", "ng/ml FEU", "< 500")],
+    "Micronutrients": [("Chloride", "mmol/l", "98 - 107")],
+    "Immunology & Inflammation": [
+        ("ESR", "mm/h", "<= 15"),
+        ("Waaler-Rose", "IU/mL", "< 8"),
+        ("IgE (Total)", "IU/mL", "< 100"),
+        *((name, "kU/l", "Class 0 < 0.35") for name in POLYCHECK_MARKERS),
+    ],
+    "Infectious Diseases": [
+        ("HBsAg", "Status", "negative"),
+        ("Syphilis (WR Index)", "S/CO", "< 1 non-reactive"),
+        ("Malaria Rapid Test", "Status", "negative"),
+        ("Malaria Microscopy", "Status", "negative"),
+    ],
+    "Stool Analysis": [
+        ("C. difficile Toxin A", "Status", "negative"),
+        ("C. difficile Toxin B", "Status", "negative"),
+    ],
+}
+for category, rows in additional_lab_rows.items():
+    for name, unit, reference in rows:
+        data[category].append((name, *("-" for _ in historical_date_columns), unit, reference))
+
 for result in HISTORICAL_LABS:
     category, marker, date = result["category"], result["marker"], result["date"]
     row = next(row for row in data[category] if row[0] == marker)
@@ -2099,6 +2147,8 @@ no_score_markers.add(("Infectious Diseases", "SARS-CoV-2 RT-PCR"))
 
 for category in {result["category"] for result in HISTORICAL_LABS}:
     dated_results = [result for result in HISTORICAL_LABS if result["category"] == category]
+    alab = [result for result in dated_results if result.get("source") == "ALAB"]
+    dated_results = [result for result in dated_results if result.get("source") != "ALAB"]
     for date in sorted({result["date"] for result in dated_results}, reverse=True):
         panel = [result for result in dated_results if result["date"] == date]
         markers = [result["marker"] for result in panel]
@@ -2112,6 +2162,42 @@ for category in {result["category"] for result in HISTORICAL_LABS}:
             "text": f"{date}: <a href='{HISTORICAL_LABS_SOURCE}'>source reports and original ranges</a>.{detail}",
             "placement": "date_header",
             "markers": [{"rows": markers, "target": "value", "dates": [date]}],
+        })
+
+    if alab:
+        # One shared note across the ALAB columns in each section.
+        dates = sorted({result["date"] for result in alab}, reverse=True)
+        detail = {
+            "Metabolic Health": " Fasting status is unknown. The report gives no unit for MDRD.",
+            "Hormonal Panel": " Both historical cortisol samples fall outside the printed time windows.",
+        }.get(category, "")
+        calculated_ldl = sorted(r["date"] for r in alab if r["marker"] == "Cholesterol LDL" and r["calculated"])
+        if calculated_ldl:
+            detail += " The lab calculated LDL on " + " and ".join(calculated_ldl) + "."
+        result_notes.setdefault(category, []).append({
+            "text": f"<a href='{HISTORICAL_LABS_SOURCE}#alab'>ALAB results, original ranges and flags</a>.{detail}",
+            "placement": "date_header",
+            "markers": [
+                {"rows": [r["marker"] for r in alab if r["date"] == date], "target": "value", "dates": [date]}
+                for date in dates
+            ],
+        })
+
+# Keep qualifications beside the affected results, separate from the shared source.
+for category, marker, date, detail in (
+    ("Cardiac Health & Coagulation", "D-dimer (FEU)", "2019-10-07",
+     "Page 13 shows 190 in the result column and &lt;190ng/ml FEU beside it. This entry is unscored."),
+    ("Immunology & Inflammation", "D. farinae (d02)", "2022-05-20",
+     "ALAB marked 0.27kU/l ↑ even though the printed class 0 range is &lt;0.35kU/l."),
+    ("Morphology", "Granular Lymphocytes", "2019-09-24",
+     "ALAB marked granular lymphocytes ↑ without printing a reference interval."),
+    ("Infectious Diseases", "Malaria Microscopy", "2019-09-21",
+     "No Plasmodium seen. The lab reported reduced diagnostic quality because the thick film was very thin."),
+):
+    if marker in lab_followups.get(date, {}).get(category, {}):
+        result_notes[category].append({
+            "text": detail,
+            "markers": [{"row": marker, "target": "value", "dates": [date]}],
         })
 
 for month, categories in lab_followups.items():

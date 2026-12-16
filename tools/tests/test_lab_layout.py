@@ -28,7 +28,7 @@ class LabLayoutTests(unittest.TestCase):
             ("Micronutrients", "Vitamin D3", ["Selenium"]),
             ("Infectious Diseases", "HIV", ["SARS-CoV-2 RT-PCR"]),
             ("Urine Chemistry", "Urine Protein", ["Urine Creatinine", "Urine Cystine/Creatinine"]),
-            ("Immunology & Inflammation", "CRP (hs)", ["CRP (Conventional)", "Anti-TPO", "IgA (Serum)"]),
+            ("Immunology & Inflammation", "CRP (hs)", ["ASO", "Anti-TPO", "IgA (Serum)"]),
         )
         for category, main_name, followup_names in cases:
             with self.subTest(category=category):

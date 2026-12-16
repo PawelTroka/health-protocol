@@ -464,57 +464,85 @@ Monthly device summaries<sup>6</sup> and classification counts<sup>7</sup> use r
 
 ## Morphology
 
-|  | Trend | 2026-09 | 2026-07 | 2026-01 | 2025-05 | 2025-01 | Unit | *Reference* |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Hemoglobin** | ⚪ | 🔵 15.30 | 🔵 15.80 | 🔵 15.40 | 🔵 16 | 🔵 15.70 | g/dL | 13 - 18; target 14 - 16.2 |
-| **Hematocrit** | ⚪ | 🔵 45.7 | 🔵 45.9 | 🔵 45.9 | 🔵 46.6 | 🔵 47.1 | % | 40 - 52; target 42 - 48 |
-| **Erythrocytes** | ⚪ | 🔵 5.3 | 🔵 5.3 | 🔵 5.20 | 🔵 5.37 | 🔵 5.31 | 10^6/ul | 4.5 - 6.5; target 4.8 - 5.6 |
-| **MCV** | ⚪ | 🔵 86.6 | 🔵 86.8 | 🔵 87.8 | 🔵 86.8 | 🔵 88.7 | fL | 80 - 98; target 84 - 92 |
-| **MCH** | ⚪ | 🔵 29 | 🔵 29.9 | 🔵 29.4 | 🔵 29.8 | 🔵 29.6 | pg | 27 - 32; target 29 - 31 |
-| **MCHC** | ⚪ | 🔵 33.5 | 🔵 34.4 | 🔵 33.6 | 🔵 34.3 | 🔵 33.3 | g/dL | 31 - 37; target 33 - 35 |
-| **RDW-CV** | 🟢 | 🔵 13.2 | 🔵 13.4 | 🔵 12.5 | 🔵 12.9 | 🔵 12.9 | % | 11.5 - 14.5; target <= 13.2 |
-| **RDW-SD** | ⚪ | 🔵 41.9 | 🔵 42 | 🔵 40.8 | - | 🔵 41.7 | fL | 35.1 - 43.9; target 36 - 42 |
-| **Leukocytes** | ⚪ | 🔵 7 | 🔵 7 | 🔵 7.7 | 🔵 5.5 | 🔵 9.1 | 10^3/ul | 4 - 11; target 4.5 - 8 |
-| **Neutrophils** | 🟠 | 🟢 1.9 | 🔵 2.7 | 🔵 2.3 | 🔵 2.22 | 🔵 3.83 | 10^9/L | 1.9 - 7; target 2 - 5 |
-| **Neutrophils %** | 🟠 | 🟡 26.40 ↓ | 🟡 39.10 ↓ | 🟡 30.50 ↓ | 🟢 40.30 ↓ | 🟢 42.10 ↓ | % | 45 - 70; target 45 - 60 |
-| **Lymphocytes** | ⚪ | 🔵 3.4 | 🔵 2.9 | 🟢 3.9 | 🔵 2.3 | 🔵 3.6 | 10^9/L | 1.5 - 4.5; target 1.5 - 3.5 |
-| **Lymphocytes %** | 🟠 | 🟡 47.9 ↑ | 🔵 41.6 | 🟡 50.3 ↑ | 🔵 40.9 | 🔵 39.5 | % | 25 - 45; target 25 - 40 |
-| **Monocytes** | ⚪ | 🔵 0.7 | 🔵 0.7 | 🟢 0.9 | 🔵 0.56 | 🟡 1.01 ↑ | 10^9/L | 0.1 - 0.9; target 0.2 - 0.8 |
-| **Monocytes %** | 🟢 | 🟡 9.5 ↑ | 🟡 10.4 ↑ | 🟡 11.9 ↑ | 🟡 10.1 ↑ | 🟡 11.1 ↑ | % | 2 - 9; target 2 - 8 |
-| **Eosinophils** | 🔴 | 🟠<sup>1</sup> 1.1 ↑ | 🟢<sup>1</sup> 0.5 | 🟢<sup>1</sup> 0.5 | 🟢<sup>1</sup> 0.42 | 🟡<sup>1</sup> 0.55 ↑ | 10^9/L | < 0.5; target <= 0.3 |
-| **Eosinophils %** | 🔴<sup>1</sup> | 🔴<sup>1</sup> 15.5 ↑ | 🟡<sup>1</sup> 7.7 ↑ | 🟡<sup>1</sup> 6.5 ↑ | 🟡<sup>1</sup> 7.6 ↑ | 🟡<sup>1</sup> 6 ↑ | % | 0 - 5; target <= 3 |
-| **Basophils** | 🔵 | 🔵 0 | 🟢 0.1 | 🟢 0.1 | 🔵 0.05 | 🔵 0.08 | 10^9/L | 0 - 0.10; target <= 0.08 |
-| **Basophils %** | 🔵 | 🔵 0.6 | 🟢 0.9 | 🔵 0.7 | 🟢 0.9 | 🟢 0.9 | % | 0 - 1; target <= 0.8 |
-| **Immature Granulocytes** | ⚪ | 🔵 0 | 🔵 0 | 🔵 0 | 🔵 0.01 | 🟢 0.04 | 10^9/L | < 0.04; target 0 |
-| **Immature Granulocytes %** | 🟢 | 🔵 0.1 | 🔵 0.3 | 🔵 0.1 | 🔵 0.2 | 🟢 0.4 | % | 0 - 0.5; target <= 0.3 |
-| **Platelets** | ⚪ | 🔵 255 | 🔵 230 | 🔵 265 | 🔵 228 | 🔵 305 | 10^3/ul | 150 - 400; target 180 - 300 |
-| **PCT** | ⚪ | 🔵 0.27 | 🔵 0.25 | 🔵 0.30 | - | 🔵 0.31 | % | 0.12 - 0.36; target 0.18 - 0.32 |
-| **PDW** | ⚪ | 🔵 13.5 | 🔵 14.1 | 🔵 13.8 | - | 🔵 10.9 | fL | 9.8 - 16.1; target 10 - 14 |
-| **MPV** | ⚪ | 🔵 10.7 | 🔵 11 | 🔵 11.3 | 🔵 10.6 | 🔵 10 | fL | 7 - 12; target 8 - 11 |
-| **P-LCR** | ⚪ | 🔵 30.8 | 🔵 33.4 | 🔵 35.3 | - | - | % | 19.2 - 47; target 20 - 40 |
+|  | Trend | 2026-09 | 2026-07 | 2026-01 | 2025-05 | 2025-01 | 2023-03-15<sup>2</sup> | 2022-05-20<sup>2</sup> | 2019-10-07<sup>2</sup> | 2019-09-24<sup>2</sup> | 2019-09-21<sup>2</sup> | 2019-09-04<sup>2</sup> | 2017-09-14<sup>2</sup> | 2015-09-03<sup>2</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Hemoglobin** | ⚪ | 🔵 15.30 | 🔵 15.80 | 🔵 15.40 | 🔵 16 | 🔵 15.70 | 🔵 16.4 | 🔵 15.6 | 🔵 14.9 | 🔵 15.4 | 🔵 14.4 | 🔵 15.9 | 🔵 16.1 | 🔵 16.8 | g/dL | 13 - 18; target 14 - 16.2 |
+| **Hematocrit** | ⚪ | 🔵 45.7 | 🔵 45.9 | 🔵 45.9 | 🔵 46.6 | 🔵 47.1 | 🔵 46.8 | 🔵 44.3 | 🔵 43.3 | 🔵 44.7 | 🔵 41.7 | 🔵 45.3 | 🔵 47.2 | 🔵 48.2 | % | 40 - 52; target 42 - 48 |
+| **Erythrocytes** | ⚪ | 🔵 5.3 | 🔵 5.3 | 🔵 5.20 | 🔵 5.37 | 🔵 5.31 | 🔵 5.41 | 🔵 5.27 | 🔵 5.02 | 🔵 5.19 | 🔵 4.91 | 🔵 5.33 | 🔵 5.43 | 🔵 5.51 | 10^6/ul | 4.5 - 6.5; target 4.8 - 5.6 |
+| **MCV** | ⚪ | 🔵 86.6 | 🔵 86.8 | 🔵 87.8 | 🔵 86.8 | 🔵 88.7 | 🔵 86.5 | 🔵 84.1 | 🔵 86.3 | 🔵 86.1 | 🔵 84.9 | 🔵 85 | 🔵 86.9 | 🔵 87.5 | fL | 80 - 98; target 84 - 92 |
+| **MCH** | ⚪ | 🔵 29 | 🔵 29.9 | 🔵 29.4 | 🔵 29.8 | 🔵 29.6 | 🔵 30.3 | 🔵 29.6 | 🔵 29.7 | 🔵 29.7 | 🔵 29.3 | 🔵 29.8 | 🔵 29.7 | 🔵 30.5 | pg | 27 - 32; target 29 - 31 |
+| **MCHC** | ⚪ | 🔵 33.5 | 🔵 34.4 | 🔵 33.6 | 🔵 34.3 | 🔵 33.3 | 🔵 35 | 🔵 35.2 | 🔵 34.4 | 🔵 34.5 | 🔵 34.5 | 🔵 35.1 | 🔵 34.1 | 🔵 34.9 | g/dL | 31 - 37; target 33 - 35 |
+| **RDW-CV** | 🟢 | 🔵 13.2 | 🔵 13.4 | 🔵 12.5 | 🔵 12.9 | 🔵 12.9 | 🟢 14 | 🔵 12.7 | 🔵 13.2 | 🔵 12.6 | 🔵 12.4 | 🔵 12.7 | 🔵 12.7 | 🔵 13.3 | % | 11.5 - 14.5; target <= 13.2 |
+| **RDW-SD** | ⚪ | 🔵 41.9 | 🔵 42 | 🔵 40.8 | - | 🔵 41.7 | - | - | - | - | - | - | - | - | fL | 35.1 - 43.9; target 36 - 42 |
+| **Leukocytes** | ⚪ | 🔵 7 | 🔵 7 | 🔵 7.7 | 🔵 5.5 | 🔵 9.1 | 🔵 6.22 | 🔵 5.22 | 🔵 7.50 | 🔵 7.47 | 🟡 11.69 ↑ | 🔵 7.53 | 🔵 5.96 | 🔵 7.85 | 10^3/ul | 4 - 11; target 4.5 - 8 |
+| **Neutrophils** | 🟠 | 🟢 1.9 | 🔵 2.7 | 🔵 2.3 | 🔵 2.22 | 🔵 3.83 | 🔵 2.50 | 🟡 1.75 ↓ | 🔵 3.08 | 🔵 2.79 | 🟡 7.31 ↑ | 🔵 2.36 | 🔵 2.17 | 🔵 2.88 | 10^9/L | 1.9 - 7; target 2 - 5 |
+| **Neutrophils %** | 🟠 | 🟡 26.40 ↓ | 🟡 39.10 ↓ | 🟡 30.50 ↓ | 🟢 40.30 ↓ | 🟢 42.10 ↓ | 🟢 40 ↓ | 🟡 33.5 ↓ | 🟢 41.1 ↓ | 🟡 37.4 ↓ | 🔵 62.6 | 🟡 31.3 ↓ | 🟡 36.5 ↓ | 🟡 36.7 ↓ | % | 45 - 70; target 45 - 60 |
+| **Lymphocytes** | ⚪ | 🔵 3.4 | 🔵 2.9 | 🟢 3.9 | 🔵 2.3 | 🔵 3.6 | 🔵 2.58 | 🔵 2.39 | 🔵 2.83 | 🔵 3.05 | 🔵 2.05 | 🔵 3.41 | 🔵 2.63 | 🔵 3.76 | 10^9/L | 1.5 - 4.5; target 1.5 - 3.5 |
+| **Lymphocytes %** | 🟠 | 🟡 47.9 ↑ | 🔵 41.6 | 🟡 50.3 ↑ | 🔵 40.9 | 🔵 39.5 | 🔵 41.5 | 🟡 45.8 ↑ | 🔵 37.7 | 🔵 40.8 | 🟡 17.5 ↓ | 🟡 45.3 ↑ | 🟢 44.1 | 🟡 47.9 ↑ | % | 25 - 45; target 25 - 40 |
+| **Monocytes** | ⚪ | 🔵 0.7 | 🔵 0.7 | 🟢 0.9 | 🔵 0.56 | 🟡 1.01 ↑ | 🔵 0.65 | 🔵 0.66 | 🟡 1.06 ↑ | 🔵 0.65 | 🟠 1.99 ↑ | 🟢 0.85 | 🔵 0.73 | 🔵 0.82 | 10^9/L | 0.1 - 0.9; target 0.2 - 0.8 |
+| **Monocytes %** | 🟢 | 🟡 9.5 ↑ | 🟡 10.4 ↑ | 🟡 11.9 ↑ | 🟡 10.1 ↑ | 🟡 11.1 ↑ | 🟡 10.5 ↑ | 🟡 12.6 ↑ | 🟡 14.1 ↑ | 🟢 8.7 | 🟡 17 ↑ | 🟡 11.3 ↑ | 🟡 12.2 ↑ | 🟡 10.4 ↑ | % | 2 - 9; target 2 - 8 |
+| **Eosinophils** | 🔴 | 🟠<sup>1</sup> 1.1 ↑ | 🟢<sup>1</sup> 0.5 | 🟢<sup>1</sup> 0.5 | 🟢<sup>1</sup> 0.42 | 🟡<sup>1</sup> 0.55 ↑ | 🟢 0.42 | 🔵 0.36 | 🟢 0.41 | 🟡 0.54 ↑ | 🔵 0.23 | 🟡 0.82 ↑ | 🔵 0.35 | 🔵 0.36 | 10^9/L | < 0.5; target <= 0.3 |
+| **Eosinophils %** | 🔴<sup>1</sup> | 🔴<sup>1</sup> 15.5 ↑ | 🟡<sup>1</sup> 7.7 ↑ | 🟡<sup>1</sup> 6.5 ↑ | 🟡<sup>1</sup> 7.6 ↑ | 🟡<sup>1</sup> 6 ↑ | 🟡 6.8 ↑ | 🟡 6.9 ↑ | 🟡 5.5 ↑ | 🟡 7.2 ↑ | 🔵 2 | 🟠 10.9 ↑ | 🟡 5.9 ↑ | 🟢 4.6 | % | 0 - 5; target <= 3 |
+| **Basophils** | 🔵 | 🔵 0 | 🟢 0.1 | 🟢 0.1 | 🔵 0.05 | 🔵 0.08 | 🔵 0.06 | 🔵 0.05 | 🟢 0.09 | 🟡 0.18 ↑ | 🔵 0.06 | 🔵 0.07 | 🔵 0.06 | 🔵 0.03 | 10^9/L | 0 - 0.10; target <= 0.08 |
+| **Basophils %** | 🔵 | 🔵 0.6 | 🟢 0.9 | 🔵 0.7 | 🟢 0.9 | 🟢 0.9 | 🟢 1 | 🟢 1 | 🟡 1.2 ↑ | 🟠 2.4 ↑ | 🔵 0.5 | 🟢 0.9 | 🟢 1 | 🔵 0.4 | % | 0 - 1; target <= 0.8 |
+| **Immature Granulocytes** | ⚪ | 🔵 0 | 🔵 0 | 🔵 0 | 🔵 0.01 | 🟢 0.04 | 🔵 0.01 | 🔵 0.01 | 🟢 0.03 | 🔴 0.26 ↑ | 🟡 0.05 ↑ | 🟢 0.02 | 🟢 0.02 | - | 10^9/L | < 0.04; target 0 |
+| **Immature Granulocytes %** | 🟢 | 🔵 0.1 | 🔵 0.3 | 🔵 0.1 | 🔵 0.2 | 🟢 0.4 | 🔵 0.2 | 🔵 0.2 | 🟢 0.4 | 🔴 3.5 ↑ | 🟢 0.4 | 🔵 0.3 | 🔵 0.3 | - | % | 0 - 0.5; target <= 0.3 |
+| **Platelets** | ⚪ | 🔵 255 | 🔵 230 | 🔵 265 | 🔵 228 | 🔵 305 | 🔵 286 | 🔵 290 | 🔵 306 | 🔵 270 | 🔵 198 | 🔵 246 | 🔵 258 | 🔵 229 | 10^3/ul | 150 - 400; target 180 - 300 |
+| **PCT** | ⚪ | 🔵 0.27 | 🔵 0.25 | 🔵 0.30 | - | 🔵 0.31 | - | - | - | - | - | - | - | - | % | 0.12 - 0.36; target 0.18 - 0.32 |
+| **PDW** | ⚪ | 🔵 13.5 | 🔵 14.1 | 🔵 13.8 | - | 🔵 10.9 | - | - | - | - | - | - | - | - | fL | 9.8 - 16.1; target 10 - 14 |
+| **MPV** | ⚪ | 🔵 10.7 | 🔵 11 | 🔵 11.3 | 🔵 10.6 | 🔵 10 | 🔵 10.6 | 🔵 10.6 | 🔵 10.4 | 🔵 10.5 | 🔵 10.3 | 🔵 10.3 | 🔵 10.4 | 🟢 11.4 | fL | 7 - 12; target 8 - 11 |
+| **P-LCR** | ⚪ | 🔵 30.8 | 🔵 33.4 | 🔵 35.3 | - | - | - | - | - | - | - | - | - | - | % | 19.2 - 47; target 20 - 40 |
+
+### Peripheral Blood Smear (Manual)
+
+|  | 2019-09-24<sup>2</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- |
+| **Platelet Morphology** | 🔵 Normal | Status | - |
+| **Erythrocyte Morphology** | 🔵 Normal | Status | - |
+| **Leukocyte Morphology** | 🔵 Normal | Status | - |
+| **Metamyelocytes** | 2 | % | - |
+| **Band Neutrophils** | 🔵 4 | % | 1 - 5 |
+| **Segmented Neutrophils** | 🟡 35 ↓ | % | 45 - 70 |
+| **Lymphocytes (Manual)** | 🔵 40 | % | 20 - 45 |
+| **Monocytes (Manual)** | 🟡 10 ↑ | % | 3 - 8 |
+| **Eosinophils (Manual)** | 🟢 5 | % | 1 - 5 |
+| **Reactive Lymphocytes** | 3 | % | - |
+| **Granular Lymphocytes** | 1<sup>3</sup> | % | - |
+
+### Blood Group & Antibody Screen
+
+|  | 2022-05-20<sup>2</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- |
+| **ABO Group** | A | Status | - |
+| **Rh D** | D negative | Status | - |
+| **Red Cell Antibody Screen** | 🔵 Not detected | Status | - |
+| **Confirmation (POTW)** | No | Status | - |
 
 **Notes:**
 <sup>1</sup> Eosinophils rose from 0.5 to 1.1 x 10^9/L and from 7.7% to 15.5% since July. Both September results are high; the cause remains under investigation.
+<sup>2</sup> <a href='results/Historical-Labs/Sources.md#alab'>ALAB results, original ranges and flags</a>.
+<sup>3</sup> ALAB marked granular lymphocytes ↑ without printing a reference interval.
 
 ## Urinalysis (General)
 
-|  | Trend | 2026-09 | 2026-07 | 2026-01 | 2025-05 | Unit | *Reference* |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Color** | - | 🔵 light yellow | 🔵 light yellow | 🔵 light yellow | 🔵 light yellow |  | - |
-| **Transparency** | ⚪ | 🔵 clear | 🔵 clear | 🔵 clear | 🔵 clear |  | clear |
-| **Specific Gravity** | ⚪<sup>1</sup> | 🟢 1.008 | 🟢 1.008 | 🟢 1.015 | 🟢 1.015 | g/ml | 1.005 - 1.03 |
-| **pH** | 🔵 | 🟢 6.5 | 🟢 5.5 | 🟢 5.5 | 🟢 6 |  | 5 - 8 |
-| **Protein** | ⚪ | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 not detected | mg/dL | not detected |
-| **Glucose** | ⚪ | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 not detected | mg/dL | not detected |
-| **Bilirubin** | ⚪ | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 not detected |  | not detected |
-| **Urobilinogen** | ⚪ | 🔵 normal | 🔵 normal | 🔵 normal | 🔵 normal | mg/dL | normal |
-| **Ketones** | ⚪ | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 not detected | mg/dL | not detected |
-| **Nitrites** | ⚪ | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 not detected |  | not detected |
-| **Leukocytes (Strip)** | ⚪ | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 not detected | leu/uL | not detected |
-| **Erythrocytes (Strip)** | ⚪ | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 not detected | ery/uL | not detected |
+|  | Trend | 2026-09 | 2026-07 | 2026-01 | 2025-05 | 2019-09-04<sup>2</sup> | 2017-09-14<sup>2</sup> | 2015-09-03<sup>2</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Color** | - | 🔵 light yellow | 🔵 light yellow | 🔵 light yellow | 🔵 light yellow | 🔵 yellow | 🔵 yellow | 🔵 yellow |  | - |
+| **Transparency** | ⚪ | 🔵 clear | 🔵 clear | 🔵 clear | 🔵 clear | 🔵 clear | 🔵 clear | 🔵 clear |  | clear |
+| **Specific Gravity** | ⚪<sup>1</sup> | 🟢 1.008 | 🟢 1.008 | 🟢 1.015 | 🟢 1.015 | 🟢 1.015 | 🟢 1.020 | 🟢 1.020 | g/ml | 1.005 - 1.03 |
+| **pH** | 🔵 | 🟢 6.5 | 🟢 5.5 | 🟢 5.5 | 🟢 6 | 🟢 5 | 🟢 5 | 🟢 5 |  | 5 - 8 |
+| **Protein** | ⚪ | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 Negative | 🔵 Negative | 🔵 Negative | mg/dL | not detected |
+| **Glucose** | ⚪ | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 Negative | 🔵 Negative | 🔵 Negative | mg/dL | not detected |
+| **Bilirubin** | ⚪ | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 Negative | 🔵 Negative | 🔵 Negative |  | not detected |
+| **Urobilinogen** | ⚪ | 🔵 normal | 🔵 normal | 🔵 normal | 🔵 normal | 🔵 normal | 🔵 normal | 🔵 normal | mg/dL | normal |
+| **Ketones** | ⚪ | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 Negative | 🔵 Negative | 🔵 Negative | mg/dL | not detected |
+| **Nitrites** | ⚪ | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 Negative | 🔵 Negative | 🔵 Negative |  | not detected |
+| **Leukocytes (Strip)** | ⚪ | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 Negative | 🔵 Negative | 🔵 Negative | leu/uL | not detected |
+| **Erythrocytes (Strip)** | ⚪ | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 not detected | 🔵 Negative | 🔵 Negative | 🔵 Negative | ery/uL | not detected |
 
 **Notes:**
 <sup>1</sup> Low specific gravity may reflect high hydration; interpret alongside the otherwise clean urinalysis and kidney markers.
+<sup>2</sup> <a href='results/Historical-Labs/Sources.md#alab'>ALAB results, original ranges and flags</a>.
 
 ## Urinalysis (Sediment)
 
@@ -581,57 +609,66 @@ Monthly device summaries<sup>6</sup> and classification counts<sup>7</sup> use r
 
 ### Glucose & Insulin
 
-|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2025-01 | 2015-01-14<sup>2</sup> | Unit | *Reference* |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Glucose** | ⚪ | 🔵 86 | 🔵 84 | 🔵 89 | 🔵 70 | - | mg/dl | 70 - 99; target 70 - 85 |
-| **HbA1c** | ⚪ | 🔵 5.3 | 🔵 5.18 | 🔵 5.3 | - | - | % | 4.8 - 5.9; target 4.8 - 5.3 |
-| **Insulin** | 🟢 | 🔵 8.6 | 🔵 11.2 | 🔵 8.9 | - | 🟢 16.4 | uU/mL | 2.6 - 24.9; target 2.6 - 8 |
+|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2025-01 | 2023-03-15<sup>3</sup> | 2022-05-20<sup>3</sup> | 2019-10-07<sup>3</sup> | 2019-09-24<sup>3</sup> | 2019-09-21<sup>3</sup> | 2019-09-04<sup>3</sup> | 2017-09-14<sup>3</sup> | 2015-09-03<sup>3</sup> | 2015-01-14<sup>2</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Glucose** | ⚪ | 🔵 86 | 🔵 84 | 🔵 89 | 🔵 70 | 🔵 82 | 🔵 83 | 🔵 90 | 🟢 95 | 🟡 108 ↑ | 🔵 86 | 🟢 93 | 🔵 83 | - | mg/dl | 70 - 99; target 70 - 85 |
+| **HbA1c** | ⚪ | 🔵 5.3 | 🔵 5.18 | 🔵 5.3 | - | - | - | - | - | - | - | - | - | - | % | 4.8 - 5.9; target 4.8 - 5.3 |
+| **Insulin** | 🟢 | 🔵 8.6 | 🔵 11.2 | 🔵 8.9 | - | 🔵 4.50 | 🔵 4.30 | - | - | - | - | - | - | 🟢 16.4 | uU/mL | 2.6 - 24.9; target 2.6 - 8 |
 
 ### Liver Function
 
-|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2025-01 | Unit | *Reference* |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **ALT** | 🟡<sup>1</sup> | 🔵 18 | 🔵 12 | 🔵 14 | - | U/L | < 41; target <= 20 |
-| **AST** | 🟡<sup>1</sup> | 🔵 33 | 🔵 20 | 🔵 25 | - | U/L | < 40; target 15 - 30 |
-| **GGTP** | 🟡 | 🔵 18 | 🔵 14 | 🔵 18 | 🔵 18 | U/L | < 60; target <= 20 |
-| **Bilirubin Total** | 🔵<sup>1</sup> | 🔵 0.61 | 🟢 0.20 | 🔵 0.39 | - | mg/dL | < 1.20; target 0.3 - 1 |
-| **Bilirubin Direct** | - | 🟡<sup>1</sup> 0.33 ↑ | - | - | - | mg/dL | < 0.3; target <= 0.2 |
-| **ALP** | ⚪ | 🔵 76 | - | 🔵 89 | - | U/L | 40 - 129; target 50 - 90 |
-| **Albumin** | - | 🔵 48.90 | - | - | - | g/l | 35 - 52; target 45 - 52 |
+|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2025-01 | 2023-03-15<sup>3</sup> | 2022-05-20<sup>3</sup> | 2019-10-07<sup>3</sup> | 2019-09-24<sup>3</sup> | 2019-09-21<sup>3</sup> | 2019-09-04<sup>3</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **ALT** | 🟡<sup>1</sup> | 🔵 18 | 🔵 12 | 🔵 14 | - | 🔵 22 | 🔵 17 | 🔵 14 | 🔵 10 | 🔵 10 | 🔵 18 | U/L | < 41; target <= 20 |
+| **AST** | 🟡<sup>1</sup> | 🔵 33 | 🔵 20 | 🔵 25 | - | 🔵 33 | 🔵 27 | - | - | - | 🔵 30 | U/L | < 40; target 15 - 30 |
+| **GGTP** | 🟡 | 🔵 18 | 🔵 14 | 🔵 18 | 🔵 18 | 🔵 14 | - | 🔵 19 | 🔵 20 | 🔵 19 | - | U/L | < 60; target <= 20 |
+| **Bilirubin Total** | 🔵<sup>1</sup> | 🔵 0.61 | 🟢 0.20 | 🔵 0.39 | - | - | - | 🔵 0.64 | 🔵 0.41 | 🔵 0.57 | - | mg/dL | < 1.20; target 0.3 - 1 |
+| **Bilirubin Direct** | - | 🟡<sup>1</sup> 0.33 ↑ | - | - | - | - | - | - | - | - | - | mg/dL | < 0.3; target <= 0.2 |
+| **ALP** | ⚪ | 🔵 76 | - | 🔵 89 | - | - | - | - | - | - | - | U/L | 40 - 129; target 50 - 90 |
+| **Albumin** | - | 🔵 48.90 | - | - | - | - | - | - | - | - | - | g/l | 35 - 52; target 45 - 52 |
 
 ### Kidney Function
 
-|  | Trend | 2026-07 | 2026-01 | 2025-05 | Unit | *Reference* |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Creatinine** | ⚪ | 🔵 0.96 | 🔵 0.93 | 🔵 0.93 | mg/dl | 0.70 - 1.20; target 0.80 - 1.10 |
-| **Cystatin C** | - | 🔵 0.80 | - | - | mg/l | 0.51 - 1.05; target 0.60 - 0.90 |
-| **eGFR** | - | 🔵 101.5 | 🟢 >60 | 🟢 >60 | ml/min/1.73m^2 | > 60; target 90 - 120 |
+|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2023-03-15<sup>3</sup> | 2019-10-07<sup>3</sup> | 2019-09-24<sup>3</sup> | 2019-09-21<sup>3</sup> | 2019-09-04<sup>3</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Creatinine** | ⚪ | 🔵 0.96 | 🔵 0.93 | 🔵 0.93 | 🔵 0.96 | 🟢 1.19 | 🔵 0.97 | 🟢 1.16 | 🔵 1 | mg/dl | 0.70 - 1.20; target 0.80 - 1.10 |
+| **Cystatin C** | - | 🔵 0.80 | - | - | - | - | - | - | - | mg/l | 0.51 - 1.05; target 0.60 - 0.90 |
+| **eGFR** | - | 🔵 101.5 | 🟢 >60 | 🟢 >60 | - | - | - | - | - | ml/min/1.73m^2 | > 60; target 90 - 120 |
+| **eGFR (MDRD)** | ⚪ | - | - | - | 🟢 >60 | 🟢 >60 | 🟢 >60 | 🟢 >60 | 🟢 >60 |  | > 60 |
+| **Urea** | 🟠 | - | - | - | 🟢 44 | - | - | - | 🔵 34 | mg/dL | 19 - 44 |
+
+### Additional Metabolic Markers
+
+|  | 2019-09-04<sup>3</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- |
+| **Amylase** | 🔵 49 | U/L | 23 - 96 |
 
 ### LDH & Uric Acid
 
-|  | Trend | 2026-09 | 2026-07 | 2026-01 | 2025-05 | Unit | *Reference* |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **LDH** | ⚪ | 🔵 130 | 🔵 152 | 🔵 123 | - | U/L | < 250; target 120 - 200 |
-| **Uric Acid** | 🟠 | 🟡 3 ↓ | 🔵 3.8 | 🟡 3.2 ↓ | 🔵 4.1 | mg/dl | 3.4 - 7; target 3.5 - 5.5 |
+|  | Trend | 2026-09 | 2026-07 | 2026-01 | 2025-05 | 2023-03-15<sup>3</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **LDH** | ⚪ | 🔵 130 | 🔵 152 | 🔵 123 | - | - | U/L | < 250; target 120 - 200 |
+| **Uric Acid** | 🟠 | 🟡 3 ↓ | 🔵 3.8 | 🟡 3.2 ↓ | 🔵 4.1 | 🔵 4.1 | mg/dl | 3.4 - 7; target 3.5 - 5.5 |
 
 **Notes:**
 <sup>1</sup> Liver enzymes remain within range, but trends are interpreted in the context of isotretinoin plus Fo-Ti. Fo-Ti is being discontinued because Polygonum multiflorum has documented liver-injury risk and little upside.
 <sup>2</sup> 2015-01-14: <a href='results/Historical-Labs/Sources.md'>source reports and original ranges</a>.
+<sup>3</sup> <a href='results/Historical-Labs/Sources.md#alab'>ALAB results, original ranges and flags</a>. Fasting status is unknown. The report gives no unit for MDRD.
 
 ## Cardiac Health & Coagulation
 
 ### Lipids & Apolipoproteins
 
-|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2025-01 | 2023-10-02<sup>3</sup> | Unit | *Reference* |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Cholesterol LDL** | 🟢 | 🔵 68 | 🔵 76 | 🔵 74 | 🔵 75 | 🔵 73 | mg/dl | < 115; target < 70 |
-| **Cholesterol Non-HDL** | 🟢 | 🔵 81 | 🔵 96 | - | - | 🔵 84 | mg/dL | < 130; target < 100 |
-| **Cholesterol HDL** | 🟡 | 🟡<sup>1</sup> 38 ↓ | 🟢 43 | 🟡 35 ↓ | - | 🟢 41 | mg/dL | > 40; target 55 - 80 |
-| **Cholesterol Total** | ⚪ | 🔵 118 | 🔵 138 | 🔵 119 | - | 🔵 125 | mg/dL | < 190; target 120 - 170 |
-| **Triglycerides** | 🟢 | 🔵 57 | 🔵 98 | 🔵 48 | 🔵 56 | 🔵 54 | mg/dL | < 150; target < 80 |
-| **Lipoprotein (a)** | ⚪ | 🔵 7.16 | 🔵 < 7 | - | - | - | nmol/l | < 75; target < 30 |
-| **ApoA1** | - | 🟡 1.05 ↓ | - | - | - | - | g/l | 1.10 - 2.05; target >= 1.20 |
-| **ApoB** | - | 🔵 0.60 | - | - | - | - | g/l | < 1; target < 0.65 |
+|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2025-01 | 2023-10-02<sup>3</sup> | 2023-03-15<sup>5</sup> | 2022-05-20<sup>5</sup> | 2019-09-04<sup>5</sup> | 2015-09-03<sup>5</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Cholesterol LDL** | 🟢 | 🔵 68 | 🔵 76 | 🔵 74 | 🔵 75 | 🔵 73 | 🔵 81 | 🔵 82 | 🟢 106 | - | mg/dl | < 115; target < 70 |
+| **Cholesterol Non-HDL** | 🟢 | 🔵 81 | 🔵 96 | - | - | 🔵 84 | 🔵 89 | - | - | - | mg/dL | < 130; target < 100 |
+| **Cholesterol HDL** | 🟡 | 🟡<sup>1</sup> 38 ↓ | 🟢 43 | 🟡 35 ↓ | - | 🟢 41 | 🟡 28 ↓ | 🟢 41 | 🟡 36 ↓ | - | mg/dL | > 40; target 55 - 80 |
+| **Cholesterol Total** | ⚪ | 🔵 118 | 🔵 138 | 🔵 119 | - | 🔵 125 | 🔵 117 | 🔵 130 | 🔵 153 | 🔵 145 | mg/dL | < 190; target 120 - 170 |
+| **Triglycerides** | 🟢 | 🔵 57 | 🔵 98 | 🔵 48 | 🔵 56 | 🔵 54 | 🔵 40 | 🔵 36 | 🔵 56 | - | mg/dL | < 150; target < 80 |
+| **Lipoprotein (a)** | ⚪ | 🔵 7.16 | 🔵 < 7 | - | - | - | - | - | - | - | nmol/l | < 75; target < 30 |
+| **ApoA1** | - | 🟡 1.05 ↓ | - | - | - | - | - | - | - | - | g/l | 1.10 - 2.05; target >= 1.20 |
+| **ApoB** | - | 🔵 0.60 | - | - | - | - | - | - | - | - | g/l | < 1; target < 0.65 |
 
 ### Cardiac Markers
 
@@ -643,36 +680,39 @@ Monthly device summaries<sup>6</sup> and classification counts<sup>7</sup> use r
 
 ### Coagulation
 
-|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2025-01 | Unit | *Reference* |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **D-dimer** | ⚪ | - | 🔵 < 190 | 🔵 < 190 | 🔵 < 190 | ng/ml | < 500; target < 250 |
-| **Fibrinogen** | - | 🔵 3.1 | - | - | - | g/l | 2 - 4; target 2 - 3.2 |
-| **INR** | ⚪ | 🔵 0.98 | 🔵 0.94 | - | - |  | 0.80 - 1.20; target 0.9 - 1.1 |
-| **APTT** | - | - | 🔵 31.6 | - | - | sec | 22 - 34; target 26 - 34 |
-| **PT** | ⚪ | 🔵 12.4 | 🔵 11.4 | - | - | sec | 10 - 15; target 10 - 13 |
-| **Prothrombin Index** | - | 🔵 102 | - | - | - | % | 80 - 120; target 90 - 110 |
+|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2025-01 | 2019-10-07<sup>5</sup> | 2019-09-24<sup>5</sup> | 2019-09-21<sup>5</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **D-dimer** | ⚪ | - | 🔵 < 190 | 🔵 < 190 | 🔵 < 190 | - | - | - | ng/ml | < 500; target < 250 |
+| **Fibrinogen** | - | 🔵 3.1 | - | - | - | - | - | - | g/l | 2 - 4; target 2 - 3.2 |
+| **INR** | ⚪ | 🔵 0.98 | 🔵 0.94 | - | - | - | 🔵 1.03 | 🟢 1.16 |  | 0.80 - 1.20; target 0.9 - 1.1 |
+| **APTT** | - | - | 🔵 31.6 | - | - | - | - | - | sec | 22 - 34; target 26 - 34 |
+| **PT** | ⚪ | 🔵 12.4 | 🔵 11.4 | - | - | - | 🔵 12.5 | 🟢 13.9 | sec | 10 - 15; target 10 - 13 |
+| **Prothrombin Index** | ⚪ | 🔵 102 | - | - | - | - | 🔵 96.8 | 🔵 87.1 | % | 80 - 120; target 90 - 110 |
+| **D-dimer (FEU)** | - | - | - | - | - | 190 / &lt;190<sup>6</sup> | 🟢 374 | 🟡 693 ↑ | ng/ml FEU | < 500 |
 
 ### Creatine Kinase (CK)
 
-|  | Trend | 2026-09 | 2026-07 | 2026-01 | Unit | *Reference* |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Creatine Kinase (CK)** | 🔵<sup>2</sup> | 🔵<sup>2</sup> 118 | 🟡<sup>2</sup> 222 ↑ | 🔵 153 | U/L | 20 - 200; target <= 200 |
+|  | Trend | 2026-09 | 2026-07 | 2026-01 | 2023-03-15<sup>5</sup> | 2022-05-20<sup>5</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Creatine Kinase (CK)** | 🔵<sup>2</sup> | 🔵<sup>2</sup> 118 | 🟡<sup>2</sup> 222 ↑ | 🔵 153 | 🟡 304 ↑ | 🟠 443 ↑ | U/L | 20 - 200; target <= 200 |
 
 **Notes:**
 <sup>1</sup> Mildly low HDL sits alongside favorable ApoB, LDL, triglycerides and inflammation markers. Focus on overall cardiovascular risk rather than raising HDL alone.
 <sup>2</sup> CK fell from 222 to 118U/L, back within range after July's intensive training block.
 <sup>3</sup> 2023-10-02: <a href='results/Historical-Labs/Sources.md'>source reports and original ranges</a>. LDL and non-HDL are calculated.
 <sup>4</sup> 2015-01-14: <a href='results/Historical-Labs/Sources.md'>source reports and original ranges</a>.
+<sup>5</sup> <a href='results/Historical-Labs/Sources.md#alab'>ALAB results, original ranges and flags</a>. The lab calculated LDL on 2019-09-04 and 2022-05-20.
+<sup>6</sup> Page 13 shows 190 in the result column and &lt;190ng/ml FEU beside it. This entry is unscored.
 
 ## Micronutrients
 
 ### Fat-Soluble Vitamins
 
-|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2025-01 | 2015-01-14<sup>2</sup> | Unit | *Reference* |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Vitamin D3** | 🔵 | 🔵 46 | 🟡 26.3 ↓ | 🟡 52.5 ↑ | 🔵 37.9 | 🟡 18.40 ↓ | ng/ml | 30 - 50; target 35 - 50 |
-| **Vitamin A** | ⚪ | 🔵 0.66 | 🔵 0.47 | 🔵 0.47 | - | - | mg/l | 0.3 - 0.7; target 0.4 - 0.7 |
-| **Vitamin E** | ⚪ | 🔵 11.4 | 🔵 11 | 🔵 9.5 | - | - | mg/l | 5 - 20; target 8 - 18 |
+|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2025-01 | 2022-05-20<sup>3</sup> | 2015-01-14<sup>2</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Vitamin D3** | 🔵 | 🔵 46 | 🟡 26.3 ↓ | 🟡 52.5 ↑ | 🔵 37.9 | 🟡 54.20 ↑ | 🟡 18.40 ↓ | ng/ml | 30 - 50; target 35 - 50 |
+| **Vitamin A** | ⚪ | 🔵 0.66 | 🔵 0.47 | 🔵 0.47 | - | - | - | mg/l | 0.3 - 0.7; target 0.4 - 0.7 |
+| **Vitamin E** | ⚪ | 🔵 11.4 | 🔵 11 | 🔵 9.5 | - | - | - | mg/l | 5 - 20; target 8 - 18 |
 
 ### Water-Soluble Vitamins
 
@@ -686,21 +726,22 @@ Monthly device summaries<sup>6</sup> and classification counts<sup>7</sup> use r
 
 ### Iron Status
 
-|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2015-01-14<sup>2</sup> | Unit | *Reference* |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Ferritin** | 🟡 | 🟢 42 | 🔵 78 | 🔵 134 | 🔵 118.3 | ng/ml | 30 - 400; target 50 - 150 |
-| **Iron** | 🔵 | 🔵 125 | 🟡 41 ↓ | 🔵 98 | - | ug/dl | 59 - 150; target 80 - 150 |
-| **Transferrin** | ⚪ | 🔵 3 | 🔵 3 | - | - | g/l | 2 - 3.60; target 2.2 - 3.2 |
+|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2023-03-15<sup>3</sup> | 2022-05-20<sup>3</sup> | 2015-01-14<sup>2</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Ferritin** | 🟡 | 🟢 42 | 🔵 78 | 🔵 134 | 🔵 106.4 | 🔵 176.4 | 🔵 118.3 | ng/ml | 30 - 400; target 50 - 150 |
+| **Iron** | 🔵 | 🔵 125 | 🟡 41 ↓ | 🔵 98 | - | - | - | ug/dl | 59 - 150; target 80 - 150 |
+| **Transferrin** | ⚪ | 🔵 3 | 🔵 3 | - | - | - | - | g/l | 2 - 3.60; target 2.2 - 3.2 |
 
 ### Major Minerals & Electrolytes
 
-|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2015-01-14<sup>2</sup> | Unit | *Reference* |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Magnesium** | 🟢 | 🔵 2.07 | 🔵 1.90 | 🔵 2.13 | - | mg/dl | 1.60 - 2.60; target 2 - 2.3 |
-| **Potassium** | ⚪ | 🔵 4 | 🔵 4.2 | 🟢 3.8 | 🔵 4.2 | mmol/l | 3.5 - 5.1; target 4 - 4.8 |
-| **Sodium** | ⚪ | 🔵 139 | 🔵 140 | - | 🔵 141 | mmol/l | 136 - 145; target 138 - 142 |
-| **Calcium (Total)** | 🟢 | 🔵 9.58 | 🟢 9.88 | 🟢 9.88 | 🟢 9.9 | mg/dL | 8.60 - 10; target 9 - 9.8 |
-| **Fosfor** | 🔵 | 🔵 3.10 | 🟡 4.83 ↑ | 🔵 3.7 | - | mg/dL | 2.5 - 4.5; target 3 - 4 |
+|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2023-03-15<sup>3</sup> | 2022-05-20<sup>3</sup> | 2019-10-07<sup>3</sup> | 2019-09-24<sup>3</sup> | 2019-09-21<sup>3</sup> | 2019-09-04<sup>3</sup> | 2015-01-14<sup>2</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Magnesium** | 🟢 | 🔵 2.07 | 🔵 1.90 | 🔵 2.13 | 🔵 2.04 | 🔵 1.96 | - | - | - | - | - | mg/dl | 1.60 - 2.60; target 2 - 2.3 |
+| **Potassium** | ⚪ | 🔵 4 | 🔵 4.2 | 🟢 3.8 | 🔵 4.1 | 🔵 4.2 | 🔵 4.1 | 🟢 3.7 | 🟢 3.6 | 🔵 4.2 | 🔵 4.2 | mmol/l | 3.5 - 5.1; target 4 - 4.8 |
+| **Sodium** | ⚪ | 🔵 139 | 🔵 140 | - | 🟢 137 | 🔵 141 | 🟢 137 | 🔵 140 | 🔵 138 | 🔵 138 | 🔵 141 | mmol/l | 136 - 145; target 138 - 142 |
+| **Calcium (Total)** | 🟢 | 🔵 9.58 | 🟢 9.88 | 🟢 9.88 | 🔵 9.5 | - | - | - | - | - | 🟢 9.9 | mg/dL | 8.60 - 10; target 9 - 9.8 |
+| **Fosfor** | 🔵 | 🔵 3.10 | 🟡 4.83 ↑ | 🔵 3.7 | - | - | - | - | - | - | - | mg/dL | 2.5 - 4.5; target 3 - 4 |
+| **Chloride** | 🔵 | - | - | - | 🔵 100 | - | 🟢 98 | 🔵 101 | 🔵 100 | 🔵 100 | - | mmol/l | 98 - 107 |
 
 ### Trace-Element Markers
 
@@ -720,6 +761,7 @@ Monthly device summaries<sup>6</sup> and classification counts<sup>7</sup> use r
 **Notes:**
 <sup>1</sup> Vitamin B12 went above range, likely from supplementation. B12 toxicity is generally low, but the plan is to lower the supplementation dose.
 <sup>2</sup> 2015-01-14: <a href='results/Historical-Labs/Sources.md'>source reports and original ranges</a>.
+<sup>3</sup> <a href='results/Historical-Labs/Sources.md#alab'>ALAB results, original ranges and flags</a>.
 
 ## Immunology & Inflammation
 
@@ -733,7 +775,6 @@ Monthly device summaries<sup>6</sup> and classification counts<sup>7</sup> use r
 
 |  | Trend | 2026-09 | 2026-07 | 2026-01 | Unit | *Reference* |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CRP (Conventional)** | - | 🔵 0.7 | - | - | mg/L | < 5 |
 | **Anti-TPO** | ⚪ | 🔵 <9 | 🔵 <9 | 🔵 12.30 | IU/ml | < 34; target < 9 |
 | **Anti-TG** | 🟡 | 🔵 18.90 | 🔵 16.80 | 🔵 13.10 | IU/ml | < 115; target < 20 |
 | **ASO** | 🟠 | 🟡 390 ↑ | - | 🟡 209 ↑ | IU/mL | < 200; target < 200 |
@@ -772,9 +813,50 @@ Monthly device summaries<sup>6</sup> and classification counts<sup>7</sup> use r
 | **Sm** | 🔵 negative | Status | negative |
 | **Sm, RNP/Sm** | 🔵 negative | Status | negative |
 
+### Conventional CRP & ESR
+
+|  | Trend | 2026-09 | 2023-03-15<sup>3</sup> | 2022-05-20<sup>3</sup> | 2019-10-07<sup>3</sup> | 2019-09-24<sup>3</sup> | 2019-09-21<sup>3</sup> | 2019-09-04<sup>3</sup> | 2017-09-14<sup>3</sup> | 2015-09-03<sup>3</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CRP (Conventional)** | - | 🔵 0.7 | 🟢 <1 | - | 🔵 2.20 | 🔴 34.70 ↑ | 🔴 122.30 ↑ | - | - | - | mg/L | < 5 |
+| **ESR** | ⚪ | - | - | 🔵 2 | - | - | - | 🔵 2 | 🔵 2 | 🔵 2 | mm/h | <= 15 |
+
+### Waaler-Rose & Total IgE
+
+|  | Trend | 2023-03-15<sup>3</sup> | 2022-05-20<sup>3</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Waaler-Rose** | ⚪ | 🟢 <8 | 🟢 <8 | IU/mL | < 8 |
+| **IgE (Total)** | - | - | 🔵 17 | IU/mL | < 100 |
+
+### Inhalant Specific IgE (Polycheck)
+
+|  | 2022-05-20<sup>3</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- |
+| **Mugwort Pollen (w06)** | < 0.15 | kU/l | Class 0 < 0.35 |
+| **Dog Dander (e2/e5)** | < 0.15 | kU/l | Class 0 < 0.35 |
+| **Cat Dander (e01)** | < 0.15 | kU/l | Class 0 < 0.35 |
+| **D. pteronyssinus (d1)** | < 0.15 | kU/l | Class 0 < 0.35 |
+| **D. farinae (d02)** | 0.27<sup>4</sup> | kU/l | Class 0 < 0.35 |
+| **Hazel Pollen (t04)** | < 0.15 | kU/l | Class 0 < 0.35 |
+| **Birch Pollen (t03)** | < 0.15 | kU/l | Class 0 < 0.35 |
+| **A. fumigatus (m03)** | < 0.15 | kU/l | Class 0 < 0.35 |
+| **A. alternata (m06)** | < 0.15 | kU/l | Class 0 < 0.35 |
+| **C. herbarum (m02)** | < 0.15 | kU/l | Class 0 < 0.35 |
+| **Timothy Grass (g06)** | < 0.15 | kU/l | Class 0 < 0.35 |
+| **Horse Dander (e03)** | < 0.15 | kU/l | Class 0 < 0.35 |
+| **Grey Alder Pollen (t02)** | < 0.15 | kU/l | Class 0 < 0.35 |
+| **Oak Pollen (t07)** | < 0.15 | kU/l | Class 0 < 0.35 |
+| **Rye Pollen (g12)** | < 0.15 | kU/l | Class 0 < 0.35 |
+| **P. lanceolata Pollen (w09)** | < 0.15 | kU/l | Class 0 < 0.35 |
+| **Guinea Pig Dander (e06)** | < 0.15 | kU/l | Class 0 < 0.35 |
+| **Hamster Dander (e84)** | < 0.15 | kU/l | Class 0 < 0.35 |
+| **Rabbit Dander (e82)** | < 0.15 | kU/l | Class 0 < 0.35 |
+| **P. notatum (m01)** | < 0.15 | kU/l | Class 0 < 0.35 |
+
 **Notes:**
 <sup>1</sup> Centromere B is equivocal (+); the other 15 immunoblot antibodies are negative.
 <sup>2</sup> <a href='results/Labs-2026-09-16/Sources.md#intestinal-igg-antibodies-issued-2026-10-26'>Intestinal IgG (IIF), 2026-09-16</a>.
+<sup>3</sup> <a href='results/Historical-Labs/Sources.md#alab'>ALAB results, original ranges and flags</a>.
+<sup>4</sup> ALAB marked 0.27kU/l ↑ even though the printed class 0 range is &lt;0.35kU/l.
 
 ## Tumor Markers
 
@@ -795,16 +877,18 @@ Monthly device summaries<sup>6</sup> and classification counts<sup>7</sup> use r
 
 ## Infectious Diseases
 
-|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2025-01 | Unit | *Reference* |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **HIV** | ⚪ | 🔵 Non-reactive | 🔵 Non-reactive | 🔵 Non-reactive | 🔵 Non-reactive | Status | Non-reactive |
-| **Anti-HBs** | ⚪ | 🔵 181 | 🔵 221 | 🔵 203 | - | IU/l | > 10 |
-| **HCV** | ⚪ | 🔵 Non-reactive | 🔵 Non-reactive | 🔵 Non-reactive | 🔵 Non-reactive | Status | Non-reactive |
-| **Syphilis (WR)** | ⚪ | 🔵 Non-reactive | 🔵 Non-reactive | 🔵 Non-reactive | - | Status | Non-reactive |
-| **Chlamydia IgG** | ⚪ | 🔵 < 5 | 🔵 < 5 | 🔵 < 5 | 🔵 negative | AU/ml | < 9 |
-| **Chlamydia IgM** | 🟢 | 🔵 2 | 🔵 2.7 | 🔵 2.7 | 🔵 2.7 | NTU | < 9 |
-| **HSV IgG** | 🟠 | 🟡 1.19 ↑ | 🟢 0.79 | 🟡 1.35 ↑ | 🟡 1.7 ↑ | Index | < 0.9 |
-| **HSV IgM** | ⚪ | 🔵 < 0.5 | 🔵 < 0.5 | 🔵 negative | 🔵 negative | Index | < 0.9 |
+|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2025-01 | 2023-03-15<sup>2</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **HIV** | ⚪ | 🔵 Non-reactive | 🔵 Non-reactive | 🔵 Non-reactive | 🔵 Non-reactive | 🔵 Negative | Status | Non-reactive |
+| **Anti-HBs** | ⚪ | 🔵 181 | 🔵 221 | 🔵 203 | - | 🔵 253.8 | IU/l | > 10 |
+| **HCV** | ⚪ | 🔵 Non-reactive | 🔵 Non-reactive | 🔵 Non-reactive | 🔵 Non-reactive | 🔵 Non-reactive | Status | Non-reactive |
+| **Syphilis (WR)** | ⚪ | 🔵 Non-reactive | 🔵 Non-reactive | 🔵 Non-reactive | - | - | Status | Non-reactive |
+| **Chlamydia IgG** | ⚪ | 🔵 < 5 | 🔵 < 5 | 🔵 < 5 | 🔵 negative | - | AU/ml | < 9 |
+| **Chlamydia IgM** | 🟢 | 🔵 2 | 🔵 2.7 | 🔵 2.7 | 🔵 2.7 | - | NTU | < 9 |
+| **HSV IgG** | 🟠 | 🟡 1.19 ↑ | 🟢 0.79 | 🟡 1.35 ↑ | 🟡 1.7 ↑ | - | Index | < 0.9 |
+| **HSV IgM** | ⚪ | 🔵 < 0.5 | 🔵 < 0.5 | 🔵 negative | 🔵 negative | - | Index | < 0.9 |
+| **HBsAg** | - | - | - | - | - | 🔵 Negative | Status | negative |
+| **Syphilis (WR Index)** | - | - | - | - | - | 0.07 | S/CO | < 1 non-reactive |
 
 ### SARS-CoV-2 RT-PCR
 
@@ -812,8 +896,17 @@ Monthly device summaries<sup>6</sup> and classification counts<sup>7</sup> use r
 | :--- | :--- | :--- | :--- |
 | **SARS-CoV-2 RT-PCR** | 🔵 Negative | Status | negative |
 
+### Malaria
+
+|  | Trend | 2019-10-07<sup>2</sup> | 2019-09-24<sup>2</sup> | 2019-09-21<sup>2</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Malaria Rapid Test** | ⚪ | 🔵 Negative | 🔵 Negative | 🔵 Negative | Status | negative |
+| **Malaria Microscopy** | - | - | - | 🔵<sup>3</sup> Negative | Status | negative |
+
 **Notes:**
 <sup>1</sup> 2022-03-17: <a href='results/Historical-Labs/Sources.md'>source reports and original ranges</a>.
+<sup>2</sup> <a href='results/Historical-Labs/Sources.md#alab'>ALAB results, original ranges and flags</a>.
+<sup>3</sup> No Plasmodium seen. The lab reported reduced diagnostic quality because the thick film was very thin.
 
 ## Toxicology (Urine)
 
@@ -873,8 +966,16 @@ Monthly device summaries<sup>6</sup> and classification counts<sup>7</sup> use r
 | **EPX (Stool)** | - | - | 🔵 < 74 | ng/ml | < 357.60; target < 357.60 |
 | **Beta-defensin (Stool)** | - | - | 🔵 14.93 | ng/ml | 8 - 60; target 8 - 60 |
 
+### C. difficile Toxins
+
+|  | 2019-09-22<sup>2</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- |
+| **C. difficile Toxin A** | 🔵 Negative | Status | negative |
+| **C. difficile Toxin B** | 🔵 Negative | Status | negative |
+
 **Notes:**
 <sup>1</sup> Calprotectin fell from 291.70 to &lt;5.0ug/g, within the lab's normal range. Stool sIgA fell from 5023.4 to 339.8ug/ml, now below the 510-2040 reference range.
+<sup>2</sup> <a href='results/Historical-Labs/Sources.md#alab'>ALAB results, original ranges and flags</a>.
 
 ## Gut Microbiota (GA-map)
 
@@ -1047,43 +1148,44 @@ Lab scale −3 to +3, not percentages. 0 = reference; † = small association wi
 
 ### Concentrations
 
-|  | 2026-09 | Unit | *Reference* |
-| :--- | :--- | :--- | :--- |
-| **Total Protein** | 🟢 74.90 | g/L | 64 - 83 |
-| **Albumin (Concentration)** | 🟢 45 | g/L | 40.2 - 47.6 |
-| **Alpha-1 Globulin (Concentration)** | 🟢 2.6 | g/L | 2.1 - 3.5 |
-| **Alpha-2 Globulin (Concentration)** | 🟢<sup>1</sup> 5.7 | g/L | 5.1 - 8.5 |
-| **Beta-1 Globulin (Concentration)** | 🟢 4.8 | g/L | 3.4 - 5.2 |
-| **Beta-2 Globulin (Concentration)** | 🟢 3.4 | g/L | 2.3 - 4.7 |
-| **Gamma Globulin (Concentration)** | 🟢 13.3 | g/L | 8 - 13.5 |
+|  | Trend | 2026-09 | 2023-03-15<sup>2</sup> | 2022-05-20<sup>2</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Total Protein** | ⚪ | 🟢 74.90 | 🟢 77 | 🟢 77 | g/L | 64 - 83 |
+| **Albumin (Concentration)** | - | 🟢 45 | - | - | g/L | 40.2 - 47.6 |
+| **Alpha-1 Globulin (Concentration)** | - | 🟢 2.6 | - | - | g/L | 2.1 - 3.5 |
+| **Alpha-2 Globulin (Concentration)** | - | 🟢<sup>1</sup> 5.7 | - | - | g/L | 5.1 - 8.5 |
+| **Beta-1 Globulin (Concentration)** | - | 🟢 4.8 | - | - | g/L | 3.4 - 5.2 |
+| **Beta-2 Globulin (Concentration)** | - | 🟢 3.4 | - | - | g/L | 2.3 - 4.7 |
+| **Gamma Globulin (Concentration)** | - | 🟢 13.3 | - | - | g/L | 8 - 13.5 |
 
 **Notes:**
 <sup>1</sup> Protein fractions are within range. The lab notes a double alpha-2 fraction, with no hemolysis.
+<sup>2</sup> <a href='results/Historical-Labs/Sources.md#alab'>ALAB results, original ranges and flags</a>.
 
 ## Hormonal Panel
 
 ### Reproductive Hormones & Markers
 
-|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2025-01 | Unit | *Reference* |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Testosterone (Total)** | 🟢 | 🔵 32.10 | 🔵 27.50 | 🔵 28.60 | 🔵 28.70 | nmol/l | 9.2 - 33; target 20 - 33 |
-| **Testosterone (Free)** | - | - | - | 🔵 19.17 | - | pg/ml | 9.10 - 32.20; target 15 - 30 |
-| **DHT** | - | 🔵 762.3 | - | - | - | pg/ml | 250 - 990 |
-| **Estradiol (E2)** | 🟠<sup>1</sup> | 🟡<sup>1</sup> 213 ↑ | 🔵 141 | 🟡<sup>1</sup> 188 ↑ | 🟡<sup>1</sup> 176 ↑ | pmol/l | 41 - 159; target 70 - 160 |
-| **Prolactin** | 🔵 | 🔵 14.90 | 🟡<sup>2</sup> 24 ↑ | 🔵 9.64 | 🟡<sup>2</sup> 22.70 ↑ | ng/mL | 4.04 - 15.20; target 5 - 15 |
-| **LH** | 🔵 | 🔵 7.39 | 🟡 10.20 ↑ | 🔵 4.46 | - | mIU/mL | 1.70 - 8.60; target 2 - 8 |
-| **FSH** | ⚪ | 🔵 2.1 | 🔵 3 | 🔵 1.6 | 🔵 3 | mIU/mL | 1.5 - 12.4; target 1.5 - 6 |
-| **SHBG** | 🟠 | 🟡 54.7 ↑ | 🔵 43.2 | 🔵 35 | 🔵 34.3 | nmol/L | 18.3 - 54.1; target 25 - 50 |
-| **Progesterone** | 💎 | 🟡<sup>4</sup> 0.842 ↑ | 🟠<sup>4</sup> 1.390 ↑ | 🟠<sup>4</sup> 1.370 ↑ | - | nmol/l | < 0.474; target < 0.474 |
+|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2025-01 | 2023-03-15<sup>5</sup> | 2022-05-20<sup>5</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Testosterone (Total)** | 🟢 | 🔵 32.10 | 🔵 27.50 | 🔵 28.60 | 🔵 28.70 | 🟢 13.51 | 🔵 25.20 | nmol/l | 9.2 - 33; target 20 - 33 |
+| **Testosterone (Free)** | 🟢 | - | - | 🔵 19.17 | - | - | 🟢 12.72 | pg/ml | 9.10 - 32.20; target 15 - 30 |
+| **DHT** | - | 🔵 762.3 | - | - | - | - | - | pg/ml | 250 - 990 |
+| **Estradiol (E2)** | 🟠<sup>1</sup> | 🟡<sup>1</sup> 213 ↑ | 🔵 141 | 🟡<sup>1</sup> 188 ↑ | 🟡<sup>1</sup> 176 ↑ | 🔵 149 | - | pmol/l | 41 - 159; target 70 - 160 |
+| **Prolactin** | 🔵 | 🔵 14.90 | 🟡<sup>2</sup> 24 ↑ | 🔵 9.64 | 🟡<sup>2</sup> 22.70 ↑ | 🔵 8.42 | - | ng/mL | 4.04 - 15.20; target 5 - 15 |
+| **LH** | 🔵 | 🔵 7.39 | 🟡 10.20 ↑ | 🔵 4.46 | - | 🔵 2.9 | - | mIU/mL | 1.70 - 8.60; target 2 - 8 |
+| **FSH** | ⚪ | 🔵 2.1 | 🔵 3 | 🔵 1.6 | 🔵 3 | 🟡 1.45 ↓ | - | mIU/mL | 1.5 - 12.4; target 1.5 - 6 |
+| **SHBG** | 🟠 | 🟡 54.7 ↑ | 🔵 43.2 | 🔵 35 | 🔵 34.3 | - | - | nmol/L | 18.3 - 54.1; target 25 - 50 |
+| **Progesterone** | 💎 | 🟡<sup>4</sup> 0.842 ↑ | 🟠<sup>4</sup> 1.390 ↑ | 🟠<sup>4</sup> 1.370 ↑ | - | - | - | nmol/l | < 0.474; target < 0.474 |
 
 ### Adrenal Hormones & Precursors
 
-|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2025-01 | Unit | *Reference* |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Cortisol** | ⚪ | 🔵 17.4 | 🔵 17.4 | 🔵 17.1 | - | ug/dl | 4.8 - 19.5; target 8 - 18 |
-| **DHEA-SO4** | ⚪ | 🟢 92.9 | 🟢 97.7 | 🟢 124 | 🟢 111 | ug/dl | 88.9 - 427; target 150 - 350 |
-| **17-OH Progesterone** | ⚪ | - | - | 🔵 1.59 | 🔵 2.31 | ng/ml | 0.37 - 2.87; target 0.7 - 2.5 |
-| **17-Hydroxypregnenolone** | - | 🔵 5.30 | - | - | - | ug/l | 0.90 - 11.70; target 0.90 - 11.70 |
+|  | Trend | 2026-07 | 2026-01 | 2025-05 | 2025-01 | 2023-03-15<sup>5</sup> | 2022-05-20<sup>5</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Cortisol** | ⚪ | 🔵 17.4 | 🔵 17.4 | 🔵 17.1 | - | 🔵 10.1 | 🔵 9.5 | ug/dl | 4.8 - 19.5; target 8 - 18 |
+| **DHEA-SO4** | ⚪ | 🟢 92.9 | 🟢 97.7 | 🟢 124 | 🟢 111 | - | - | ug/dl | 88.9 - 427; target 150 - 350 |
+| **17-OH Progesterone** | ⚪ | - | - | 🔵 1.59 | 🔵 2.31 | - | - | ng/ml | 0.37 - 2.87; target 0.7 - 2.5 |
+| **17-Hydroxypregnenolone** | - | 🔵 5.30 | - | - | - | - | - | ug/l | 0.90 - 11.70; target 0.90 - 11.70 |
 
 ### Growth Axis
 
@@ -1093,17 +1195,18 @@ Lab scale −3 to +3, not percentages. 0 = reference; † = small association wi
 
 ### Thyroid Function
 
-|  | Trend | 2026-09 | 2026-07 | 2026-01 | 2025-05 | 2025-01 | Unit | *Reference* |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **TSH** | 🟢<sup>3</sup> | 🟡<sup>3</sup> 4.25 ↑ | 🟡<sup>3</sup> 4.57 ↑ | 🟢 3.17 | 🔵 1.68 | 🟢 3.54 | mIU/L | 0.27 - 4.20; target 0.5 - 2.5 |
-| **Free T3 (FT3)** | ⚪ | 🔵<sup>3</sup> 5.66 | 🔵<sup>3</sup> 5.47 | 🔵 4.54 | 🔵 4.29 | 🔵 5.57 | pmol/L | 3.10 - 6.80; target 4.5 - 6.2 |
-| **Free T4 (FT4)** | ⚪<sup>3</sup> | 🟢<sup>3</sup> 19.70 | 🟢<sup>3</sup> 19.80 | 🔵 16.30 | 🟢 20.67 | 🔵 17.70 | pmol/L | 11.90 - 21.60; target 14 - 18 |
+|  | Trend | 2026-09 | 2026-07 | 2026-01 | 2025-05 | 2025-01 | 2023-03-15<sup>5</sup> | 2022-05-20<sup>5</sup> | Unit | *Reference* |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **TSH** | 🟢<sup>3</sup> | 🟡<sup>3</sup> 4.25 ↑ | 🟡<sup>3</sup> 4.57 ↑ | 🟢 3.17 | 🔵 1.68 | 🟢 3.54 | 🔵 1.629 | 🔵 1.381 | mIU/L | 0.27 - 4.20; target 0.5 - 2.5 |
+| **Free T3 (FT3)** | ⚪ | 🔵<sup>3</sup> 5.66 | 🔵<sup>3</sup> 5.47 | 🔵 4.54 | 🔵 4.29 | 🔵 5.57 | - | - | pmol/L | 3.10 - 6.80; target 4.5 - 6.2 |
+| **Free T4 (FT4)** | ⚪<sup>3</sup> | 🟢<sup>3</sup> 19.70 | 🟢<sup>3</sup> 19.80 | 🔵 16.30 | 🟢 20.67 | 🔵 17.70 | - | - | pmol/L | 11.90 - 21.60; target 14 - 18 |
 
 **Notes:**
 <sup>1</sup> Elevated estradiol may partly reflect high testosterone and body fat. Recheck with a sensitive E2 method and interpret with symptoms before considering suppression.
 <sup>2</sup> Prior prolactin elevations were likely due to high sexual activity before testing.
 <sup>3</sup> TSH remains slightly high at 4.25mIU/L, with FT3 and FT4 within range. July testing had biotin and preparation caveats; September washout is unknown.
 <sup>4</sup> Progesterone remains elevated because of ongoing daily 0.5 mg dutasteride use.
+<sup>5</sup> <a href='results/Historical-Labs/Sources.md#alab'>ALAB results, original ranges and flags</a>. Both historical cortisol samples fall outside the printed time windows.
 
 ## Structural & Diagnostic Imaging
 
