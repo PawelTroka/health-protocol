@@ -354,7 +354,7 @@ Aim for the best available tracking technology in each category.
 *Focus: The "capped" 3D shoulder look, upper chest shelf, and masculine neck.*
 - 🥇 **Shoulders**: Machine Shoulder Press (Pronated grip): 10 × 55kg, 9 × 60kg, 8 × 64kg *(Shoulder Pro-Tip: If right shoulder triggers, swap to Seated Neutral-Grip DB Press)* 💪 🗿 ⏰
 - 🥇 **Upper Chest**: Seated Low-to-High Cable Fly (Cuffed) or Seated low-to-high Pec Deck Machine: 12 × 12.5kg, 11 × 15kg, 10 × 17.5kg (Best upper pec fly) 🗿 💪
-- 🥇 **Side Delts**: Machine Lateral Raises: 18 × 27kg, 16 × 32kg, 14 × 36kg, 12 x 41kg *(Align shoulders with the machine pivot and keep torso still)* 🗿 💪
+- 🥇 **Side Delts**: Machine Lateral Raises: 18 × 32kg, 16 × 37kg, 14 × 41kg, 12 x 46kg *(Align shoulders with the machine pivot and keep torso still)* 🗿 💪
 - 🥇 **Triceps**: Overhead Cable Extension (Pairs with pushdowns for triceps synergy): 15 × 15kg, 14 × 17.5kg, 12 × 20kg 🗿 💪
 - 🥇 **Neck**: Resistance Band Neck Extensions: 20 × 3.75kg, 18 × 5kg, 16 × 6.25kg 🗿 💪
 - 🥈 **Scapular Control**: Forearm Wall Slides with Foam Roller: 20x, 18x, 16x *(Press forearms lightly into the roller; allow upward scapular rotation without arching the lower back)* 🦴 🤸 💪
