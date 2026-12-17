@@ -99,4 +99,4 @@ Marker-cell color and the functional-group result are distinct. The lab's legend
 
 The report retains the actual group classifications rather than declaring every nonzero marker abnormal. For example, marker 305 is plotted at -1 while group A2 remains within reference, and marker 324 is plotted at +1 while group E1 remains within reference. Detailed marker levels remain neutral in the generated results; no generic targets, clinical severity colors or health trends are assigned to them.
 
-The PDF includes descriptive background and literature on pages 2-7. Those discussions are not additional patient measurements. Existing stool calprotectin, sIgA and other laboratory findings remain separate and unchanged.
+The PDF includes descriptive background and literature on pages 2-7. Those discussions contain no additional individual measurements. Existing stool calprotectin, sIgA and other laboratory findings remain separate and unchanged.

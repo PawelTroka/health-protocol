@@ -54,7 +54,7 @@ STUDIES = (
         ),
         date_basis="Study date verified against DICOM metadata and the archived report transcription. The report was issued separately on August 20.",
         report_date="2026-08-20",
-        report_note="Findings above summarize the archived transcription of the official report; the original report image is not stored here. The linked record separates the Polish report, English translation and later patient-history commentary. The report does not contain a formal cephalometric or surgical-planning analysis.",
+        report_note="Findings above summarize the archived transcription of the official report; the original report image is not stored here. The linked record separates the Polish report, English translation and later notes on prior treatment. The report does not contain a formal cephalometric or surgical-planning analysis.",
         viewing="The archive has 905 DICOM objects in 9 series, including four 1mm reconstruction series. Locally, import DICOMDIR with the complete IMAGE hierarchy. For download, keep all three ZIP parts together and extract from .zip.001 with 7-Zip; import the extracted DICOMDIR in a DICOM viewer. DICOMDIR alone does not contain the scan images.",
     ),
     Study(

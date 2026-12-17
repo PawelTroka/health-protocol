@@ -1,8 +1,8 @@
 # Powder scoop reference
 
-Research checked **2026-11-14** for [PR #53](https://github.com/PawelTroka/health-protocol/pull/53); PHGG added **2026-11-22**. The original audit used [main commit bba87301](https://github.com/PawelTroka/health-protocol/blob/bba87301bbdc61d441de30173df9354a1ec7b49f/README.md). The review changed EAA to 15g and made exactly 4scoops the standalone Collagen target. Manufacturer capacities, user-reported scoop information and estimates are distinguished below.
+Research checked **2026-11-14** for [PR #53](https://github.com/PawelTroka/health-protocol/pull/53); PHGG added **2026-11-22**. The original audit used [main commit bba87301](https://github.com/PawelTroka/health-protocol/blob/bba87301bbdc61d441de30173df9354a1ec7b49f/README.md). The review changed EAA to 15g and made exactly 4scoops the standalone Collagen target. Manufacturer capacities, self-reported scoop information and estimates are distinguished below.
 
-**Four active HSN capacities are manufacturer-specified: WPI 70ml, EvoBomb 15ml, Cluster Dextrin 50ml and RawSeries EAA 25ml.** MicroVitamin+ uses the user's reported 39cc capacity, displayed as 40ml. The other four active product scoops and the retired BULK scoop have working estimates. Psyllium uses a standard measuring tablespoon.
+**Four active HSN capacities are manufacturer-specified: WPI 70ml, EvoBomb 15ml, Cluster Dextrin 50ml and RawSeries EAA 25ml.** MicroVitamin+ uses the self-reported 39cc capacity, displayed as 40ml. The other four active product scoops and the retired BULK scoop have working estimates. Psyllium uses a standard measuring tablespoon.
 
 ## How to read the annotations
 
@@ -25,7 +25,7 @@ The table covers all ten distinct active supplement powders. WPI appears twice; 
 | --- | --- | --- | --- |
 | M.0.2 | GymBeam Psyllium Husks, 7.5g | **15ml metric tablespoon** | Standard measuring spoon; approximate powder equivalence, not a supplied-scoop claim. `1tbsp (15ml)`. [Method](#psyllium-a-measuring-spoon-not-a-branded-scoop) |
 | M.0.4 / A.0.1 | HSN RawSeries 100% Whey Protein Isolate, Unflavored, 2kg; 30g Morning + 30g After Workout | **70ml** | Manufacturer panel: approximately 30g per scoop. Both entries: `1scoop (70ml)`. [Exact label](https://www.hsnstore.at/en/brands/raw-series/100-whey-protein-isolate-2kg-unflavoured) |
-| M.0.3 | MicroVitamin+ Unflavored v8, variant 50000745464093; 26g | **40ml** | User-reported 39cc, rounded for display. `1scoop (40ml)`. [Details](#microvitamin-scoop-capacity) |
+| M.0.3 | MicroVitamin+ Unflavored v8, variant 50000745464093; 26g | **40ml** | Self-reported 39cc, rounded for display. `1scoop (40ml)`. [Details](#microvitamin-scoop-capacity) |
 | B.0.3 | KFD Ultra Pure Joint Collagen, 300g; **13.33g — 4scoops** | **~10ml each**; ~5–15ml | Low confidence; FORTIGEL density proxy and explicit fill sensitivity. `13.33g — 4scoops (4x~10ml)`. [Calculation](#kfd-collagen-estimate) |
 | B.0.1 | KFD Premium Creatine, 500g; natural/pure-monohydrate interpretation; 5g | **~10ml**; ~7–12ml | Moderate confidence as a working estimate: historical marked-scoop reports plus density cross-check. Current lot not confirmed. `1scoop (~10ml; level)`. [Evidence](#kfd-creatine-estimate) |
 | B.0.2 | HSN EvoBomb 2.0, Lemon; 20g | **15ml** | Dedicated manufacturer panels specify 2x15ml per approximately 20g. `2scoops (2x15ml)`. [Panel](https://www.hsnstore.eu/brands/sport-series/evobomb) |
@@ -96,7 +96,7 @@ Both complete KFD manufacturer sheets were recovered through the [official KFD A
 
 ### MicroVitamin scoop capacity
 
-**User-reported scoop volume: 39cc (=39ml), displayed as 40ml.** Reported on **2026-11-15**; this replaces the earlier ingredient-density estimate.
+**Self-reported scoop volume: 39cc (=39ml), displayed as 40ml.** Reported on **2026-11-15**; this replaces the earlier ingredient-density estimate.
 
 The [exact Unflavored v8 variant](https://microvitamin.com/products/microvitamin-plus?variant=50000745464093), SKU/barcode **00199284018150**, maps to the [official facts image](https://cdn.shopify.com/s/files/1/0736/2907/3693/files/MixedBerryv8UNFLAVORED-Back2.webp?v=1778185196), which gives 26g as approximately one scoop. The [Unflavored v8 CoA](https://cdn.shopify.com/s/files/1/0736/2907/3693/files/coa-microvitamin-plus-unflavoured-v8.pdf) also confirms 26000mg per serving.
 
@@ -177,7 +177,7 @@ The current manufacturer page describes a level scoop. The estimate does not est
 
 ## Scope and verification
 
-Annotations cover all active powders, repeated Diet entries, the ALLHydrate sauna addition and retired BULK. MicroVitamin+ uses the user's 39cc report, rounded to 40ml; the remaining estimated capacities retain their calculations and sensitivity ranges. No manufacturer contact or independent scoop measurement was performed.
+Annotations cover all active powders, repeated Diet entries, the ALLHydrate sauna addition and retired BULK. MicroVitamin+ uses the self-reported 39cc capacity, rounded to 40ml. The remaining estimated capacities retain their calculations and sensitivity ranges. No manufacturer contact or independent scoop measurement was performed.
 
 Retained doses: **EAA 15g — 1scoop (25ml)** and **Collagen 13.33g — 4scoops (4x~10ml)**. PHGG adds **7g — 1level scoop (~21ml)** at A.0.3; Psyllium remains 10g/day. See the README for [daily/rotation totals](../README.md#totals) and [calculation notes](../README.md#diet-calculation). Other doses and physical pillbox entries are unchanged.
 

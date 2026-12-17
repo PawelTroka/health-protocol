@@ -16,7 +16,7 @@ Original DICOM file-set for a non-contrast CT of the facial skeleton (`TK TWARZO
 - **Scanner:** Siemens Somatom Go UP
 - **Clinical indication:** Facial asymmetry; examination for qualification for surgery
 
-This is a privacy-safe transcription of the clinical portion of the official LUX MED report. The source image is intentionally not included because it displays the patient's address, date of birth, PESEL, medical record identifiers, and certificate details.
+This is a privacy-safe transcription of the clinical portion of the official LUX MED report. The source image is intentionally not included because it contains an address, date of birth, PESEL, medical record identifiers, and certificate details.
 
 ### Original report — Polish
 
@@ -74,9 +74,11 @@ Bilateral bony infraorbital nerve canals—an anatomical variant.
 
 The report is a general facial CT interpretation. It does not include a formal orthodontic or orthognathic cephalometric analysis and does not quantify SNA, SNB, ANB, Wits appraisal, overjet, overbite, chin projection, or surgical movements.
 
-### Patient-history correlation — not part of the official report
+<a id="patient-history-correlation--not-part-of-the-official-report"></a>
 
-The patient reports previous medial facial injections with Sculptra (poly-L-lactic acid) and Radiesse (calcium hydroxylapatite). Radiesse is the more likely explanation for the reported linear, streak-like cheek calcifications: its calcium-hydroxylapatite particles are radiopaque, are clearly visible on CT, and characteristically appear as high-attenuation linear streaks or clumps. Sculptra can also be visible on CT but more commonly appears as soft-tissue attenuation with surrounding subcutaneous-fat stranding rather than mineral-density streaks. The location and morphology described by the radiologist therefore strongly support post-injection Radiesse deposits, assuming they correspond to the treated areas.
+### Prior treatment and interpretation — separate from the official report
+
+Reported history includes prior medial facial injections with Sculptra (poly-L-lactic acid) and Radiesse (calcium hydroxylapatite). Radiesse is the more likely explanation for the reported linear, streak-like cheek calcifications: its calcium-hydroxylapatite particles are radiopaque, are clearly visible on CT, and characteristically appear as high-attenuation linear streaks or clumps. Sculptra can also be visible on CT but more commonly appears as soft-tissue attenuation with surrounding subcutaneous-fat stranding rather than mineral-density streaks. The location and morphology described by the radiologist therefore strongly support post-injection Radiesse deposits, assuming they correspond to the treated areas.
 
 This imaging appearance alone does not establish a filler complication. Clinical review is appropriate if there are persistent hard or tender nodules, redness, swelling, pain, progressive asymmetry, or overlying skin changes.
 

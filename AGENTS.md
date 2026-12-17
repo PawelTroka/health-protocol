@@ -94,6 +94,8 @@ These are workflow constraints, not immutable medical facts. Preserve them unles
 
 Treat `README.md` as a practical cheat sheet: the next action should be easy to find within seconds.
 
+- Prefer concise, impersonal wording throughout the protocol, including Notes, personal history, source annotations and generated reports. State the event or action directly, e.g. “Waist measured at the narrowest point.” If a personal perspective is needed, use first-person singular. Never describe the protocol owner as “the patient”, “the user”, “the owner” or “he”, or address them as “you”.
+- Distinguish recollections from documented findings. Preserve quotations, original clinical text and references to other people. Check the wording in generated outputs as well as their sources.
 - Keep active sections to what to do or take: exact names, quantities, timing, frequency, slot codes, product links and essential preparation or safety conditions.
 - Put supporting rationale, evidence, calculation methods, sourcing gaps and detailed adjustment guidance in the top-level Notes section. Link to the relevant Note; do not insert explanatory essays into Diet or other active sections.
 - Keep Notes, TODOs and Removed items concise too: decision-relevant facts, evidence links and next steps. Put extended research and comparisons in the PR description or existing supporting material.
