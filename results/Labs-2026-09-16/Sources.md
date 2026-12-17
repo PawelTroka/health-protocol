@@ -188,7 +188,7 @@ The pending-test page does not provide measured values, units or reference inter
 
 ## Portal update supplied 2026-09-17
 
-The three user-supplied screenshots are archived unchanged:
+The three original screenshots are archived unchanged:
 
 - [Gut panel and completed calprotectin](Portal-2026-09-17-Gut-Panel.png)
 - [Completed pancreatic elastase and blood-result cards](Portal-2026-09-17-Elastase-and-Blood.png)

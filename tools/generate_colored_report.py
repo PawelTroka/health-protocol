@@ -2201,8 +2201,7 @@ for category, marker, date, detail in (
         })
 
 result_notes["Immunology & Inflammation"].append({
-    "text": "September 2019 · The patient recalls feeling extremely unwell with a high fever and nausea "
-            "after returning from a holiday in Madagascar.",
+    "text": "September 2019 · Reported high fever, nausea and severe malaise after returning from a holiday in Madagascar.",
     "markers": [
         {"row": "CRP (Conventional)", "target": "value", "dates": ["2019-09-21", "2019-09-24"]},
     ],
@@ -2217,7 +2216,7 @@ for month, categories in lab_followups.items():
             raise ValueError(f"Unmapped laboratory results in {category}: {sorted(unknown)}")
 
 result_notes["Vitals & Functional Health"].append({
-    "text": "Body sizes were self-reported on September 6, 2026; the actual measurement date was not specified. These are single reported values, not monthly averages. Waist is at the narrowest point; the right upper arm was flexed; shoulder size is circumference, not width. Limb and foot measurements are right-sided; the exact above-ankle landmark is unspecified. The reported rounded weight, fat and muscle values do not replace the device averages. See the <a href='results/Body-Measurements-2026-09-06/Sources.md'>body-measurement source record</a>.",
+    "text": "Body measurements reported on September 6, 2026. Measurement date unspecified. These are single reported values, not monthly averages. Waist is at the narrowest point; the right upper arm was flexed; shoulder size is circumference, not width. Limb and foot measurements are right-sided; the exact above-ankle landmark is unspecified. The reported rounded weight, fat and muscle values do not replace the device averages. See the <a href='results/Body-Measurements-2026-09-06/Sources.md'>body-measurement source record</a>.",
     "markers": [{"rows": list(body_measurements_2026_09), "target": "value", "dates": ["2026-09"]}],
 })
 apply_report_overlay(vitals_followups, result_notes["Vitals & Functional Health"], synced_monthly)

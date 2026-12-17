@@ -73,7 +73,7 @@ Checked **2026-09-17**. The five food-residue/mucus rows use 🔵 absent → �
 
 ## FFMI reference and goal
 
-The user-selected [FFMI Calculator comparisons](https://ffmicalculator.org/) map to the report's existing result colors. The reference is **18–<26kg/m²**, with a protocol goal of **22–<26kg/m²**. These are selected comparison and goal ranges, not clinical diagnostic limits; they apply to FFMI, not fat-free mass in kilograms.
+The selected [FFMI Calculator comparisons](https://ffmicalculator.org/) map to the report's existing result colors. The reference is **18–<26kg/m²**, with a protocol goal of **22–<26kg/m²**. These are selected comparison and goal ranges, not clinical diagnostic limits; they apply to FFMI, not fat-free mass in kilograms.
 
 | FFMI | Calculator comparison | Existing result status |
 | :--- | :--- | :--- |

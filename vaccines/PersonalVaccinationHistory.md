@@ -27,7 +27,7 @@ Scans reviewed 2026-12-09 · `BRN3C2AF432B09F_000978.pdf` and `BRN3C2AF432B09F_0
 
 </details>
 
-Varicella: childhood infection confirmed by the protocol owner; natural immunity expected. Clinician verification if formal evidence of immunity is required. Original scans: [PersonalVaccinationEvidence.pdf](PersonalVaccinationEvidence.pdf) (pages 1–8: historical records; page 9: 2025 records).
+**Varicella** · Childhood infection confirmed by personal history. Natural immunity expected. Clinician verification if formal evidence of immunity is required. Original scans: [PersonalVaccinationEvidence.pdf](PersonalVaccinationEvidence.pdf) (pages 1–8: historical records; page 9: 2025 records).
 
 ## Planned vaccinations
 
@@ -52,6 +52,6 @@ Targets as of 2026-12-12. For a selected primary course, complete every indicate
 | RSV | Autumn 2041 | Age 50 seasonal planning milestone; reassess indications at that time |
 | MenB | 2056-02-14; 2056-03-14 | Age 65 planning milestone; reassess current guidance and product before dosing |
 
-No routine adult catch-up target for BCG, Hib or rotavirus. No dates assigned to other travel or occupational vaccines without a specific indication. Dengue, chikungunya, cholera and other travel vaccines require itinerary-specific assessment; no assumption of prior dengue infection. No new dose is marked as received. Targets refer to the protocol owner's evidence, not a partner's unverified history.
+No routine adult catch-up target for BCG, Hib or rotavirus. No dates assigned to other travel or occupational vaccines without a specific indication. Dengue, chikungunya, cholera and other travel vaccines require itinerary-specific assessment; no assumption of prior dengue infection. No new dose is marked as received. Targets use only the personal records above. Unverified partner history is excluded.
 
 Sources: [Polish PSO 2027](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [Polish COVID-19 2026/2027 guidance](https://szczepienia.pzh.gov.pl/faq/komu-mozna-podac-bezplatna-szczepionke-przeciw-covid-19/) · [CDC adult schedule notes](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [FSME-IMMUN schedule](https://www.gov.pl/web/wsse-krakow/szczepienia-przeciw-kleszczowemu-zapaleniu-mozgu-kzm2) · [Gardasil 9 product information](https://www.ema.europa.eu/en/medicines/human/EPAR/gardasil-9) · [IXIARO product information](https://www.ema.europa.eu/en/medicines/human/EPAR/ixiaro) · [Rabies pre-exposure vaccination](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/rabies.html).

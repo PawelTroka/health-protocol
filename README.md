@@ -114,7 +114,7 @@
 - ⚠️ [excessive noise](#hearing-protection)
 - ⚠️ stimulants
 - ⚠️ [sleep schedule disruptions](#1-sleep)
-- ⚠️ overthinking and overanalyzing things out of your control
+- ⚠️ overthinking and overanalyzing things beyond control
 
 ### Promote
 - 🥇 Sauna (3 times a week, at least 31min in 93°C to reach body temperature of 39°C for Heat Shock Proteins (HSPs) release) 🌡️ ⏰ 🛡️
@@ -129,7 +129,7 @@
 - 🥉 Natural materials in [bedding](#bedding-and-textiles) and [clothing](#natural-wardrobe)
 
 ## 1. Sleep
-Sleep is your number 1 priority. It is more important than diet, more important than exercise, more important than anything else; your whole life should be optimized around sleep. If I were to chose skipping breakfast but getting 1 hour of additional sleep I would gladly do it, same with exercise.
+Sleep is the number 1 priority. Plan the day around sleep. If necessary, prioritize 1 extra hour of sleep over breakfast or a workout.
 - **Duration & consistency:** Allow ~9h in bed for ~8h of actual sleep (adjust to daytime alertness); keep bed/wake times within ~30–60min, including weekends. 😴 ⏰
 - **Bedroom:**
   - **Temperature / humidity:** 17–19°C (preferred: 18°C); 40–50% relative humidity, without condensation or mold. 🌡️ 💧
@@ -144,14 +144,14 @@ Sleep is your number 1 priority. It is more important than diet, more important 
 - **Stimulants:** Stop any caffeine or other stimulants ≥8–10h before bed (earlier after high doses or if sensitive); check Matcha and the daily HSN EvoBomb 2.0 200mg Caffeine dose against bedtime. 😴
 - **Meals & alcohol:** Finish large meals ≥2–3h before sleep (a light snack is fine); avoid alcohol, especially in the evening. 😴
 - **Exercise:** Train regularly; move intense evening sessions earlier if they disrupt sleep. 💪
-- **Sleep problems:** Avoid extended frustrated wakefulness in bed; if you truly cannot fall asleep read a book or even go back to work; seek assessment for persistent insomnia, loud snoring, gasping or unexplained daytime sleepiness. 😴
+- **Sleep problems:** Avoid lying awake in bed for long periods. If sleep won’t come, read a book or go back to work. Seek assessment for persistent insomnia, loud snoring, gasping or unexplained daytime sleepiness. 😴
 - **Sex & Sauna:*** Could make it easier to fall asleep if used strategically. Use Sauna 1-3h before sleep to relax, use good sex 0-1h before sleep to make it easier to fall asleep. 😴 😌
 - **Review:** Use [Sleep Tracking](#daily-tracking) and daytime functioning over 2–4-week trends; distinguish time in bed from sleep, and don't chase wearable sleep-stage estimates. 😴
 
 ## 2. Testing
 
 ### Daily Tracking
-We are following "bleeding-edge" approach when it comes to daily tracking, always pushing for the best in each category.
+Aim for the best available tracking technology in each category.
 - **Sleep Tracking**: [Oura Ring 5](https://ouraring.com/store/rings/oura-ring-5) 😴 ⏰ 😌
 - **Activity Tracking**: [Garmin fēnix® 9 Pro inReach® 51mm Carbon Gray DLC Titanium with Black/Pebble Gray Silicone Band](https://www.garmin.com/en-US/p/1953453/pn/010-04337-10) 🥊 🫁 ❤️
 - **Meal Tracking**: [Qalzy AI](https://qalzy.com/products/the-worlds-first-ai-scale-that-automatically-counts-calories) 🍎 🚽 🩸
@@ -282,8 +282,8 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 - **Looksmaxxing (Aesthetics):** Focuses heavily on the V-taper (broad shoulders/lats), an upper chest "shelf", a masculine neck, and thick forearms. **Zero direct oblique work** and stomach vacuums are included to keep the waist tight. Direct quad work is minimized to prevent a "blocky" lower half, focusing instead on longevity, mobility and an athletic posterior chain.
 - **Longevity & Health:** Ego lifting is removed. Use a **3-0-1-0 tempo** (3 seconds lowering, 1 second lifting) to protect joints and maximize hypertrophy. **Hernia & Diastasis Recti Care:** Exhale on the concentric (lifting) phase—no Valsalva maneuver—to manage intra-abdominal pressure. **The No-Doming/No-Coning Rule:** Focus on deep Transverse Abdominis (TVA) drawing (belly button to spine) and prevent any stomach doming/coning (midline ridge) during core work. Spinal loading is minimized by prioritizing chest-supported back exercises and dumbbell variations over heavy barbell lifts.
 - **Sexual Health:** Heavy emphasis on glutes, hamstrings, and hip hinge movements (like Hip Thrusts) for hip power and pelvic floor health. Mandatory Zone 2 cardio is included for cardiovascular and endothelial health.
-- **Synergy:** Push days alternate between (Chest Press + Lateral Raise) and (Shoulder Press + Pec Fly). Tuesday pairs pull-ups with the chest-supported row; Friday pairs pulldowns with the dumbbell row. Y raises fall on Tuesday and wall slides on Thursday. Gym workouts are compressed into **5 consecutive weekdays**, leaving your weekends completely free of typical gym lifts to focus on outdoor conditioning and socializing. Four weekday workouts finish with 20 minutes of easy Zone 2 cardio; the timing and modalities are selected to limit interference with lifting while supporting cardiovascular health.
-- **Personal Structural Assessment:** Fairly aesthetic frame overall. My proportions are actually closer to athletic aesthetic build, "men's physique" type frame, than to ultra-wide comic-book "classic physique" clavicle genetics.
+- **Synergy:** Push days alternate between (Chest Press + Lateral Raise) and (Shoulder Press + Pec Fly). Tuesday pairs pull-ups with the chest-supported row; Friday pairs pulldowns with the dumbbell row. Y raises fall on Tuesday and wall slides on Thursday. Gym workouts are compressed into **5 consecutive weekdays**, leaving weekends free for outdoor conditioning and socializing. Four weekday workouts finish with 20 minutes of easy Zone 2 cardio; the timing and modalities are selected to limit interference with lifting while supporting cardiovascular health.
+- **Personal Structural Assessment:** Fairly aesthetic frame overall. Proportions are closer to an athletic "men's physique" frame than to the ultra-wide clavicles of a "classic physique" frame.
   - **Measurements:** [Body and facial measurements](results.md#body-measurements), latest reported 2026-11-07.
   - **Neck:** slightly on the **longer side**. It gives a more "model/athletic" silhouette rather than compact powerlifter proportions. Traps are not overpowering the neck, which accentuates this further.
   - **Clavicles:** **medium** length, maybe *slightly short relative to muscularity*, but not genuinely "short clavicles." Shoulders don't look narrow. The issue is more that arm/chest mass dominates the frame, which can visually compress shoulder width. Getting leaner makes the structure actually looks broader.
@@ -296,7 +296,7 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
     - relatively narrow midsection
   - Weaknesses:
     - softness / water retention / fat tissue around lower abdomen reduces taper
-    - bad posture issues often compresses my frame forward
+    - poor posture often pulls the frame forward
     - shoulder width isn't massively overpowering the arm size
     - lats could flare a bit more
   - Goals:
@@ -367,7 +367,7 @@ We are following "bleeding-edge" approach when it comes to daily tracking, alway
 #### **Friday: Pull 2 (Lats, Back Thickness, Biceps, Forearms)**
 *Focus: Lat width, back thickness, arms, and shoulder control.*
 *Synergy: Lat pulldown + dumbbell row + face pulls.*
-- 🥇 **Thoracic Lats**: One Arm Dumbbell Row: 12 × 25kg, 11 × 27.5kg, 10 × 30kg per side *(Pro-Tip: Pull dumbbell back in a sweeping arc toward your hip pocket, keeping forearm vertical)* 💪 🗿 ⏰
+- 🥇 **Thoracic Lats**: One Arm Dumbbell Row: 12 × 25kg, 11 × 27.5kg, 10 × 30kg per side *(Pro-Tip: Pull dumbbell back in a sweeping arc toward the hip pocket, keeping the forearm vertical)* 💪 🗿 ⏰
 - 🥇 **Lats (Width)**: Wide-Grip Lat Pulldown: 14 × 50kg, 12 × 60kg, 10 × 70kg *(Comfortable overhead range; no trunk swinging; leave about 2 reps in reserve)* 💪 🗿 ⏰
 - 🥇 **Biceps (Mid-range)**: Seated Dumbbell Curls (S-Tier): 12 × 12.5kg, 11 × 15kg, 10 × 17.5kg 🗿 💪
 - 🥇 **Forearms**: Cable Reverse Curl or Dumbbell Reverse Curl or Hammer Curls: 15 × 10kg, 14 × 12.5kg, 12 × 15kg 🗿 💪
@@ -888,7 +888,7 @@ Follow the scheduled entries below. [Codes & preparation](#supplement-codes) · 
 - 🥉 **E.18** [Apigenin 200mg](https://allegro.pl/oferta/apigenina-200mg-60-kaps-najmocniejsza-100-czysta-badania-15499769924) 😴 😌
 
 ## 6. Looksmaxxing
-There are actual studies that confirm if you look younger and better you are more likely to participate in healthier activities which makes you look even better (positive feedback loop).
+Studies link looking younger and more attractive with healthier habits, which may further improve appearance.
 
 ### Oral health / teethmaxxing
 - [Incognito](https://orthodonticassoc.com/treatments/incognito/) lingual orthodontic braces if uneven/crooked teeth or bite 🦷
@@ -917,7 +917,7 @@ There are actual studies that confirm if you look younger and better you are mor
 #### Home procedures
 - [Red Light Therapy mask with 807 LEDs](https://zireemed.com/collections/at-home-light-therapy-devices/products/red-light-mask) (3 times per week) 👨‍🦳
 - (optional) Chemical peeling [The Ordinary AHA 30% + BHA 2%](https://allegro.pl/oferta/the-ordinary-aha-30-bha-2-roztwor-peelingujacy-30ml-17268094943) (monthly) 👨‍🦳
-- (optional) Inject [Melanotan 2 10mg](https://pro-peptydy.pl/produkt/melanotan-2-10mg/) if you need more tan than Lycopen and β-Carotene provide 👨‍🦳
+- (optional) Inject [Melanotan 2 10mg](https://pro-peptydy.pl/produkt/melanotan-2-10mg/) if the tan from Lycopen and β-Carotene is insufficient 👨‍🦳
 
 #### Professional procedures
 - Microneedling (monthly) at [Kosmetologia bez tajemnic](https://booksy.com/en-pl/323497_kosmetologia-bez-tajemnic-gabriela-klaczak_salon-kosmetyczny_20383_gdansk) 👨‍🦳
@@ -983,7 +983,7 @@ There are actual studies that confirm if you look younger and better you are mor
 
 
 ## 7. Cookware
-My kitchen is equipped only with materials that prioritize health and safety. I avoid microplastics and synthetic materials in favor of biologically neutral, natural options including:
+Prioritize health and safety in the kitchen. Avoid microplastics and synthetic materials. Choose biologically neutral, natural materials from the list below.
 - Stainless steel
 - Natural untreated wood
 - Iron
@@ -1032,7 +1032,7 @@ My kitchen is equipped only with materials that prioritize health and safety. I 
   *Complete set of durable, sanitary cooking implements*
 
 ## 8. Environment
-Even if you do everything right you can be exposed to harmful environment, so it is crucial to do everything to have a healthy environment.
+Even with healthy habits, exposure to environmental hazards remains possible. Reduce avoidable exposures at home.
 
 ### Clean water
 - Use reverse osmosis water filtration system like Aquasana OptimH2O Reverse Osmosis + Claryum
@@ -1042,7 +1042,7 @@ Even if you do everything right you can be exposed to harmful environment, so it
 - Monitor [outside air quality](https://www.iqair.com/air-quality-map/poland/pomerania/gdansk) religiously and don't go out when its worse than moderate, limit going out when its moderate
 - Monitor inside air quality using [Airthings View Plus](https://www.airthings.com/view-plus) or [IQAir AirVisual Pro](https://www.iqair.com/pl/products/air-quality-monitors/airvisual-pro-indoor-monitor)
 - Use extremely strong air purifier at home (especially [bedroom](#1-sleep)) with 600+ CADR, at least 3 filtration stages, 1100+ ml/h humidifier and 50,000+ ions/cm³ Plasmacluster like [Sharp KI-TX100EU-W](https://loveair.pl/oczyszczacz/sharp-ki-tx100eu-w)
-- (alternative) If you already have optimal humidity, use a dedicated high-performance purifier like [IQAir HealthPro Plus](https://www.iqair.com/pl/products/air-purifiers/healthpro-plus-xe)
+- (alternative) If humidity is already optimal, use a dedicated high-performance purifier like [IQAir HealthPro Plus](https://www.iqair.com/pl/products/air-purifiers/healthpro-plus-xe)
 
 ### Hearing protection
 
@@ -1065,7 +1065,7 @@ Even if you do everything right you can be exposed to harmful environment, so it
 ### Natural wardrobe
 
 - Choose **100% natural fibres** for everyday clothes and gym kit to reduce microplastic shedding. Check the pockets, lining and cuffs too.
-- [My natural wardrobe](clothes/NaturalWardrobe.md) — fitted tops, loose trousers, outfit ideas, current style picks, prices in PLN and the sizes I ordered.
+- [Natural wardrobe](clothes/NaturalWardrobe.md) — fitted tops, loose trousers, outfit ideas, current style picks, prices in PLN and sizes ordered.
 
 ### Hygiene
 - For face drying, use single-use **100% organic cotton** towels to prevent acne and bacterial transfer:
@@ -1091,7 +1091,7 @@ Even if you do everything right you can be exposed to harmful environment, so it
 ### Dishwasher care
 
 - **Detergent:** [Denkmit All-in-One 30tablets](https://www.dm.pl/p/d/1230710/denkmit-tabletki-do-zmywarki), fragrance-free; 1 whole tablet in a dry dispenser, film intact. Use a full Auto cycle.
-- **Salt:** [Denkmit 2kg](https://www.dm.pl/p/d/1004727/denkmit-sol-do-zmywarki). Refill the salt reservoir; set the softener to measured water hardness using your machine's manual.
+- **Salt:** [Denkmit 2kg](https://www.dm.pl/p/d/1004727/denkmit-sol-do-zmywarki). Refill the salt reservoir; set the softener to measured water hardness using the machine's manual.
 - **Rinse aid:** [KLAR EcoSensitive 500ml](https://www.ecosplendo.pl/klar/plyn-nablyszczajacy-do-zmywarek-1), fragrance-free; refill its reservoir and use the lowest setting that dries without streaks.
 - **Shakers:** rinse promptly, separate removable parts and brush trapped residue; aim openings toward the spray. Follow the shaker's care limits. Use Intensive only for heat-safe dishes. Rewash anything with food or detergent residue; air-dry fully.
 - **Maintenance:** check the filter after each load; clean filters, seals and spray holes as needed. Every 1–2 months: [Siemens 00311994, 250ml](https://www.siemens-home.bsh-group.com/pl/pl/product/produkty-do-czyszczenia-i-pielegnacji/cleaningandcaredishwashing/cleaningandcaredishwashingcleaners/00311994), 1 bottle in an empty ≥65°C cycle, following the label; no detergent.
@@ -1143,7 +1143,7 @@ Vaccination is one of the most effective preventive health interventions. It red
 - 🥇 **Human papillomavirus (HPV)** ([Gardasil 9](https://www.gdziepolek.pl/wizyty/apteka/296))
   - **Relevance:** Global 🌍
   - **Schedule:**
-    - **I dose:** 9–14 years of age; optional shared decision at 27–45 [📅](vaccines/PersonalVaccinationHistory.md "2027-01-25 proposed if no documented HPV series and clinician/owner elect catch-up")
+    - **I dose:** 9–14 years of age; optional shared decision at 27–45 [📅](vaccines/PersonalVaccinationHistory.md "2027-01-25 proposed if no documented HPV series and catch-up agreed with clinician")
     - **II dose:** 6–12 months after I if starting before 15; otherwise 2 months after I [📅](vaccines/PersonalVaccinationHistory.md "2027-03-25 proposed; 2 months after actual I dose")
     - **III dose:** 6 months after I dose if starting at ≥15 years, immunocompromised, or the two-dose schedule requires a third dose [📅](vaccines/PersonalVaccinationHistory.md "2027-07-25 proposed; 6 months after actual I dose (adult three-dose course)")
   - **Protection:** High efficacy against vaccine-type precancer before exposure
@@ -1243,7 +1243,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Non-live; fever, fatigue, rare myocarditis with some products
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Polish 2026/2027 programme](https://www.gov.pl/web/zdrowie/komunikat-nr-39-ministra-zdrowia-w-sprawie-realizacji-szczepien-przeciw-covid-19-w-sezonie-20262027)
 
-- 🥈 **Varicella** ([Varilrix](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Childhood varicella infection confirmed by owner; natural immunity expected, no vaccine recorded; clinician verification if formal evidence is needed")
+- 🥈 **Varicella** ([Varilrix](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Childhood varicella confirmed by personal history. Natural immunity expected. No vaccine recorded. Clinician verification if formal evidence is needed")
   - **Relevance:** Global 🌍
   - **Schedule:**
     - **I dose:** If susceptible (no reliable evidence of childhood infection or vaccination)
@@ -1645,7 +1645,7 @@ From family reports and [MyHeritage family tree](https://www.myheritage.pl/famil
 - [FamilyTreeDNA.com](https://www.familytreedna.com) [Family Finder DNA review](DNA/FAMILY_FINDER_REVIEW.md)
   - **Heart.** The [atrial fibrillation scores](DNA/FAMILY_FINDER_REVIEW.md#prostate-cancer-atrial-fibrillation-alzheimers-and-coeliac-disease) disagreed. Bring recurrent irregular-rhythm alerts or palpitations to a clinician for ECG review. The [coronary score](DNA/FAMILY_FINDER_REVIEW.md#coronary-heart-disease) was also too uncertain to assign a risk group. Use measured lipids, blood pressure and family history.
   - **Blood sugar.** The type 2 diabetes score was around the 65th percentile among 313 Finnish, Iberian and Tuscan reference participants (roughly 49th–83rd). HbA1c measured 5.3% in July 2026.
-  - **Digestion.** Two linked markers suggest lower lactose digestion in adulthood. Keep dairy that agrees with you. The lactose-free kefir and skyr already fit.
+  - **Digestion.** Two linked markers suggest lower lactose digestion in adulthood. Keep well-tolerated dairy. The lactose-free kefir and skyr already fit.
   - **Hair and skin.** The [hair-loss score](DNA/FAMILY_FINDER_REVIEW.md#hair-loss-type-2-diabetes-and-testosterone) was around the 90th percentile among 145 reference men, consistent with the pattern already recorded. Two acne markers are linked to slightly higher odds of acne.
   - **Prostate.** Two diagnosis scores ranked around the 73rd and 67th percentiles among 145 reference men. These scores cannot tell whether a tumour would be aggressive. At a PSA review, give the clinician the dutasteride schedule because it can lower the measured PSA.
   - **Alzheimer’s.** Two scores outside APOE had wide ranges. Personal dementia risk and APOE ε4 status remain unresolved.
@@ -1952,7 +1952,7 @@ Tags apply to the written portion/preparation, not a certified product. **Unmark
 - **Matcha/Caffeine:** keep Matcha at least 2 hours after Morning Iron (M.5) and the Iron-containing Lunch, and 8 hours before sleep. Time EvoBomb's 200mg Caffeine for sleep too; Cocoa Flavanols remain at Lunch. [Tea/Iron study](https://pubmed.ncbi.nlm.nih.gov/29046302/) [Caffeine/sleep review](https://pubmed.ncbi.nlm.nih.gov/36870101/)
 - **Workout drinks:** retain daily EvoBomb, pre-workout Collagen and post-workout WPI/EAA with PHGG. Use EAA 15g — 1scoop (25ml), PHGG 7g — 1scoop (~21ml) and Collagen 4scoops; see [scoop sizes](#powder-scoop-sizes). Swallow A.1 UC-II and the other After Workout pills before starting the drink. This sequence does not create a fasting interval; none is established as necessary for UC-II. [UC-II label](https://www.nowfoods.com/products/supplements/uc-ii-type-ii-collagen-capsules?SKU=652) [UC-II review](https://pubmed.ncbi.nlm.nih.gov/37854210/)
 - **IW.0.2/IW.0.3 hydration:** prepare the 2.5L electrolyte drink, put HBCD in the first portion that will be finished, then drink the remainder to thirst. Use pre/post dry body weight; fluid intake should not cause weight gain. Sauna adds the same IW.0.2 serving, **no second HBCD serving**. The combined dose exceeds the manufacturer's 4.1g serving, so review sweat losses, Blood Pressure and GI tolerance. [ALLHydrate label](https://aliness.pl/allhydrate-elektrolity-neutral-205-g-50-porcji/) [Fluid-replacement guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC5634236/)
-- **M.4 Heliocare Ultra:** [1capsule/day](https://www.cantabrialabs.com/products/heliocare-capsules-ultra/) before sun exposure (high-UV days only). Keep SPF50+, protective clothing, shade and your usual exposure limits. Stop if poorly tolerated.
+- **M.4 Heliocare Ultra:** [1capsule/day](https://www.cantabrialabs.com/products/heliocare-capsules-ultra/) before sun exposure (high-UV days only). Keep SPF50+, protective clothing, shade and the usual exposure limits. Stop if poorly tolerated.
 - **L.2-3 Omega-3:** skip capsules on the listed Salmon, Sardine or Mackerel days; Pollock does not qualify. Salmon 150g provides an estimated 1.8g EPA+DHA and Sardines 170g ~3.25g. The selected 180-softgel formula is 690mg EPA/310mg DHA per softgel. Two/day exceeds its usual one/day label direction and remains a review point. Do not increase; higher-dose trials show an Atrial-Fibrillation signal. Match the purchased lot to IFOS and review weekly intake/RBC Omega-3 Index. [Selected label](https://pl.iherb.com/pr/sports-research-omega-3-fish-oil-180-softgels/113871) [Sardine label](https://leclerc.com.pl/delicius-filety-z-sardynek-w-oliwie-z-oliwek) [Dose/AF evidence](https://pubmed.ncbi.nlm.nih.gov/34612056/)
 - **M.13 NAC:** keep the 1g Morning dose away from training; a human trial found altered exercise signaling. A Longevity dose is unestablished. [Human trial](https://pubmed.ncbi.nlm.nih.gov/23719546/)
 

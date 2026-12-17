@@ -619,7 +619,7 @@ Unrated ✅ purchases stay without a medal.
 - **[Duckfeet Fyn](https://duckfeet.com/products/fyn-black "2 Dec 2026 · 209 EUR")** — ~927.58 PLN · Black · 2.5mm full-grain Terracare leather upper, vegetable-tanned leather midsole, leather insole, natural crepe rubber sole, unlined
   - Medium to wide with a broad toe box. Made in Poland, resoleable. Measure both feet. Maximum foot lengths are 25.6cm for EU40, 26.3cm for 41, 27cm for 42 and 27.7cm for 43. EU35–50 listed.
 - **[Duckfeet Odense boots](https://duckfeet.com/products/odense-black "2 Dec 2026 · 249 EUR")** — ~1,105.11 PLN · Black · 2.5mm full-grain leather upper, vegetable-tanned leather midsole, European sheep’s wool lining and fixed wool insole, natural crepe rubber sole
-  - Six eyelets, medium to wide. Measure both feet in the socks you’ll wear and use the Duckfeet foot length chart. Check waterproofing before using in rain or on hikes.
+  - Six eyelets, medium to wide. Measure both feet in the intended socks and use the Duckfeet foot length chart. Check waterproofing before using in rain or on hikes.
 
 ## Eltom
 
@@ -1008,7 +1008,7 @@ Unrated ✅ purchases stay without a medal.
 ### Shoes
 
 - **[Natural World Clavel 6651E](https://www.naturalworldeco-shop.com/en/clavel.html "3 Dec 2026 · 22 EUR")** — ~97.64 PLN · Organic cotton upper and lining, natural rubber sole
-  - Check the removable insole material and return cost. The shop gives conflicting terms. Compare a comfortable insole with EU40–43 lengths of 25.8, 26.4, 27.1 and 27.8cm. Last few pairs. Check the price for your size and colour.
+  - Check the removable insole material and return cost. The shop gives conflicting terms. Compare a comfortable insole with EU40–43 lengths of 25.8, 26.4, 27.1 and 27.8cm. Last few pairs. Check the price for the selected size and colour.
 - **[Natural World Old Lichi 301E](https://www.naturalworldeco-shop.com/en/old-lichi-301e.html "2 Dec 2026 · 45 EUR")** — ~199.72 PLN · 100% organic cotton upper, 100% natural rubber sole
   - Low canvas trainers. Insole lengths for EU39–46 are 25.8, 26.3, 27.1, 27.6, 28.2, 28.7, 29.3 and 30.1cm. Check the removable insole core and conflicting return costs. Excluded from promotions.
 
@@ -1076,7 +1076,7 @@ Unrated ✅ purchases stay without a medal.
 ### Belts
 
 - **[Polska Galanteria Classic EXTRA belt 13936](https://polskagalanteria.pl/Pasek-Meski-Skorzany-Polska-Galanteria-PL-GLADKI-Skora-Licowa-EXTRA-30-mm-CZARNY-CLASSIC-p13936 "10 Dec 2026")** — 39.99 PLN · Black · One piece of 100% cowhide
-  - 30mm dress belt. Measure from the buckle to the hole you use on a belt that fits.
+  - 30mm dress belt. Measure from the buckle to the usual hole on a well-fitting belt.
 
 ## Primark
 
@@ -1154,7 +1154,7 @@ Unrated ✅ purchases stay without a medal.
 - **[Rawganique HARTFORD socks](https://rawganique.com/products/hartford-100-organic-merino-wool-socks-elastic-free-latex-free-no-polyester "2 Dec 2026 · 25.95 USD")** — ~106.17 PLN · Charcoal, Shadow Gray, Deep Blue, undyed Snow and more · 100% organic merino, two-ply, no elastic, synthetic reinforcement or superwash treatment
   - Warm everyday socks. Measure both feet for the unisex US chart. The maker warns of faster wear than with reinforced socks.
 - **[Rawganique PUREMEADOW socks](https://rawganique.com/collections/elastic-free-1/products/organic-cotton-socks-elastic-free "2 Dec 2026 · 18.95 USD")** — ~77.53 PLN · Natural, black, indigo or sage, V2 · 100% organic cotton, three-ply cuff and two-ply body, no elastic
-  - Check the V2 dye details for the colour you choose. Measure foot length and try one pair before buying more.
+  - Check the V2 dye details for the selected colour. Measure foot length and try one pair before buying more.
 
 ### Shoes <a name="rawganique-shoes"></a>
 

@@ -4,7 +4,7 @@ The report preserves the original July 2026 baseline from the protocol's Git his
 
 ## Withings observations
 
-Read from the user's logged-in Withings web app in Opera; muscle percentages and sleep apnea were also supplied in screenshots. These are device measurements/classifications, not independent clinical diagnoses.
+Read from the Withings web app in Opera while signed in. Screenshots also showed muscle percentages and sleep apnea. These are device measurements/classifications, not independent clinical diagnoses.
 
 | Date and local time | Observation |
 | :--- | :--- |
@@ -54,7 +54,7 @@ Average sleeping HR is the mean of daily nighttime mean HR values. Mean nightly 
 - **Overview captured September 6:** current-month VO2max 44 (High); cardiovascular age 6.5 years younger; cumulative stress Low; typical sleep score 81 with no stated averaging window. Nighttime BP shows Typical dipping over the last 30 days, with no percentage. The BP profile study ended August 12, 2026; that is not the date of the September 5 cuff reading.
 - The 63bpm "10 minutes ago" spot HR is not a resting-HR estimate or monthly mean.
 
-Screenshots labeled "Yesterday" are assigned September 5 using the explicit September 5 cuff date, neighboring weekday/date labels and September 2026 screens. July remains the user-requested original baseline rather than being recalculated from the partial July export.
+Screenshots labeled "Yesterday" are assigned September 5 using the explicit September 5 cuff date, neighboring weekday/date labels and September 2026 screens. July retains the original baseline as requested. The partial July export was excluded from recalculation.
 
 ## Supplied screenshot groups
 
