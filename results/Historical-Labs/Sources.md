@@ -18,6 +18,8 @@
 | 2017-09-14 | 09:55 | 27–29 | 36 | Blood count, urinalysis, glucose and ESR |
 | 2015-09-03 | 08:56:52 | 30–32 | 35 | Blood count, urinalysis, glucose, total cholesterol and ESR |
 
+**September 2019 · Patient recollection.** After returning from a holiday in Madagascar, the patient felt extremely unwell with a high fever and nausea. This history provides context for the elevated CRP on 21 and 24 September.
+
 **Reading the transcription.** The date and time come from the collection field. The PDF was printed on 2026-12-14. The CSV separates units and flags from values, removes duplicate print fields and abbreviates reference text in English. A blank source unit or range means ALAB printed none. The 36 source flags (26 ↑, 7 ↓, 3 ↑↑↑) are independent of the protocol’s colours and arrows. Values retain the original decimal precision and inequalities.
 
 - Blood counts use numerically equivalent units. G/l equals 10⁹/L or 10³/µL and T/l equals 10⁶/µL. RDW in percent maps to RDW-CV. The 2015 panel has no immature granulocyte results. The manual smear on page 15 has separate rows from the automated counts on page 16.

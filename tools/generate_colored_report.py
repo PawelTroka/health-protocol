@@ -2200,6 +2200,14 @@ for category, marker, date, detail in (
             "markers": [{"row": marker, "target": "value", "dates": [date]}],
         })
 
+result_notes["Immunology & Inflammation"].append({
+    "text": "September 2019 · The patient recalls feeling extremely unwell with a high fever and nausea "
+            "after returning from a holiday in Madagascar.",
+    "markers": [
+        {"row": "CRP (Conventional)", "target": "value", "dates": ["2019-09-21", "2019-09-24"]},
+    ],
+})
+
 for month, categories in lab_followups.items():
     if month not in date_columns:
         raise ValueError(f"Laboratory month missing from report columns: {month}")

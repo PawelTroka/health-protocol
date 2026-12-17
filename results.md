@@ -817,7 +817,7 @@ Monthly device summaries<sup>6</sup> and classification counts<sup>7</sup> use r
 
 |  | Trend | 2026-09 | 2023-03-15<sup>3</sup> | 2022-05-20<sup>3</sup> | 2019-10-07<sup>3</sup> | 2019-09-24<sup>3</sup> | 2019-09-21<sup>3</sup> | 2019-09-04<sup>3</sup> | 2017-09-14<sup>3</sup> | 2015-09-03<sup>3</sup> | Unit | *Reference* |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CRP (Conventional)** | - | 🔵 0.7 | 🟢 <1 | - | 🔵 2.20 | 🔴 34.70 ↑ | 🔴 122.30 ↑ | - | - | - | mg/L | < 5 |
+| **CRP (Conventional)** | - | 🔵 0.7 | 🟢 <1 | - | 🔵 2.20 | 🔴<sup>5</sup> 34.70 ↑ | 🔴<sup>5</sup> 122.30 ↑ | - | - | - | mg/L | < 5 |
 | **ESR** | ⚪ | - | - | 🔵 2 | - | - | - | 🔵 2 | 🔵 2 | 🔵 2 | mm/h | <= 15 |
 
 ### Waaler-Rose & Total IgE
@@ -857,6 +857,7 @@ Monthly device summaries<sup>6</sup> and classification counts<sup>7</sup> use r
 <sup>2</sup> <a href='results/Labs-2026-09-16/Sources.md#intestinal-igg-antibodies-issued-2026-10-26'>Intestinal IgG (IIF), 2026-09-16</a>.
 <sup>3</sup> <a href='results/Historical-Labs/Sources.md#alab'>ALAB results, original ranges and flags</a>.
 <sup>4</sup> ALAB marked 0.27kU/l ↑ even though the printed class 0 range is &lt;0.35kU/l.
+<sup>5</sup> September 2019 · The patient recalls feeling extremely unwell with a high fever and nausea after returning from a holiday in Madagascar.
 
 ## Tumor Markers
 
