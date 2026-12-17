@@ -85,6 +85,7 @@
   - [Supplement details](#supplement-details)
   - [Skin & teeth](#skin--teeth)
   - [Shopping](#shopping)
+  - [Hair styling](#hair-styling)
 - [TODOs / Things to consider](#todos--things-to-consider)
   - [Symptoms & follow-up](#symptoms--follow-up)
   - [Training & occasional use](#training--occasional-use)
@@ -939,6 +940,7 @@ Studies link looking younger and more attractive with healthier habits, which ma
 
 ### Hair
 #### Haircare
+- (optional) [got2b Powderful 10g](https://www.rossmann.pl/Produkt/Pudry/Schwarzkopf-Got2b-Powderful-puder-do-wlosow-dodajacy-objetosci-10-g,132447,8675) for matte volume, Butter Pomade for shine or Uppercut Deluxe Matte Pomade for hold. Use one sparingly on dry hair. [Check the formula](#hair-styling) 💇‍♂️
 - Regular visits to [a good hairdresser](https://booksy.com/en-pl/89399_mens-barber-shop-warynskiego_barber-shop_20383_gdansk) (every 3 weeks) 💇‍♂️
 - Use of [Philip Kingsley No Scent No Colour Shampoo 1,000ml](https://www.philipkingsley.co.uk/philip-kingsley-no-scent-no-colour-shampoo-1000ml.html) (2-3 times weekly) 💇‍♂️
 - Use of [Nizoral shampoo](https://www.aptekarosa.pl/produkt/2063-nizoral-szampon-100-ml.html) (weekly) 🍄 💇‍♂️
@@ -2062,6 +2064,14 @@ Keep gram targets when changing scoops; for Collagen, calibrate to four original
 - **Status and dates:** use the [complete shipment plan](diet/DIET_COMPLETE_SHIPMENT_PLAN.md), [renewal plan](diet/DIET_RENEWAL_PLAN.md), [activation calendar](diet/DIET_ACTIVATION_ROLLOUT.md), [opening-stock register](diet/DIET_STOCK_TRANSITION.md) and [payment handoff](diet/DIET_PAYMENT_HANDOFF.md). Coverage and costs live in the [subscription audit](diet/DIET_SUBSCRIPTION_AUDIT.md), [cost comparison](diet/DIET_SUBSCRIPTION_COSTS.md), [remaining-route audit](diet/DIET_AUTOMATION_GAPS.md) and [optimization criteria](diet/DIET_OPTIMIZATION.md).
 - **Renewal checks:** an active profile does not prove unattended charging; confirm payment behavior, separate renewal fees and transfer of existing commitments before activating replacements. Preserve paid orders and credit food only after checking received contents and condition. Current prices, stock and usable life control activation.
 - **Identity checks:** buy skinless Salmon; the selected thawed product stays at 0–2°C and must not be refrozen. Keep Maluta Lactose-Free Skyr (EAN 5904467212110), not the similarly named high-protein Yogurt. Confirm Vilgain Mackerel species on delivery because its ingredient list and support response conflict. Match EVOO harvest/lot reports before assigning the advertised Polyphenol values to a bottle.
+
+### Hair styling
+
+- **Powderful** · The [Polish list](https://www.rossmann.pl/Produkt/Pudry/Schwarzkopf-Got2b-Powderful-puder-do-wlosow-dodajacy-objetosci-10-g,132447,8675) adds a copolymer to the [brand formula](https://www.got2b.com/hair-styling/product/powder/powderfull-volumizing-styling-powder.html). Both omit fragrance and Ethanol/Alcohol Denat. [Dispense into palms away from the face](https://cir-safety.org/sites/default/files/silyla092011final.pdf). Avoid dust clouds. Lift the crown and leave faded sides flat.
+- **Pan Drwal ×Buttercut Butter Pomade** · The [purple tin replaced the black jar](https://pandrwal.pl/POMADY-DO-WLOSOW-BUTTER-KTORA-WYBRAC-blog-pol-1755766478.html). The [60ml](https://pandrwal.pl/product-pol-350-Pan-Drwal-Butter-Pomade-Wodna-Pomada-do-Wlosow-60ml.html) and [150ml](https://pandrwal.pl/product-pol-286-Pan-Drwal-Butter-Pomade-Wodna-Pomada-do-Wlosow-150ml.html) formulas differ. Both contain [fragrance](https://www.fda.gov/cosmetics/cosmetic-ingredients/allergens-cosmetics).
+- **Uppercut Deluxe Matte** · Choose the [Dimethicone formula](https://secocosmetics.com/uppercut-deluxe-matte-pomade-wodna-pomada-do-wlosow-100g). If the tin lists Cyclotetrasiloxane (D4) as on the [EU brand page](https://eu.uppercutdeluxe.com/products/matte-pomade), stop and verify the batch with the seller. [EU ban on D4](https://eur-lex.europa.eu/eli/reg/2019/831/oj/eng/pdf#page=6)
+- **Styling** · Apply scheduled [Alocutan](https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/35273/characteristic) to a dry, healthy scalp. Let it [air-dry fully](https://www.rogaine.com/products/mens-rogaine-minoxidil-solution) before [styling](https://www.aad.org/public/diseases/hair-loss/hair-care/styling). Keep the scalp dry for ~4h after application. Wash out residue later. Stop styling products for persistent irritation or [hairline breakouts](https://www.aad.org/public/diseases/acne/causes/hair-products).
+- **Alternatives** · [Hanz de Fuko Claymation](https://www.moquer.com/hanz-de-fuko-claymation-56-gr) gives [semi-matte hold](https://www.hanzdefuko.com/products/claymation) but can weigh down fine hair. [Color Wow Xtra Large 50ml](https://www.notino.pl/color-wow/xtra-large-bombshell-volumizer-pianka-do-stylizacji-do-zwiekszenia-objetosci-wlosow/p-16399744/) adds [volume](https://uk.colorwowhair.com/products/flat-hair-volumizer-extra-large). Compare coverage, hold, comfort and washout over 3–5 uses each.
 
 ## TODOs / Things to consider
 
