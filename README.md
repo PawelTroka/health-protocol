@@ -84,6 +84,7 @@
   - [Timing & training](#timing--training)
   - [Supplement details](#supplement-details)
   - [Skin & teeth](#skin--teeth)
+  - [Hair conditioning and repair](#hair-conditioning-and-repair)
   - [Shopping](#shopping)
 - [TODOs / Things to consider](#todos--things-to-consider)
   - [Symptoms & follow-up](#symptoms--follow-up)
@@ -943,6 +944,8 @@ Studies link looking younger and more attractive with healthier habits, which ma
 - Use of [Philip Kingsley No Scent No Colour Shampoo 1,000ml](https://www.philipkingsley.co.uk/philip-kingsley-no-scent-no-colour-shampoo-1000ml.html) (2-3 times weekly) 💇‍♂️
 - Use of [Nizoral shampoo](https://www.aptekarosa.pl/produkt/2063-nizoral-szampon-100-ml.html) (weekly) 🍄 💇‍♂️
 - Use of [Philip Kingsley No Scent No Colour Conditioner](https://www.flaconi.pl/wlosy/philip-kingsley/no-scent-no-colour/philip-kingsley-no-scent-no-colour-odzywka.html) (after every shampoo) 💇‍♂️ 💧
+- (optional) For persistent dryness or tangles, comb a little [Color Wow Money Mist leave-in conditioner](https://www.sephora.pl/p/money-mist---nawilzajaca-odzywka-bez-splukiwania-przeciw-puszeniu-sie-P10057159.html) through clean, towel-damp lengths. Avoid the scalp. Leave in. [Trial notes](#hair-conditioning-and-repair) 💇‍♂️
+- (optional) If chemically treated or bleached lengths still break, apply [Olaplex No.3PLUS Complete Repair Treatment 100ml](https://www.superpharm.pl/olaplex-no3-plus-complete-repair-treatment-100ml-224608) to wet hair for 3min every third wash. Rinse, shampoo and condition 💇‍♂️
 - Use of [dutasteride](https://www.gdziepolek.pl/produkty/96614/adadut-kapsulki/apteki) (anti-DHT) (every second day) 💇‍♂️ 🍅 ⚕️
 - Application of [RU58841](https://pro-peptydy.pl/produkt/ru-58841/) (twice daily) 💇‍♂️
 - Application of [minoxidil 5%](https://www.aptekarosa.pl/produkt/14075-alocutan-forte-aerozol-na-skore-0-05g-ml-60-ml.html) (twice daily) 💇‍♂️
@@ -2055,6 +2058,12 @@ Keep gram targets when changing scoops; for Collagen, calibrate to four original
 - After acidic intake, rinse and wait about 1 hour before brushing. [Dental care](https://www.mouthhealthy.org/all-topics-a-z/dietary-acids-and-your-teeth)
 - **Chlorhexidine exception:** do not rinse it away immediately; follow the dentist/product instructions. Tea can worsen its staining. [Use instructions](https://medlineplus.gov/druginfo/meds/a625015.html) [Interaction information](https://www.medicines.org.uk/emc/product/529/smpc)
 - Bonding does not whiten predictably like natural teeth. Follow treatment-specific instructions and ask about cleaning/polishing persistent stains; a universal strict white-food diet is unsupported. [ADA](https://www.ada.org/resources/ada-library/oral-health-topics/whitening) [Clinical review](https://pubmed.ncbi.nlm.nih.gov/39557282/)
+
+### Hair conditioning and repair
+
+- **[Money Mist](https://colorwowhair.com/products/money-mist-leave-in-conditioner)** · Keep the Philip Kingsley pair. Compare tangles, softness and volume over 3–5 washes. [Use less or stop](https://www.aad.org/public/everyday-care/hair-scalp-care/hair/leave-in-conditioner-tips) if hair feels limp or coated.
+- **[No.3PLUS](https://olaplex.pl/produkt/no-3-plus-complete-repair-treatment-100ml/)** · Manufacturer suggests [every 1–3 washes](https://olaplex.com/products/olaplex-n-3plus-complete-repair-treatment-100ml). Check breakage after several uses. Skip once damaged lengths grow out.
+- Both contain fragrance. Try one at a time. Stop for persistent itching, burning or redness.
 
 ### Shopping
 
