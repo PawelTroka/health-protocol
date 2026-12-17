@@ -1103,6 +1103,13 @@ Vaccination is one of the most effective preventive health interventions. It red
 
 [WHO recommendations](https://www.who.int/publications/m/item/table1-summary-of-who-position-papers-recommendations-for-routine-immunization) · [Polish adult schedule](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [Personal profile dose history](vaccines/PersonalVaccinationHistory.md)
 
+[Planned doses](vaccines/PersonalVaccinationHistory.md#planned-vaccinations) · [Tricity providers](#vaccination-providers) · [Legend](#legend)
+
+**Possible rabies exposure?** [Immediately wash wounds with soap and water for at least 15 minutes](https://www.who.int/news-room/fact-sheets/detail/rabies). Seek urgent care even if vaccinated.
+
+<details>
+<summary><strong>🥇 Routine and childhood vaccines, rabies and yellow fever · 11</strong></summary>
+
 - 🥇 **Diphtheria–Tetanus–Pertussis–Polio** ([Boostrix Polio](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Tdap-IPV received 2019-08-21; routine tetanus/diphtheria review 2029-08-21; pertussis protection wanes; polio protection depends on completed primary series")
   - **Relevance:** Global 🌍; Afghanistan 🇦🇫, Pakistan 🇵🇰, DR Congo 🇨🇩, Nigeria 🇳🇬, Chad 🇹🇩, South Sudan 🇸🇸
   - **Schedule:**
@@ -1222,6 +1229,11 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Benefits:** Prevents hemorrhage, organ failure and death
   - **Risks:** Live; rare serious neurologic or viscerotropic disease; assess immune status, age and thymus disorders
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
+
+</details>
+
+<details>
+<summary><strong>🥈 Hepatitis A, COVID-19, shingles, TBE and travel vaccines · 15</strong></summary>
 
 - 🥈 **Hepatitis A** ([Havrix](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Series completed 2025-10-22; protection expected for decades; no routine booster if immunocompetent")
   - **Relevance:** Global 🌍; India 🇮🇳, Pakistan 🇵🇰, Bangladesh 🇧🇩, Nepal 🇳🇵, Sri Lanka 🇱🇰, Egypt 🇪🇬, Morocco 🇲🇦, Kenya 🇰🇪, Indonesia 🇮🇩
@@ -1385,6 +1397,11 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Live vector; fever, joint pain
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
+</details>
+
+<details>
+<summary><strong>🥉 Regional and occupational vaccines · 10</strong></summary>
+
 - 🥉 **Chikungunya** ([Vimkunya](https://tropicalmed.pl/dostepnosc-szczepionek))
   - **Relevance:** Brazil 🇧🇷, Colombia 🇨🇴, India 🇮🇳, Indonesia 🇮🇩, Mexico 🇲🇽, Nigeria 🇳🇬, Pakistan 🇵🇰, Peru 🇵🇪, Philippines 🇵🇭, Thailand 🇹🇭
   - **Schedule:**
@@ -1490,6 +1507,8 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Benefits:** Intended to reduce leptospirosis
   - **Risks:** Product-dependent; specialist assessment
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [French product information](https://base-donnees-publique.medicaments.gouv.fr/medicament/64175998/extrait)
+
+</details>
 
 ### Vaccination providers
 
