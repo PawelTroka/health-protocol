@@ -124,7 +124,7 @@
 - 🥈 Cold exposure	(4 times a week) ⚡ 🔥 🛡️
 - 🥈 Meditation / breathwork (daily) 😌 🧠
 - 🥈 Walks (daily) ❤️ 🫁
-- 🥈 Stretching (6 times a week) 🦴 💪
+- 🥈 [Home mobility & stretching](#home-mobility) (10–15mins daily) 🦴 💪
 - 🥉 Organic, certified, lab-tested, vegan, "cat0", ethically-sources consumables
 - 🥉 Natural materials in [bedding](#bedding-and-textiles) and [clothing](#natural-wardrobe)
 
@@ -372,9 +372,17 @@ Aim for the best available tracking technology in each category.
 - 🥇 **Biceps (Mid-range)**: Seated Dumbbell Curls (S-Tier): 12 × 12.5kg, 11 × 15kg, 10 × 17.5kg 🗿 💪
 - 🥇 **Forearms**: Cable Reverse Curl or Dumbbell Reverse Curl or Hammer Curls: 15 × 10kg, 14 × 12.5kg, 12 × 15kg 🗿 💪
 - 🥈 **Prehab**: Face Pulls: 20 × 12.5kg, 16 × 15kg, 15 × 17.5kg (Rotator cuff health & posture; pull with hands high at peak for external rotation) 🦴 💪 🤸 🗿
-- 🥇 **Mobility**: Thoracic spine extensions: 3 × 75s; Couch Stretch: 1min/leg; static stretching: 30s/leg 🤸 🦴
+- 🥇 **Mobility**: [Daily routine](#home-mobility) *(Gym mobility counts toward the 10–15mins)* 🤸 🦴
 - 🥇 **Core**: Incline Bench Leg–Hip Raises: 16x, 14x, 12x *(Head higher than hips; curl pelvis off the bench, exhale, and lower without swinging)* 🗿 💪
 - 🥇 **Post-Workout Zone 2 Cardio**: Uphill Treadmill Walk: 20mins at 20% incline and 4.5km/h *(Easy incline walk at talk-test pace; no jogging and no calf burn. Best remaining slot because it keeps all four weekday modalities unique while staying lower impact than StairMaster before Saturday Zone 2 plus Sunday hill sprints/sports.)* ❤️ 🫁 ⏰ 🍆
+
+---
+
+<a id="home-mobility"></a>
+
+#### Daily Home Mobility
+
+Spend 10–15mins daily on 2–3 comfortable drills for the upper back, shoulders, hips or ankles. Start with 1–2 rounds of 8–10 slow reps or 30–45s per side. Try thoracic extensions or the Couch Stretch. [Weekly routine proposal](https://github.com/PawelTroka/Workout/pull/2)
 
 ---
 
