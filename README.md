@@ -1034,6 +1034,8 @@ Prioritize health and safety in the kitchen. Avoid microplastics and synthetic m
 ## 8. Environment
 Even with healthy habits, exposure to environmental hazards remains possible. Reduce avoidable exposures at home.
 
+[Personal-care and household prices](shopping/OTHER_SUBSCRIPTIONS.md) · November 2026
+
 ### Clean water
 - Use reverse osmosis water filtration system like Aquasana OptimH2O Reverse Osmosis + Claryum
 - (alternatively) Use mechanical 3-stage water filtration system like [CuZn UC-200](https://www.apecwater.com/products/cuzn-uc-200-series-under-counter-water-filters-ultra-high-capacity) (extremely low-maintenance option, 5 years lifespan) or Aquasana - Claryum® 3-Stage Max Flow - AQ-5300+
@@ -1085,7 +1087,7 @@ Even with healthy habits, exposure to environmental hazards remains possible. Re
 ### Laundry
 - Use **Denkmit Ultra Sensitive laundry powder** as the preferred low-irritant option. The formulas have no added perfume, dyes, or preservatives and are suitable for allergy-sensitive skin:
   - [For white and light fabrics](https://allegro.pl/oferta/denkmit-ultra-sensitive-proszek-alergia-20-40-9204338053)
-  - [For colored fabrics](https://allegro.pl/produkt/denkmit-ultra-sensitive-proszek-1-35kg-20-de-5c3bae07-8156-4e9f-bb31-888d171ef30a)
+  - [For colored fabrics](https://www.dm.pl/p/d/1675190/denkmit-proszek-do-prania-tkanin-kolorowych-ultra-sensitive-1-35-kg)
 
 
 ### Dishwasher care
