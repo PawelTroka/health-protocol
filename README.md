@@ -278,6 +278,8 @@ Aim for the best available tracking technology in each category.
 
 ### Ultimate Optimized Daily Activity & Training Routine: Aesthetics, Longevity & Sexual Health
 
+**Zone 2** · Adjust machine settings to a conversational pace. Count moderate minutes by the [talk test](https://www.cdc.gov/physical-activity-basics/measuring/index.html). Talking is comfortable, singing is difficult. Exclude very light warm-ups and recovery.
+
 #### Core Philosophy:
 - **Looksmaxxing (Aesthetics):** Focuses heavily on the V-taper (broad shoulders/lats), an upper chest "shelf", a masculine neck, and thick forearms. **Zero direct oblique work** and stomach vacuums are included to keep the waist tight. Direct quad work is minimized to prevent a "blocky" lower half, focusing instead on longevity, mobility and an athletic posterior chain.
 - **Longevity & Health:** Ego lifting is removed. Use a **3-0-1-0 tempo** (3 seconds lowering, 1 second lifting) to protect joints and maximize hypertrophy. **Hernia & Diastasis Recti Care:** Exhale on the concentric (lifting) phase—no Valsalva maneuver—to manage intra-abdominal pressure. **The No-Doming/No-Coning Rule:** Focus on deep Transverse Abdominis (TVA) drawing (belly button to spine) and prevent any stomach doming/coning (midline ridge) during core work. Spinal loading is minimized by prioritizing chest-supported back exercises and dumbbell variations over heavy barbell lifts.
@@ -374,27 +376,28 @@ Aim for the best available tracking technology in each category.
 - 🥈 **Prehab**: Face Pulls: 20 × 12.5kg, 16 × 15kg, 15 × 17.5kg (Rotator cuff health & posture; pull with hands high at peak for external rotation) 🦴 💪 🤸 🗿
 - 🥇 **Mobility**: Thoracic spine extensions: 3 × 75s; Couch Stretch: 1min/leg; static stretching: 30s/leg 🤸 🦴
 - 🥇 **Core**: Incline Bench Leg–Hip Raises: 16x, 14x, 12x *(Head higher than hips; curl pelvis off the bench, exhale, and lower without swinging)* 🗿 💪
-- 🥇 **Post-Workout Zone 2 Cardio**: Uphill Treadmill Walk: 20mins at 20% incline and 4.5km/h *(Easy incline walk at talk-test pace; no jogging and no calf burn. Best remaining slot because it keeps all four weekday modalities unique while staying lower impact than StairMaster before Saturday Zone 2 plus Sunday hill sprints/sports.)* ❤️ 🫁 ⏰ 🍆
+- 🥇 **Post-Workout Zone 2 Cardio**: Uphill Treadmill Walk: 20mins *(Reduce speed or incline if winded or your calves or feet tire)* ❤️ 🫁 ⏰ 🍆
 
 ---
 
 #### **Saturday: Weekend Active Recovery & Outdoor Cardio**
 *Focus: Nature conditioning, joint lubrication, and lung capacity. (No Gym Lifts).*
 **Cardio:**
-- 🥇 **Zone 2**: 60mins *(Running near the beach, swimming in the ocean, cycling near the beach, or running in the forest)* ❤️ 🫁 ⏰ 🍆
+- 🥇 **Zone 2**: 70mins *(Run, swim, cycle or walk briskly. Split into shorter sessions if needed)* ❤️ 🫁 ⏰ 🍆
+- **Weekly target** · [150–300 moderate-equivalent minutes](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity). Weekdays 4 × 20mins + Saturday 70mins = 150mins. Count brisk walking once and vigorous minutes twice, including sport.
 
 ---
 
 #### **Sunday: Weekend Sprints & Social Sports**
-*Focus: High Growth Hormone, visceral fat melting, and social play on 100% fresh legs.*
+*Focus: Conditioning, power and social sport.*
 
-**HIIT:**
-- 🥇 **Sprints**: 200m-300m for 20mins *(2-3 series, with 2-3mins walking rest between sprints)* 🥊 🫁 ❤️ ⏰
-- OR
-- 🥇 **Incline Hill Sprints**: 4-6 rounds of 8-10s *(Max effort uphill with 1.5-2mins rest)* 🥊 ⏰
+**Choose one based on recovery**
 
-**Cardio:**
-- 🥇 **Joker**: A random sport used for conditioning and socializing *(Climbing Gym, Squash, Padel, Obstacle Racing, Badminton, Tennis, Golf, Rugby, Volleyball, Basketball, Swimming, Football/Soccer, BJJ, Skiing/Snowboarding, Kayaking, Hiking, or Dancing)* 🥊 🤝 💚 ⏰
+- 🥇 **Aerobic Intervals** · Cycle or walk/jog uphill. Warm up 10mins, do 2–4 × 4mins hard with 3mins easy between, cool down 5mins. Start with two rounds (26mins total). Build to four (40mins) as recovery allows. Aim for short phrases and one interval in reserve. 🫁 ❤️ ⏰
+- 🥇 **Hill Sprints** · Warm up progressively. Do 4–6 × 8–10s uphill with 2–3mins walking between. Only sprint with fresh feet, calves and hamstrings. Keep form crisp. 🥊 ⏰
+- 🥇 **Joker** · Pick a sport *(Climbing Gym, Squash, Padel, Obstacle Racing, Badminton, Tennis, Golf, Rugby, Volleyball, Basketball, Swimming, Football/Soccer, BJJ, Skiing/Snowboarding, Kayaking, Hiking, or Dancing)* 🥊 🤝 💚 ⏰
+
+Choose gentle movement when tired. Stop for pain or unusual symptoms. Review consistency, fitness and recovery after 6–8 weeks.
 
 
 ### Gym access
@@ -2155,6 +2158,7 @@ Pending options. Try one change at a time; replacements take the place of the na
 - **Isolated high-dose Beta-Carotene:** no clear Longevity benefit and possible health risks; food sources remain.
 - **Onions:** high in Fructans and very high-FOODMAP. [Monash](https://www.monashfodmap.com/blog/cooking-with-onion-and-garlic-myths-and/)
 - **Spring Onions:** same as onions.
+- **200–300m Sprints** (20mins, 2–3 sets) · Replaced by [aerobic intervals](https://pubmed.ncbi.nlm.nih.gov/17414804/), hill sprints or sport.
 
 ### Personal dislikes
 - **[Zucchini 100g](https://www.frisco.pl/pid,43661/n,frisco-organic-cukinia-zielona-bio-tacka/stn,product).**
