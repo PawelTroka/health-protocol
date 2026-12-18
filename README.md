@@ -1101,9 +1101,9 @@ Even with healthy habits, exposure to environmental hazards remains possible. Re
 
 Vaccination is one of the most effective preventive health interventions. It reduces infectious disease, premature death, permanent disability and long-term complications. Many vaccines provide protection for decades or a lifetime; others require periodic boosters.
 
-[WHO recommendations](https://www.who.int/publications/m/item/table1-summary-of-who-position-papers-recommendations-for-routine-immunization) · [Polish adult schedule](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [Personal profile dose history](vaccines/PersonalVaccinationHistory.md)
+[WHO recommendations](https://www.who.int/publications/m/item/table1-summary-of-who-position-papers-recommendations-for-routine-immunization) · [Polish adult schedule](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [Personal profile dose history](vaccines/PersonalVaccinationHistory.md) · [Gdańsk weekend appointments and stock](#vaccination-providers)
 
-- 🥇 **Diphtheria–Tetanus–Pertussis–Polio** ([Boostrix Polio](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Tdap-IPV received 2019-08-21; routine tetanus/diphtheria review 2029-08-21; pertussis protection wanes; polio protection depends on completed primary series")
+- 🥇 **Diphtheria–Tetanus–Pertussis–Polio** ([Boostrix Polio](https://www.gdziepolek.pl/wizyty/apteka/13?serviceId=23&src=venue_offers "Medicover, Grunwaldzka 472A, Gdańsk")) [✅](vaccines/PersonalVaccinationHistory.md "Tdap-IPV received 2019-08-21; routine tetanus/diphtheria review 2029-08-21; pertussis protection wanes; polio protection depends on completed primary series")
   - **Relevance:** Global 🌍; Afghanistan 🇦🇫, Pakistan 🇵🇰, DR Congo 🇨🇩, Nigeria 🇳🇬, Chad 🇹🇩, South Sudan 🇸🇸
   - **Schedule:**
     - **I dose:** 2 months of age [✅](vaccines/PersonalVaccinationEvidence.pdf#page=1 "1991-05-16 — DTP + polio (historical timing differs from current schedule)")
@@ -1119,17 +1119,17 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Non-live; pain, fever, rare allergy
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [WHO polio surveillance](https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee) · [Age-specific primary and booster schedules](https://pacjent.gov.pl/szczepienia-dzieci-pierwsze-24-miesiace-zycia) · [Polish vaccination schedule](https://szczepienia.pzh.gov.pl/kalendarz-szczepien-2026/) · Primary doses require age-appropriate DTaP-containing products; Boostrix products are boosters. Incomplete adult primary series requires individualized catch-up.
 
-- 🥇 **Measles–Mumps–Rubella** ([Priorix](https://www.gdziepolek.pl/wizyty/apteka/296))
+- 🥇 **Measles–Mumps–Rubella** ([Priorix](https://www.gdziepolek.pl/wizyty/apteka/2092?serviceId=9&src=venue_offers "Dr.Max, Kołobrzeska 32, Gdańsk"))
   - **Relevance:** Global 🌍
   - **Schedule:**
-    - **I dose:** 12–15 months of age or catch-up if susceptible [📅](vaccines/PersonalVaccinationHistory.md "2026-12-14 proposed, earliest available before travel if eligible; confirm prior MMR and live-vaccine contraindications")
-    - **II dose:** 6 years of age; ≥28 days after I for adult catch-up [📅](vaccines/PersonalVaccinationHistory.md "2027-01-25 proposed after return; at least 28 days after actual I dose")
+    - **I dose:** 12–15 months of age or catch-up if susceptible [📅](vaccines/PersonalVaccinationHistory.md "Review records now and arrange catch-up if eligible. Confirm prior MMR and live-vaccine contraindications")
+    - **II dose:** 6 years of age; ≥28 days after I for adult catch-up [📅](vaccines/PersonalVaccinationHistory.md "If needed, schedule ≥28 days after the actual I dose")
   - **Protection:** Two doses about 97% effective against measles; mumps protection lower
   - **Benefits:** Prevents encephalitis and congenital rubella
   - **Risks:** Live; fever, rare febrile seizures; avoid pregnancy and severe immunosuppression
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
-- 🥇 **Hepatitis B** ([Engerix B](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Series completed 2005-07-28; Anti-HBs response documented 2026-07-07; no routine booster if immunocompetent")
+- 🥇 **Hepatitis B** ([Engerix B](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=11&src=venue_offers "Cosmedica, Czerwony Dwór 24, Gdańsk")) [✅](vaccines/PersonalVaccinationHistory.md "Series completed 2005-07-28; Anti-HBs response documented 2026-07-07; no routine booster if immunocompetent")
   - **Relevance:** Global 🌍; sub-Saharan Africa, Western Pacific
   - **Schedule:**
     - **I dose:** Birth or adult catch-up [✅](vaccines/PersonalVaccinationEvidence.pdf#page=2 "2005-01-28")
@@ -1140,7 +1140,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Non-live; pain, rare allergy
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
-- 🥇 **Human papillomavirus (HPV)** ([Gardasil 9](https://www.gdziepolek.pl/wizyty/apteka/296))
+- 🥇 **Human papillomavirus (HPV)** ([Gardasil 9](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=8&src=venue_offers "Cosmedica, Czerwony Dwór 24, Gdańsk"))
   - **Relevance:** Global 🌍
   - **Schedule:**
     - **I dose:** 9–14 years of age; optional shared decision at 27–45 [📅](vaccines/PersonalVaccinationHistory.md "2027-01-25 proposed if no documented HPV series and catch-up agreed with clinician")
@@ -1151,10 +1151,10 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Non-live; pain, fainting, rare allergy
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Gardasil 9 product information](https://www.ema.europa.eu/en/medicines/human/EPAR/gardasil-9)
 
-- 🥇 **Influenza** ([Vaxigrip / Influvac (2026/2027)](https://www.gdziepolek.pl/wizyty/apteka/296))
+- 🥇 **Influenza** ([Vaxigrip](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=1&src=venue_offers "Cosmedica, Czerwony Dwór 24, Gdańsk") / Influvac (2026/2027))
   - **Relevance:** Global 🌍
   - **Schedule:**
-    - **I dose:** From 6 months of age; initial seasonal vaccination [✅](vaccines/PersonalVaccinationHistory.md "2026-12-11 self-reported; brand unverified")
+    - **I dose:** From 6 months of age; initial seasonal vaccination [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "2026-12-11 self-reported; brand unverified")
     - **(optional) II dose:** ≥4 weeks after I dose for children requiring a two-dose first-season course
     - **Booster:** Every autumn [📅](vaccines/PersonalVaccinationHistory.md "September–October 2027 proposed; use then-current seasonal formulation")
   - **Protection:** Varies by season and strain; wanes within months
@@ -1162,7 +1162,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Non-live; pain, fever; rare Guillain–Barré association in some seasons
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Polish seasonal products](https://szczepienia.pzh.gov.pl/szczepionki/grypa/?strona=9)
 
-- 🥇 **Pneumococcal disease** ([Prevenar 20 (PCV20)](https://www.gdziepolek.pl/wizyty/apteka/296))
+- 🥇 **Pneumococcal disease** ([Prevenar 20 (PCV20)](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=5&src=venue_offers "Cosmedica, Czerwony Dwór 24, Gdańsk"))
   - **Relevance:** Global 🌍
   - **Schedule:**
     - **I dose:** 50 years of age, or earlier if risk eligible [📅](vaccines/PersonalVaccinationHistory.md "2041-02-14 age-50 planning milestone; recheck current recommendations and risk factors before vaccination")
@@ -1203,18 +1203,18 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Live oral; small intussusception risk; avoid in SCID or prior intussusception
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
-- 🥇 **Rabies** ([Verorab / Rabipur](https://www.gdziepolek.pl/wizyty/apteka/296))
+- 🥇 **Rabies** ([Verorab](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=32&src=venue_offers "Cosmedica, Czerwony Dwór 24, Gdańsk") / Rabipur) [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "Pre-exposure priming expected after the two-dose course. Post-exposure treatment still required") pre-exposure course · urgent care after exposure
   - **Relevance:** India 🇮🇳, Bangladesh 🇧🇩, Pakistan 🇵🇰, Nepal 🇳🇵, Sri Lanka 🇱🇰, Indonesia 🇮🇩, Philippines 🇵🇭, Vietnam 🇻🇳, Cambodia 🇰🇭, Laos 🇱🇦, Thailand 🇹🇭, Ethiopia 🇪🇹, Tanzania 🇹🇿, Kenya 🇰🇪, Nigeria 🇳🇬
   - **Schedule:**
-    - **I dose:** ≥2 weeks before exposure when eligible for the two-dose course [✅](vaccines/PersonalVaccinationHistory.md "2026-12-11 self-reported")
-    - **II dose:** 7 days after I dose [📅](vaccines/PersonalVaccinationHistory.md "2026-12-18; confirm regimen")
-    - **(optional) Booster:** Once, ≥21 days to 3 years after primary series for CDC risk category 3, or titre check in years 1–3; higher-risk categories require different monitoring [⏳](vaccines/PersonalVaccinationHistory.md "2027-12-18 to 2029-12-18 titre review if sustained risk; alternative booster from day 21 through year 3 after actual primary completion; planned II dose 2026-12-18")
+    - **I dose:** ≥2 weeks before exposure when eligible for the two-dose course [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "2026-12-11 self-reported")
+    - **II dose:** 7 days after I dose [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "2026-12-18 self-reported · day 7 · brand and route unverified")
+    - **(optional) Booster:** Once, ≥21 days to 3 years after primary series for CDC risk category 3, or titre check in years 1–3; higher-risk categories require different monitoring [⏳](vaccines/PersonalVaccinationHistory.md "2027-12-18 to 2029-12-18 titre review if sustained risk meets CDC category 3 criteria")
   - **Protection:** Primes immunity; post-exposure treatment still required
   - **Benefits:** Prevents almost invariably fatal symptomatic rabies
   - **Risks:** Non-live; pain, rare allergy; after exposure wash wound ≥15min and seek urgent care
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [CDC risk-category schedule](https://www.cdc.gov/rabies/hcp/clinical-care/pre-exposure-prophylaxis.html)
 
-- 🥇 **Yellow fever** ([Stamaril](https://drteraz.pl/szczepienia/gdansk/cennik)) [✅](vaccines/PersonalVaccinationHistory.md "Protection expected from 2019-08-31; usually lifelong, certificate valid for life; exceptions require assessment")
+- 🥇 **Yellow fever** ([Stamaril](https://www.gdziepolek.pl/wizyty/apteka/13?serviceId=22&src=venue_offers "Medicover, Grunwaldzka 472A, Gdańsk")) [✅](vaccines/PersonalVaccinationHistory.md "Protection expected from 2019-08-31; usually lifelong, certificate valid for life; exceptions require assessment")
   - **Relevance:** Brazil 🇧🇷, Bolivia 🇧🇴, Colombia 🇨🇴, Peru 🇵🇪, Venezuela 🇻🇪, Nigeria 🇳🇬, DR Congo 🇨🇩, Ghana 🇬🇭, Angola 🇦🇴, Uganda 🇺🇬, Kenya 🇰🇪
   - **Schedule:**
     - **I dose:** ≥10 days before exposure [✅](vaccines/PersonalVaccinationEvidence.pdf#page=8 "2019-08-21")
@@ -1223,7 +1223,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Live; rare serious neurologic or viscerotropic disease; assess immune status, age and thymus disorders
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
-- 🥈 **Hepatitis A** ([Havrix](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Series completed 2025-10-22; protection expected for decades; no routine booster if immunocompetent")
+- 🥈 **Hepatitis A** ([Havrix](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=14&src=venue_offers "Cosmedica, Czerwony Dwór 24, Gdańsk")) [✅](vaccines/PersonalVaccinationHistory.md "Series completed 2025-10-22; protection expected for decades; no routine booster if immunocompetent")
   - **Relevance:** Global 🌍; India 🇮🇳, Pakistan 🇵🇰, Bangladesh 🇧🇩, Nepal 🇳🇵, Sri Lanka 🇱🇰, Egypt 🇪🇬, Morocco 🇲🇦, Kenya 🇰🇪, Indonesia 🇮🇩
   - **Schedule:**
     - **I dose:** ≥2 weeks before exposure when feasible [✅](vaccines/PersonalVaccinationEvidence.pdf#page=6 "2018-07-24")
@@ -1233,17 +1233,17 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Non-live; pain, rare allergy
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
-- 🥈 **COVID-19** ([Spikevax XFG (2026/2027)](https://www.gdziepolek.pl/wizyty/apteka/296))
+- 🥈 **COVID-19** ([Spikevax XFG (2026/2027)](https://www.doz.pl/szczepienia "Choose COVID-19 → Dalej → Gdańsk → Wawelska 23/3C → Dalej"))
   - **Relevance:** Global 🌍
   - **Schedule:**
-    - **I dose:** From 12 years of age, 50mcg; younger children require age-specific schedules [📅](vaccines/PersonalVaccinationHistory.md "2026-12-14 proposed if current seasonal dose is missing and eligible; verify digital record and required interval since last dose")
+    - **I dose:** From 12 years of age, 50mcg; younger children require age-specific schedules [📅](vaccines/PersonalVaccinationHistory.md "Check IKP for the 2026/2027 dose and interval since the last dose. Book if due and eligible")
     - **Booster:** Each season when recommended for the age/risk group; additional doses only according to the current risk-specific schedule [⏳](vaccines/PersonalVaccinationHistory.md "Autumn 2027 seasonal review; follow then-current eligibility, formulation and interval")
   - **Protection:** Protection against severe disease wanes more slowly than infection protection
   - **Benefits:** Reduces hospitalization and death
   - **Risks:** Non-live; fever, fatigue, rare myocarditis with some products
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Polish 2026/2027 programme](https://www.gov.pl/web/zdrowie/komunikat-nr-39-ministra-zdrowia-w-sprawie-realizacji-szczepien-przeciw-covid-19-w-sezonie-20262027)
 
-- 🥈 **Varicella** ([Varilrix](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "Childhood varicella confirmed by personal history. Natural immunity expected. No vaccine recorded. Clinician verification if formal evidence is needed")
+- 🥈 **Varicella** ([Varilrix](https://www.gdziepolek.pl/wizyty/apteka/6696?serviceId=18&src=venue_offers "Cosmedica, Kościuszki 14, Sopot")) [✅](vaccines/PersonalVaccinationHistory.md "Childhood varicella confirmed by personal history. Natural immunity expected. No vaccine recorded. Clinician verification if formal evidence is needed")
   - **Relevance:** Global 🌍
   - **Schedule:**
     - **I dose:** If susceptible (no reliable evidence of childhood infection or vaccination)
@@ -1253,7 +1253,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Live; avoid pregnancy and severe immunosuppression
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Evidence of immunity](https://www.cdc.gov/chickenpox/hcp/vaccine-considerations/)
 
-- 🥈 **Herpes zoster** ([Shingrix](https://www.gdziepolek.pl/wizyty/apteka/296))
+- 🥈 **Herpes zoster** ([Shingrix](https://www.gdziepolek.pl/wizyty/apteka/2092?serviceId=4&src=venue_offers "Dr.Max, Kołobrzeska 32, Gdańsk"))
   - **Relevance:** Global 🌍
   - **Schedule:**
     - **I dose:** 50 years of age or earlier if risk eligible [📅](vaccines/PersonalVaccinationHistory.md "2041-02-14 age-50 planning milestone; reassess indications earlier if risk changes")
@@ -1263,7 +1263,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Non-live; frequent transient pain and fatigue
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
-- 🥈 **Respiratory syncytial virus (RSV)** ([Abrysvo](https://www.gdziepolek.pl/wizyty/apteka/296))
+- 🥈 **Respiratory syncytial virus (RSV)** ([Abrysvo](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=3&src=venue_offers "Cosmedica, Czerwony Dwór 24, Gdańsk"))
   - **Relevance:** Global 🌍
   - **Schedule:**
     - **I dose:** 50 years of age; from 18 with increased risk after assessment; pregnancy: separate gestational schedule [📅](vaccines/PersonalVaccinationHistory.md "Autumn 2041 age-50 planning milestone under current Polish 2027 guidance; reassess then-current recommendations")
@@ -1272,7 +1272,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Non-live; rare neurologic safety signals; maternal timing matters
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Adult RSV eligibility](https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html) · Age-based recommendations differ: US CDC recommends routine vaccination from 75, or 50–74 with increased risk; the earlier target follows Polish PSO 2027, which is prospective.
 
-- 🥈 **Tick-borne encephalitis** ([FSME-IMMUN](https://www.gdziepolek.pl/wizyty/apteka/296))
+- 🥈 **Tick-borne encephalitis** ([FSME-IMMUN](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=6&src=venue_offers "Cosmedica, Czerwony Dwór 24, Gdańsk"))
   - **Relevance:** Europe, northern Asia; Estonia 🇪🇪, Latvia 🇱🇻, Lithuania 🇱🇹, Slovenia 🇸🇮, Czechia 🇨🇿, Poland 🇵🇱
   - **Schedule:**
     - **I dose:** January–March before the April–November tick season in temperate Europe; earlier if exposure is expected [📅](vaccines/PersonalVaccinationHistory.md "2027-01-25 proposed after travel; confirm prior doses and outdoor exposure")
@@ -1285,30 +1285,30 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Non-live; pain, fever, rare allergy
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Seasonality](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/tick-borne-encephalitis.html)
 
-- 🥈 **Japanese encephalitis** ([IXIARO](https://www.gdziepolek.pl/wizyty/apteka/296))
+- 🥈 **Japanese encephalitis** ([IXIARO](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=28&src=venue_offers "Cosmedica, Czerwony Dwór 24, Gdańsk")) [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "Expected after the accelerated IXIARO course, allowing ≥7 days after dose II") expected from 25 December 2026 if IXIARO
   - **Relevance:** India 🇮🇳, Bangladesh 🇧🇩, Nepal 🇳🇵, Sri Lanka 🇱🇰, China 🇨🇳, Japan 🇯🇵, South Korea 🇰🇷, Indonesia 🇮🇩, Philippines 🇵🇭, Vietnam 🇻🇳, Thailand 🇹🇭, Cambodia 🇰🇭, Laos 🇱🇦, Myanmar 🇲🇲, Malaysia 🇲🇾
   - **Schedule:**
-    - **I dose:** ≥35 days before exposure (≥14 days for eligible accelerated course at 18–65 years) [✅](vaccines/PersonalVaccinationHistory.md "2026-12-11 self-reported")
-    - **II dose:** 28 days after I dose (7 days for eligible accelerated course) [📅](vaccines/PersonalVaccinationHistory.md "2026-12-18; confirm product and eligibility")
-    - **Booster I:** Once, 12 months after II dose for continuous exposure risk; otherwise at 12–24 months before re-exposure [⏳](vaccines/PersonalVaccinationHistory.md "2027-12-18 to 2028-12-18 projected if primary series completed 2026-12-18; only if re-exposure expected")
-    - **Booster II:** Once, 10 years after Booster I, before further exposure [⏳](vaccines/PersonalVaccinationHistory.md "2037-12-18 earliest projected if Booster I given 2027-12-18; 10 years after actual booster, only before re-exposure")
-  - **Protection:** High neutralizing antibody response; clinical efficacy inferred
+    - **I dose:** ≥35 days before exposure (≥14 days for eligible accelerated course at 18–65 years) [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "2026-12-11 self-reported")
+    - **II dose:** 28 days after I dose (7 days for eligible accelerated course) [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "2026-12-18 self-reported · day 7 · brand unverified")
+    - **Booster I:** Once, 12 months after II dose for continuous exposure risk; otherwise 12–24 months after II dose if re-exposure is expected [⏳](vaccines/PersonalVaccinationHistory.md "2027-12-18 to 2028-12-18 if exposure risk continues or recurs")
+    - **Booster II:** Once, 10 years after Booster I, before further exposure [⏳](vaccines/PersonalVaccinationHistory.md "2037-12-18 if Booster I given 2027-12-18. Recalculate from actual booster before further exposure")
+  - **Protection:** Allow ≥7 days after a valid second dose before exposure. Clinical efficacy inferred from neutralizing antibodies
   - **Benefits:** Prevents fatal encephalitis and disability
   - **Risks:** Non-live; pain, headache, rare allergy
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [IXIARO product schedule](https://www.medicines.org.uk/emc/product/6534/smpc) · [IXIARO product information](https://www.ema.europa.eu/en/medicines/human/EPAR/ixiaro)
 
-- 🥈 **Meningococcal ACWY** ([Nimenrix / MenQuadfi](https://www.gdziepolek.pl/wizyty/apteka/296))
+- 🥈 **Meningococcal ACWY** ([Nimenrix](https://www.gdziepolek.pl/wizyty/apteka/2092?serviceId=21&src=venue_offers "Dr.Max, Kołobrzeska 32, Gdańsk") / MenQuadfi) [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "Expected after 7–10 days for the usual single-dose indication. No protection against MenB") expected 25–28 December 2026
   - **Relevance:** Global 🌍; Niger 🇳🇪, Chad 🇹🇩, Burkina Faso 🇧🇫, Mali 🇲🇱, Nigeria 🇳🇬
   - **Schedule:**
-    - **I dose:** ≥10 days before exposure when indicated [📅](vaccines/PersonalVaccinationHistory.md "2026-12-18 planned")
+    - **I dose:** ≥10 days before exposure when indicated [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "2026-12-18 self-reported · brand unverified")
     - **(optional) II dose:** 8 weeks after I dose for high-risk groups requiring a two-dose primary series (not routine for other adults)
-    - **Booster:** Every 5 years for adults with continuing elevated risk [⏳](vaccines/PersonalVaccinationHistory.md "2031-12-18 projected review if I dose administered 2026-12-18 and ongoing risk; no automatic booster otherwise")
-  - **Protection:** Serogroup-specific protection wanes
+    - **Booster:** Every 5 years for adults with continuing elevated risk [⏳](vaccines/PersonalVaccinationHistory.md "2031-12-18 review only if elevated risk continues")
+  - **Protection:** [Antibodies usually develop over 7–10 days](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/meningococcal-disease.html). Serogroup-specific protection wanes
   - **Benefits:** Prevents sepsis and meningitis
   - **Risks:** Non-live; pain, fever, rare allergy
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · Age-based recommendations vary by jurisdiction; Polish PSO 2027 is prospective. · [Meningococcal risk-based recommendations](https://www.cdc.gov/vaccines/vpd/mening/hcp/recommendations.html)
 
-- 🥈 **Meningococcal B** ([Bexsero](https://www.gdziepolek.pl/wizyty/apteka/296))
+- 🥈 **Meningococcal B** ([Bexsero](https://www.gdziepolek.pl/wizyty/apteka/2092?serviceId=20&src=venue_offers "Dr.Max, Kołobrzeska 32, Gdańsk"))
   - **Relevance:** Global 🌍
   - **Schedule:**
     - **I dose:** 65 years of age, or earlier when indicated by age or medical risk [📅](vaccines/PersonalVaccinationHistory.md "2056-02-14 age-65 planning milestone under Polish 2027 schedule; earlier only if indicated; reassess then-current recommendations")
@@ -1320,7 +1320,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Non-live; fever, pain, rare allergy
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · Age-based recommendations vary by jurisdiction; Polish PSO 2027 is prospective. · [Meningococcal risk-based recommendations](https://www.cdc.gov/vaccines/vpd/mening/hcp/recommendations.html)
 
-- 🥈 **Typhoid** ([Typhim Vi](https://www.gdziepolek.pl/wizyty/apteka/296)) [✅](vaccines/PersonalVaccinationHistory.md "2025-10-22 revaccination; partial protection expected after 2 weeks; risk-based review 2028-10-22")
+- 🥈 **Typhoid** ([Typhim Vi](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=19&src=venue_offers "Cosmedica, Czerwony Dwór 24, Gdańsk")) [✅](vaccines/PersonalVaccinationHistory.md "2025-10-22 revaccination; partial protection expected after 2 weeks; risk-based review 2028-10-22")
   - **Relevance:** India 🇮🇳, Pakistan 🇵🇰, Bangladesh 🇧🇩, Nepal 🇳🇵, Sri Lanka 🇱🇰, Afghanistan 🇦🇫, Indonesia 🇮🇩, Philippines 🇵🇭, Cambodia 🇰🇭, Myanmar 🇲🇲, Nigeria 🇳🇬, Kenya 🇰🇪, Uganda 🇺🇬, Tanzania 🇹🇿
   - **Schedule:**
     - **I dose:** ≥2 weeks before exposure [✅](vaccines/PersonalVaccinationHistory.md "2018-07-24")
@@ -1343,7 +1343,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Non-live; fever and local reactions
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [WHO malaria vaccine schedule](https://www.who.int/news-room/questions-and-answers/item/q-a-on-rts-s-malaria-vaccine)
 
-- 🥈 **Cholera** ([Dukoral](https://www.gdziepolek.pl/wizyty/apteka/296))
+- 🥈 **Cholera** ([Dukoral](https://www.gdziepolek.pl/produkty/25426/dukoral-proszek-do-wytworzenia-zawiesiny/apteki/w-gdansku "Gdańsk pharmacy stock and pickup") · [Dr Teraz](https://drteraz.pl/szczepienia/gdansk/cholera "Gdańsk vaccination service · confirm brand"))
   - **Relevance:** Nigeria 🇳🇬, DR Congo 🇨🇩, South Sudan 🇸🇸, Sudan 🇸🇩, Yemen 🇾🇪, Afghanistan 🇦🇫, Angola 🇦🇴, Bangladesh 🇧🇩, Cameroon 🇨🇲, Haiti 🇭🇹
   - **Schedule:**
     - **I dose:** ≥2 weeks before exposure at age ≥6; ≥3 weeks before exposure at ages 2–5 (oral)
@@ -1355,7 +1355,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Non-live oral; gastrointestinal symptoms
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [ECDC outbreak surveillance](https://www.ecdc.europa.eu/en/public-health-events/2006-eip-00031/2026-10-27) · [Dukoral product information](https://www.ema.europa.eu/en/medicines/human/EPAR/dukoral)
 
-- 🥈 **Dengue** ([Qdenga](https://drteraz.pl/szczepienia/gdansk/cennik))
+- 🥈 **Dengue** ([Qdenga](https://www.gdziepolek.pl/produkty/126858/qdenga-iniekcja/apteki/w-gdansku "Gdańsk pharmacy stock and pickup") · [Dr Teraz](https://drteraz.pl/szczepienia/gdansk/denga "Gdańsk vaccination service · confirm brand"))
   - **Relevance:** Brazil 🇧🇷, Colombia 🇨🇴, Peru 🇵🇪, Mexico 🇲🇽, Cuba 🇨🇺, India 🇮🇳, Bangladesh 🇧🇩, Sri Lanka 🇱🇰, Thailand 🇹🇭, Vietnam 🇻🇳, Indonesia 🇮🇩, Philippines 🇵🇭, Maldives 🇲🇻, Kenya 🇰🇪
   - **Schedule:**
     - **I dose:** When eligible after exposure assessment
@@ -1385,7 +1385,7 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Live vector; fever, joint pain
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
-- 🥉 **Chikungunya** ([Vimkunya](https://tropicalmed.pl/dostepnosc-szczepionek))
+- 🥉 **Chikungunya** ([Vimkunya](https://tropicalmed.pl/dostepnosc-szczepionek "Advance order outside Gdańsk"))
   - **Relevance:** Brazil 🇧🇷, Colombia 🇨🇴, India 🇮🇳, Indonesia 🇮🇩, Mexico 🇲🇽, Nigeria 🇳🇬, Pakistan 🇵🇰, Peru 🇵🇪, Philippines 🇵🇭, Thailand 🇹🇭
   - **Schedule:**
     - **I dose:** When eligible for meaningful exposure
@@ -1493,9 +1493,23 @@ Vaccination is one of the most effective preventive health interventions. It red
 
 ### Vaccination providers
 
-Prefer [Dr.Max Podwale Grodzkie 1](https://www.gdziepolek.pl/wizyty/apteka/296) when exact product and administration are confirmed. Alternatives: [Cosmedica](https://www.gdziepolek.pl/wizyty/apteka/6694), [Dr Teraz](https://drteraz.pl/szczepienia/gdansk/cennik), [UCMMiT](https://ucmmit.gdynia.pl/dla-pacjentow/cennik-uslug-medycznych/cennik-szczepien). Country lists indicate risk, not automatic vaccination or entry requirements; risk varies by itinerary and date. Verify exact product, eligibility and stock. Regional products require specialist access and authorization review.
+**Gdańsk · 18 December 2026.** GdziePoLek booking links preselect the vaccination. Check *Produkty → jest na stanie* and a selectable time under *Wybierz termin*. Stock and slots change independently. For paired brands, only the linked one was verified.
 
-Availability: routine providers are booking leads, not verified stock. BCG uses neonatal/primary care services; malaria vaccines are childhood endemic-country programmes, not routine adult travel vaccines. BioThrax and the live oral adenovirus vaccine are restricted occupational/military products. Ervebo and Imvanex are risk-based. No ordinary Polish provider confirmed for Hecolin, EnVAX-A71, Q-Vax, EV plague vaccine, Microgen tularemia vaccine or Hantavax; plague schedule remains unverified. Confirm Spirolept eligibility and supply with Institut Pasteur; Vimkunya is listed for advance order.
+| Pharmacy | Products shown in stock with appointments | Weekend slots seen |
+| --- | --- | --- |
+| Cosmedica · Czerwony Dwór 24 | [FSME-IMMUN 0.5ml](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=6&src=venue_offers), [IXIARO](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=28&src=venue_offers), [Verorab](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=32&src=venue_offers), [Typhim Vi](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=19&src=venue_offers), [Havrix Adult](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=14&src=venue_offers), [Engerix B](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=11&src=venue_offers), [Gardasil 9](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=8&src=venue_offers), [Vaxigrip](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=1&src=venue_offers), [Prevenar 20](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=5&src=venue_offers), [Abrysvo](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=3&src=venue_offers) | Sat 19 & Sun 20 Dec |
+| Dr.Max · Kołobrzeska 32 | [Priorix](https://www.gdziepolek.pl/wizyty/apteka/2092?serviceId=9&src=venue_offers), [Nimenrix](https://www.gdziepolek.pl/wizyty/apteka/2092?serviceId=21&src=venue_offers), [Bexsero](https://www.gdziepolek.pl/wizyty/apteka/2092?serviceId=20&src=venue_offers), [Shingrix](https://www.gdziepolek.pl/wizyty/apteka/2092?serviceId=4&src=venue_offers) | Sun 20 Dec |
+| Medicover · Grunwaldzka 472A | [Boostrix Polio](https://www.gdziepolek.pl/wizyty/apteka/13?serviceId=23&src=venue_offers), [Stamaril](https://www.gdziepolek.pl/wizyty/apteka/13?serviceId=22&src=venue_offers) | Sat 19 Dec |
+| Cosmedica · Kościuszki 14, Sopot | [Varilrix](https://www.gdziepolek.pl/wizyty/apteka/6696?serviceId=18&src=venue_offers), [Priorix](https://www.gdziepolek.pl/wizyty/apteka/6696?serviceId=9&src=venue_offers) | Sat 19 & Sun 20 Dec |
+
+- **Dr.Max · Podwale Grodzkie 1** — [Priorix](https://www.gdziepolek.pl/wizyty/apteka/296?serviceId=9&src=venue_offers) and [FSME-IMMUN](https://www.gdziepolek.pl/wizyty/apteka/296?serviceId=6&src=venue_offers) each showed times on Tuesday 26 January 2027. Weekday alternatives for [IXIARO](https://www.gdziepolek.pl/wizyty/apteka/296?serviceId=28&src=venue_offers), [Verorab](https://www.gdziepolek.pl/wizyty/apteka/296?serviceId=32&src=venue_offers), [Boostrix Polio](https://www.gdziepolek.pl/wizyty/apteka/296?serviceId=23&src=venue_offers) and [Stamaril](https://www.gdziepolek.pl/wizyty/apteka/296?serviceId=22&src=venue_offers).
+- **COVID-19 · Saturday** — [DOZ · Wawelska 23/3C, Gdańsk](https://www.doz.pl/szczepienia) showed Spikevax XFG appointments every 15 minutes on 19 December, 10:00–16:45. Select *COVID-19 → Dalej → Gdańsk → Wawelska 23/3C → Dalej*. The form shows appointments only. Confirm stock with the pharmacy at [736 698 015](https://www.nfz-gdansk.pl/wp-content/uploads/2026/05/Wykaz-aptek-realizujacych-szczepienia-aktualizacja-18.05.2026-r.pdf#page=1).
+- **COVID-19 · weekdays** — [Cosmedica · Hynka 65/3](https://www.gdziepolek.pl/wizyty/apteka/211?serviceId=2&src=venue_offers) and [Dr.Max · Chrobrego 6/8, Sopot](https://www.gdziepolek.pl/wizyty/apteka/1976?serviceId=2&src=venue_offers) showed 21–23 December appointments. No appointment for 20–28 January verified. [GdziePoLek](https://www.gdziepolek.pl/apteki/szczepiace-przeciwko-covid/w-gdansku#znajdz-termin) cannot display COVID-19 inventory. Check [IKP / mojeIKP](https://pacjent.gov.pl/aktualnosc/umow-sie-online-na-szczepienie-przeciw-covid-19) for current openings.
+- **Dukoral and Qdenga** — Gemini · Jagiellońska 4 listed both for pickup. For vaccination, [Dr Teraz · Rakoczego 11/U6](https://drteraz.pl/rezerwacja?usluga=szczepienie&miasto=gdansk) showed a Sunday 20 December slot. Confirm the [exact product](https://drteraz.pl/preparaty) with the clinic (+48 699 570 167) before booking. The calendar covers a visit without selecting a brand.
+
+Country lists indicate risk, not automatic vaccination or entry requirements. Risk varies by itinerary and date. Verify eligibility and certification requirements. Regional products require specialist access and authorization review. [UCMMiT](https://ucmmit.gdynia.pl/dla-pacjentow/cennik-uslug-medycznych/cennik-szczepien) lists specialist services in Gdynia.
+
+BCG uses neonatal/primary care services; malaria vaccines are childhood endemic-country programmes, not routine adult travel vaccines. BioThrax and the live oral adenovirus vaccine are restricted occupational/military products. Ervebo and Imvanex are risk-based. No ordinary Polish provider confirmed for Hecolin, EnVAX-A71, Q-Vax, EV plague vaccine, Microgen tularemia vaccine or Hantavax; plague schedule remains unverified. Confirm Spirolept eligibility and supply with Institut Pasteur; Vimkunya is listed for advance order.
 
 ## 10. Peptides
 - 🥉 [BPC-157 10mg](https://pro-body.com/pl/produkt/bpc-157-10mg/) (250mcg daily) 🦴 🫀  

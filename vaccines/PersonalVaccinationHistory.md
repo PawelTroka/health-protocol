@@ -21,37 +21,47 @@ Scans reviewed 2026-12-09 · `BRN3C2AF432B09F_000978.pdf` and `BRN3C2AF432B09F_0
 
 - **Hepatitis A** · The delayed second [Havrix dose](https://www.cdc.gov/mmwr/volumes/69/rr/rr6905a1.htm) completes the course. No routine booster while immunocompetent.
 - **Hepatitis B** · [2026-07-07 lab report, p3](../results/GDYNPOW-SL-00054812-20260707230614-5.pdf) shows Anti-HBs 181IU/l (positive ≥10IU/l), supporting a vaccine response. No routine [repeat titre](https://szczepienia.pzh.gov.pl/faq/czy-po-szczepieniu-przeciw-wzw-b-nalezy-rutynowo-oceniac-stezenie-przeciwcial-anty-hbs-we-krwi/) or [booster](https://szczepienia.pzh.gov.pl/szczepionki/wzw-b/?strona=9) while immunocompetent. Anti-HBs alone cannot screen for infection.
-- **2026-12-11** · Self-reported JZM dose 1, pre-exposure Rabies dose 1 and seasonal Influenza. Verify products and routes with the clinic.
-
-- **Measles / MMR** · Historical measles-only doses retained in the table; combined MMR is not documented. MMR catch-up planned, date not yet set.
+- **Measles / MMR** · Historical measles-only doses retained in the table; combined MMR is not documented. Review records before scheduling catch-up.
 
 </details>
 
 **Varicella** · Childhood infection confirmed by personal history. Natural immunity expected. Clinician verification if formal evidence of immunity is required. Original scans: [PersonalVaccinationEvidence.pdf](PersonalVaccinationEvidence.pdf) (pages 1–8: historical records; page 9: 2025 records).
 
+## Reported vaccinations
+
+| Date | Doses received | Source |
+| --- | --- | --- |
+| 2026-12-11 | Japanese encephalitis I, rabies pre-exposure I, seasonal influenza | Self-reported |
+| 2026-12-18 | Japanese encephalitis II, rabies pre-exposure II, MenACWY I | Self-reported |
+
+**Timing** · 11 and 18 December correspond to days 0 and 7 of the [one-week rabies schedule](https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22443/characteristic#page=2) and [accelerated IXIARO schedule](https://www.ema.europa.eu/en/documents/product-information/ixiaro-epar-product-information_en.pdf#page=3). Brands and routes remain unverified.
+
+- **Rabies** · After a possible exposure, [wash the wound immediately and seek urgent care](https://wwwnc.cdc.gov/travel/page/be-safe-around-animals) even after pre-exposure vaccination.
+- **Japanese encephalitis** · If IXIARO was used, 25 December 2026 is the first day that meets the ≥7-day interval after dose II before exposure.
+- **MenACWY** · [Allow 7–10 days](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/meningococcal-disease.html) for the antibody response, approximately 25–28 December for the usual single-dose indication.
+
 ## Planned vaccinations
 
-Targets as of 2026-12-12. For a selected primary course, complete every indicated dose; maintain protection with recommended boosters while eligibility or exposure persists. A titre-based alternative or risk-dependent review is not an automatic injection appointment. Proposed dates are not bookings or confirmed indications; verify prior vaccination records, product, eligibility and contraindications with the clinician. Calculate subsequent dates from actual administration. Age-based dates are review milestones under current guidance, not predictions of future recommendations.
+Targets as of 2026-12-18. For a selected primary course, complete every indicated dose; maintain protection with recommended boosters while eligibility or exposure persists. A titre-based alternative or risk-dependent review is not an automatic injection appointment. Proposed dates are not bookings or confirmed indications; verify prior vaccination records, product, eligibility and contraindications with the clinician. Calculate subsequent dates from actual administration. Age-based dates are review milestones under current guidance, not predictions of future recommendations.
 
 | Vaccine | Target | Status |
 | --- | --- | --- |
-| MMR | 2026-12-14; 2027-01-25 | Proposed catch-up; first dose as soon as feasible before travel, second ≥28 days later; January date assumes return by then |
-| COVID-19 | 2026-12-14 | Proposed seasonal dose only if due after checking digital records and minimum interval |
-| Rabies, Japanese encephalitis, MenACWY | 2026-12-18 | Previously planned; confirm products and regimen; IXIARO accelerated course needs ≥7 days after II before exposure |
+| MMR | Review now | Check records and eligibility. If needed, arrange catch-up as soon as feasible and dose II ≥28 days after dose I |
+| COVID-19 | Review current season | Proposed seasonal dose only if due after checking digital records and minimum interval |
 | TBE | 2027-01-25; 2027-02-25; 2027-07-25 | Proposed standard FSME-IMMUN primary course for outdoor exposure; first booster 2030-07-25, subsequent review 2035-07-25 if protection still needed |
 | HPV | 2027-01-25; 2027-03-25; 2027-07-25 | Proposed adult Gardasil 9 series only if unvaccinated and elected after individual assessment; III dose required for adult-start course |
 | Influenza | September–October 2027 | Next seasonal vaccination; repeat annually |
-| Rabies | 2027-12-18–2029-12-18 | Risk-dependent titre check after planned completion (boost if <0.5 IU/mL); alternatively booster within applicable window (≥21 days to 3 years after primary series) |
-| Japanese encephalitis | 2027-12-18–2028-12-18 | Recommended booster at 12 months for continuous risk or 12–24 months before re-exposure; next 10 years after actual first booster before further exposure |
+| Rabies | 2027-12-18–2029-12-18 | If CDC risk category 3 applies, check titre in years 1–3 (boost if <0.5 IU/mL) or give one booster ≥21 days to 3 years after completion |
+| Japanese encephalitis | 2027-12-18–2028-12-18 | Boost at 12 months for continuous risk or 12–24 months after completion for renewed risk. Next booster 10 years later before further exposure |
 | COVID-19 | Autumn 2027 | Review updated seasonal recommendations |
 | Typhoid | 2028-10-22 | Risk-based review before relevant travel |
 | Tdap | 2029-08-21 | Routine 10-year target; wound prophylaxis may differ |
-| MenACWY | 2031-12-18 | Recommended booster if sustained risk and initial vaccination occurs 2026-12-18 |
+| MenACWY | 2031-12-18 | Review booster only if elevated risk continues |
 | Pneumococcal | 2041-02-14 | Age 50, review earlier if risk factors emerge |
 | Shingles | 2041-02-14; 2041-04-14 | Age 50, second dose projected 2 months later |
 | RSV | Autumn 2041 | Age 50 seasonal planning milestone; reassess indications at that time |
 | MenB | 2056-02-14; 2056-03-14 | Age 65 planning milestone; reassess current guidance and product before dosing |
 
-No routine adult catch-up target for BCG, Hib or rotavirus. No dates assigned to other travel or occupational vaccines without a specific indication. Dengue, chikungunya, cholera and other travel vaccines require itinerary-specific assessment; no assumption of prior dengue infection. No new dose is marked as received. Targets use only the personal records above. Unverified partner history is excluded.
+No routine adult catch-up target for BCG, Hib or rotavirus. No dates assigned to other travel or occupational vaccines without a specific indication. Dengue, chikungunya, cholera and other travel vaccines require itinerary-specific assessment; no assumption of prior dengue infection. Recalculate follow-up dates from confirmed course completion.
 
 Sources: [Polish PSO 2027](https://www.gov.pl/attachment/90ca02b3-dcf8-400a-bb9e-3cf2b7ff9132#page=48) · [Polish COVID-19 2026/2027 guidance](https://szczepienia.pzh.gov.pl/faq/komu-mozna-podac-bezplatna-szczepionke-przeciw-covid-19/) · [CDC adult schedule notes](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [FSME-IMMUN schedule](https://www.gov.pl/web/wsse-krakow/szczepienia-przeciw-kleszczowemu-zapaleniu-mozgu-kzm2) · [Gardasil 9 product information](https://www.ema.europa.eu/en/medicines/human/EPAR/gardasil-9) · [IXIARO product information](https://www.ema.europa.eu/en/medicines/human/EPAR/ixiaro) · [Rabies pre-exposure vaccination](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/rabies.html).
