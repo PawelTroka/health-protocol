@@ -1203,12 +1203,12 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Live oral; small intussusception risk; avoid in SCID or prior intussusception
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html)
 
-- 🥇 **Rabies** ([Verorab](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=32&src=venue_offers "Cosmedica, Czerwony Dwór 24, Gdańsk") / Rabipur)
+- 🥇 **Rabies** ([Verorab](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=32&src=venue_offers "Cosmedica, Czerwony Dwór 24, Gdańsk") / Rabipur) [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "Pre-exposure priming expected after the two-dose course. Post-exposure treatment still required") pre-exposure course · urgent care after exposure
   - **Relevance:** India 🇮🇳, Bangladesh 🇧🇩, Pakistan 🇵🇰, Nepal 🇳🇵, Sri Lanka 🇱🇰, Indonesia 🇮🇩, Philippines 🇵🇭, Vietnam 🇻🇳, Cambodia 🇰🇭, Laos 🇱🇦, Thailand 🇹🇭, Ethiopia 🇪🇹, Tanzania 🇹🇿, Kenya 🇰🇪, Nigeria 🇳🇬
   - **Schedule:**
     - **I dose:** ≥2 weeks before exposure when eligible for the two-dose course [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "2026-12-11 self-reported")
-    - **II dose:** 7 days after I dose [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "2026-12-17 self-reported · verify dates, product and route") · **6 days between reported dates. Verify before travel.**
-    - **(optional) Booster:** Once, ≥21 days to 3 years after primary series for CDC risk category 3, or titre check in years 1–3; higher-risk categories require different monitoring [⏳](vaccines/PersonalVaccinationHistory.md "2027-12-17 to 2029-12-17 titre review only if completion on 2026-12-17 is confirmed and risk persists. Recalculate from confirmed completion")
+    - **II dose:** 7 days after I dose [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "2026-12-18 self-reported · day 7 · brand and route unverified")
+    - **(optional) Booster:** Once, ≥21 days to 3 years after primary series for CDC risk category 3, or titre check in years 1–3; higher-risk categories require different monitoring [⏳](vaccines/PersonalVaccinationHistory.md "2027-12-18 to 2029-12-18 titre review if sustained risk meets CDC category 3 criteria")
   - **Protection:** Primes immunity; post-exposure treatment still required
   - **Benefits:** Prevents almost invariably fatal symptomatic rabies
   - **Risks:** Non-live; pain, rare allergy; after exposure wash wound ≥15min and seek urgent care
@@ -1285,24 +1285,24 @@ Vaccination is one of the most effective preventive health interventions. It red
   - **Risks:** Non-live; pain, fever, rare allergy
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [Seasonality](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/tick-borne-encephalitis.html)
 
-- 🥈 **Japanese encephalitis** ([IXIARO](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=28&src=venue_offers "Cosmedica, Czerwony Dwór 24, Gdańsk"))
+- 🥈 **Japanese encephalitis** ([IXIARO](https://www.gdziepolek.pl/wizyty/apteka/6694?serviceId=28&src=venue_offers "Cosmedica, Czerwony Dwór 24, Gdańsk")) [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "Expected after the accelerated IXIARO course, allowing ≥7 days after dose II") expected from 25 December 2026 if IXIARO
   - **Relevance:** India 🇮🇳, Bangladesh 🇧🇩, Nepal 🇳🇵, Sri Lanka 🇱🇰, China 🇨🇳, Japan 🇯🇵, South Korea 🇰🇷, Indonesia 🇮🇩, Philippines 🇵🇭, Vietnam 🇻🇳, Thailand 🇹🇭, Cambodia 🇰🇭, Laos 🇱🇦, Myanmar 🇲🇲, Malaysia 🇲🇾
   - **Schedule:**
     - **I dose:** ≥35 days before exposure (≥14 days for eligible accelerated course at 18–65 years) [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "2026-12-11 self-reported")
-    - **II dose:** 28 days after I dose (7 days for eligible accelerated course) [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "2026-12-17 self-reported · verify dates, product and eligibility") · **6 days between reported dates. Verify before travel.**
-    - **Booster I:** Once, 12 months after II dose for continuous exposure risk; otherwise 12–24 months after II dose if re-exposure is expected [⏳](vaccines/PersonalVaccinationHistory.md "2027-12-17 to 2028-12-17 if completion on 2026-12-17 is confirmed and exposure risk continues or recurs")
-    - **Booster II:** Once, 10 years after Booster I, before further exposure [⏳](vaccines/PersonalVaccinationHistory.md "2037-12-17 if Booster I given 2027-12-17. Recalculate from actual booster before further exposure")
+    - **II dose:** 28 days after I dose (7 days for eligible accelerated course) [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "2026-12-18 self-reported · day 7 · brand unverified")
+    - **Booster I:** Once, 12 months after II dose for continuous exposure risk; otherwise 12–24 months after II dose if re-exposure is expected [⏳](vaccines/PersonalVaccinationHistory.md "2027-12-18 to 2028-12-18 if exposure risk continues or recurs")
+    - **Booster II:** Once, 10 years after Booster I, before further exposure [⏳](vaccines/PersonalVaccinationHistory.md "2037-12-18 if Booster I given 2027-12-18. Recalculate from actual booster before further exposure")
   - **Protection:** Allow ≥7 days after a valid second dose before exposure. Clinical efficacy inferred from neutralizing antibodies
   - **Benefits:** Prevents fatal encephalitis and disability
   - **Risks:** Non-live; pain, headache, rare allergy
   - **Evidence:** [General guidance](https://www.who.int/teams/immunization-vaccines-and-biologicals/policies/position-papers) · [Adult schedules](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html) · [IXIARO product schedule](https://www.medicines.org.uk/emc/product/6534/smpc) · [IXIARO product information](https://www.ema.europa.eu/en/medicines/human/EPAR/ixiaro)
 
-- 🥈 **Meningococcal ACWY** ([Nimenrix](https://www.gdziepolek.pl/wizyty/apteka/2092?serviceId=21&src=venue_offers "Dr.Max, Kołobrzeska 32, Gdańsk") / MenQuadfi) [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "Expected after 7–10 days for the usual single-dose indication. No protection against MenB") expected 24–27 December 2026
+- 🥈 **Meningococcal ACWY** ([Nimenrix](https://www.gdziepolek.pl/wizyty/apteka/2092?serviceId=21&src=venue_offers "Dr.Max, Kołobrzeska 32, Gdańsk") / MenQuadfi) [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "Expected after 7–10 days for the usual single-dose indication. No protection against MenB") expected 25–28 December 2026
   - **Relevance:** Global 🌍; Niger 🇳🇪, Chad 🇹🇩, Burkina Faso 🇧🇫, Mali 🇲🇱, Nigeria 🇳🇬
   - **Schedule:**
-    - **I dose:** ≥10 days before exposure when indicated [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "2026-12-17 self-reported · brand unverified")
+    - **I dose:** ≥10 days before exposure when indicated [✅](vaccines/PersonalVaccinationHistory.md#reported-vaccinations "2026-12-18 self-reported · brand unverified")
     - **(optional) II dose:** 8 weeks after I dose for high-risk groups requiring a two-dose primary series (not routine for other adults)
-    - **Booster:** Every 5 years for adults with continuing elevated risk [⏳](vaccines/PersonalVaccinationHistory.md "2031-12-17 review only if elevated risk continues")
+    - **Booster:** Every 5 years for adults with continuing elevated risk [⏳](vaccines/PersonalVaccinationHistory.md "2031-12-18 review only if elevated risk continues")
   - **Protection:** [Antibodies usually develop over 7–10 days](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/meningococcal-disease.html). Serogroup-specific protection wanes
   - **Benefits:** Prevents sepsis and meningitis
   - **Risks:** Non-live; pain, fever, rare allergy

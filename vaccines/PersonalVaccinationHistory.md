@@ -32,13 +32,13 @@ Scans reviewed 2026-12-09 · `BRN3C2AF432B09F_000978.pdf` and `BRN3C2AF432B09F_0
 | Date | Doses received | Source |
 | --- | --- | --- |
 | 2026-12-11 | Japanese encephalitis I, rabies pre-exposure I, seasonal influenza | Self-reported |
-| 2026-12-17 | Japanese encephalitis II, rabies pre-exposure II, MenACWY I | Self-reported |
+| 2026-12-18 | Japanese encephalitis II, rabies pre-exposure II, MenACWY I | Self-reported |
 
-**Before travel** · Verify both dates, brands and routes with the vaccinating clinic. The reported interval is 6 days. The [one-week rabies schedule](https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22443/characteristic#page=2) and [accelerated IXIARO schedule](https://www.ema.europa.eu/en/documents/product-information/ixiaro-epar-product-information_en.pdf#page=3) specify day 7. Seek [advice on the early rabies dose](https://www.cdc.gov/mmwr/volumes/71/wr/mm7118a2.htm) and confirm both courses before relying on protection.
+**Timing** · 11 and 18 December correspond to days 0 and 7 of the [one-week rabies schedule](https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/22443/characteristic#page=2) and [accelerated IXIARO schedule](https://www.ema.europa.eu/en/documents/product-information/ixiaro-epar-product-information_en.pdf#page=3). Brands and routes remain unverified.
 
 - **Rabies** · After a possible exposure, [wash the wound immediately and seek urgent care](https://wwwnc.cdc.gov/travel/page/be-safe-around-animals) even after pre-exposure vaccination.
-- **Japanese encephalitis** · Allow ≥7 days after a valid second IXIARO dose before exposure (24 December at the earliest if the reported second dose counts).
-- **MenACWY** · [Allow 7–10 days](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/meningococcal-disease.html) for the antibody response, approximately 24–27 December for the usual single-dose indication.
+- **Japanese encephalitis** · If IXIARO was used, 25 December 2026 is the first day that meets the ≥7-day interval after dose II before exposure.
+- **MenACWY** · [Allow 7–10 days](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/meningococcal-disease.html) for the antibody response, approximately 25–28 December for the usual single-dose indication.
 
 ## Planned vaccinations
 
@@ -51,12 +51,12 @@ Targets as of 2026-12-18. For a selected primary course, complete every indicate
 | TBE | 2027-01-25; 2027-02-25; 2027-07-25 | Proposed standard FSME-IMMUN primary course for outdoor exposure; first booster 2030-07-25, subsequent review 2035-07-25 if protection still needed |
 | HPV | 2027-01-25; 2027-03-25; 2027-07-25 | Proposed adult Gardasil 9 series only if unvaccinated and elected after individual assessment; III dose required for adult-start course |
 | Influenza | September–October 2027 | Next seasonal vaccination; repeat annually |
-| Rabies | 2027-12-17–2029-12-17 | If completion on 2026-12-17 is confirmed and CDC risk category 3 applies, check titre in years 1–3 (boost if <0.5 IU/mL) or give one booster ≥21 days to 3 years after completion |
-| Japanese encephalitis | 2027-12-17–2028-12-17 | If completion on 2026-12-17 is confirmed, boost at 12 months for continuous risk or 12–24 months after completion for renewed risk. Next booster 10 years later before further exposure |
+| Rabies | 2027-12-18–2029-12-18 | If CDC risk category 3 applies, check titre in years 1–3 (boost if <0.5 IU/mL) or give one booster ≥21 days to 3 years after completion |
+| Japanese encephalitis | 2027-12-18–2028-12-18 | Boost at 12 months for continuous risk or 12–24 months after completion for renewed risk. Next booster 10 years later before further exposure |
 | COVID-19 | Autumn 2027 | Review updated seasonal recommendations |
 | Typhoid | 2028-10-22 | Risk-based review before relevant travel |
 | Tdap | 2029-08-21 | Routine 10-year target; wound prophylaxis may differ |
-| MenACWY | 2031-12-17 | Review booster only if elevated risk continues |
+| MenACWY | 2031-12-18 | Review booster only if elevated risk continues |
 | Pneumococcal | 2041-02-14 | Age 50, review earlier if risk factors emerge |
 | Shingles | 2041-02-14; 2041-04-14 | Age 50, second dose projected 2 months later |
 | RSV | Autumn 2041 | Age 50 seasonal planning milestone; reassess indications at that time |
